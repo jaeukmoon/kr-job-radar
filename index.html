@@ -140,16 +140,21 @@
     <div id="gm-locked" class="gm-lock">
       <div class="gm-box">
         <h2>🔒 주인장 개인페이지</h2>
-        <p class="hint">주인장 개인 페이지입니다. 암호화되어 있으며 패스프레이즈를 입력해야 열립니다.</p>
+        <p class="hint" id="gmHint">처음에는 비밀번호로 열어 주세요. 지원하는 기기에서는 지문 로그인을 등록할 수 있습니다.</p>
+        <button class="iconbtn primary" id="gmBiometric" hidden>지문으로 열기</button>
+        <button class="iconbtn" id="gmFallback" hidden>비밀번호 사용</button>
+        <div id="gmPasswordForm">
         <input type="password" id="gmPass" placeholder="passphrase" autocomplete="current-password">
-        <label class="hint"><input type="checkbox" id="gmRemember"> 이 기기에서 기억</label>
+        <label class="hint" id="gmRememberLabel"><input type="checkbox" id="gmRemember"> 이 기기에서 기억</label>
         <div class="btnrow"><button class="iconbtn primary" id="gmUnlock">열기</button></div>
-        <p class="hint" id="gmMsg"></p>
+        </div>
+        <p class="hint" id="gmMsg" role="status"></p>
       </div>
     </div>
     <div id="gm-open" hidden>
       <div class="gm-bar">
         <span id="gmInfo" class="hint"></span>
+        <button class="iconbtn" id="gmEnroll" hidden>이 기기에 지문 로그인 등록</button>
         <button class="iconbtn" id="gmLock">🔒 잠그기</button>
       </div>
       <iframe id="gmFrame" title="주인장 개인페이지"></iframe>
@@ -213,10 +218,31 @@
 <script src="degree_filters.js"></script>
 <script src="app.js"></script>
 <script src="install.js"></script>
+<script src="dashboard_passkey.js"></script>
 <script>
 /* 🔒 주인장 개인페이지 잠금 탭 — jobmon.enc.json(AES-256-GCM) 을 WebCrypto로 복호화해 iframe 렌더 */
 (function () {
-  let opened = false;
+  const el = id => document.getElementById(id);
+  const mobile = navigator.maxTouchPoints > 0 || matchMedia("(pointer: coarse)").matches;
+  let verifiedPass = "";
+  let busy = false;
+  let supportsPasskey = false;
+  function clearRemembered() {
+    sessionStorage.removeItem("gmpass"); localStorage.removeItem("gmpass");
+  }
+  function useDeviceLock() { return mobile || DashboardPasskey.registered(); }
+  function showMethods() {
+    const registered = supportsPasskey && DashboardPasskey.registered();
+    el("gmBiometric").hidden = el("gmFallback").hidden = !registered;
+    el("gmPasswordForm").hidden = registered;
+    el("gmRememberLabel").hidden = useDeviceLock();
+    el("gmEnroll").hidden = !supportsPasskey || !verifiedPass;
+    el("gmEnroll").textContent = registered ? "지문 로그인 다시 등록" : "이 기기에 지문 로그인 등록";
+    if (registered) el("gmHint").textContent = "휴대폰에 설정된 지문, 얼굴 또는 화면 잠금으로 인증하세요.";
+  }
+  if (useDeviceLock()) clearRemembered();
+  showMethods();
+  DashboardPasskey.available().then(value => { supportsPasskey = value; showMethods(); });
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   function syncFrameTheme() {
     try {
@@ -228,20 +254,30 @@
   }
   new MutationObserver(syncFrameTheme).observe(
     document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-  async function unlock(auto) {
-    const pass = document.getElementById("gmPass").value;
+  async function unlock(method) {
+    if (busy) return;
     const msg = document.getElementById("gmMsg");
-    if (!pass) return;
-    msg.textContent = "복호화 중… (최초 1회 다운로드, 잠시 걸릴 수 있어요)";
+    busy = true;
+    let phase = "authenticate";
     try {
+      const pass = method === "passkey" ? await DashboardPasskey.unlock() : el("gmPass").value;
+      if (!pass) return;
+      phase = "download";
+      msg.textContent = "공고를 불러오는 중…";
       const enc = await fetch("data/jobmon.enc.json", {cache: "no-store"}).then(r => { if (!r.ok) throw new Error("payload"); return r.json(); });
+      phase = "decrypt";
       const km = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
       const key = await crypto.subtle.deriveKey(
         { name: "PBKDF2", salt: b64(enc.salt), iterations: enc.iter, hash: "SHA-256" },
         km, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
       const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(enc.nonce) }, key, b64(enc.ct));
       const data = JSON.parse(new TextDecoder().decode(pt));
-      (document.getElementById("gmRemember").checked ? localStorage : sessionStorage).setItem("gmpass", pass);
+      if (document.hidden && useDeviceLock()) return;
+      if (useDeviceLock()) clearRemembered();
+      else (el("gmRemember").checked ? localStorage : sessionStorage).setItem("gmpass", pass);
+      verifiedPass = method === "passkey" ? "" : pass;
+      el("gmPass").value = "";
+      showMethods();
       const frame = document.getElementById("gmFrame");
       frame.onload = syncFrameTheme;   // 잠금 대시보드 테마를 허브와 동기화
       frame.srcdoc = data.html;
@@ -255,24 +291,51 @@
       document.getElementById("gm-open").hidden = false;
       msg.textContent = "";
     } catch (e) {
-      sessionStorage.removeItem("gmpass"); localStorage.removeItem("gmpass");
-      msg.textContent = auto === true ? "" : "복호화 실패 — 패스프레이즈를 확인하세요.";
-    }
+      if (phase === "download") msg.textContent = "공고를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.";
+      else if (phase === "authenticate") msg.textContent = "기기 인증을 완료하지 못했습니다. 다시 시도하거나 비밀번호를 사용하세요.";
+      else {
+        clearRemembered();
+        msg.textContent = "공고를 열 수 없습니다. 현재 비밀번호로 다시 열어 주세요.";
+      }
+    } finally { busy = false; }
   }
   function lock() {
-    sessionStorage.removeItem("gmpass"); localStorage.removeItem("gmpass");
+    clearRemembered();
+    verifiedPass = "";
     document.getElementById("gmFrame").srcdoc = "";
     document.getElementById("gmPass").value = "";
     document.getElementById("gm-open").hidden = true;
     document.getElementById("gm-locked").hidden = false;
+    el("gmMsg").textContent = "";
+    showMethods();
   }
   window.__globalInit = function () {
-    if (opened) return;
+    if (useDeviceLock() || !el("gm-open").hidden || busy) return;
     const saved = sessionStorage.getItem("gmpass") || localStorage.getItem("gmpass");
-    if (saved) { opened = true; document.getElementById("gmPass").value = saved; unlock(true); }
+    if (saved) { el("gmPass").value = saved; unlock("password"); }
   };
-  document.getElementById("gmUnlock").addEventListener("click", () => { opened = true; unlock(); });
-  document.getElementById("gmPass").addEventListener("keydown", e => { if (e.key === "Enter") { opened = true; unlock(); } });
+  el("gmUnlock").addEventListener("click", () => unlock("password"));
+  el("gmPass").addEventListener("keydown", e => { if (e.key === "Enter") unlock("password"); });
+  el("gmBiometric").addEventListener("click", () => unlock("passkey"));
+  el("gmFallback").addEventListener("click", () => { el("gmPasswordForm").hidden = false; el("gmPass").focus(); });
+  el("gmEnroll").addEventListener("click", async () => {
+    if (!verifiedPass || busy) return;
+    const pass = verifiedPass;
+    busy = true;
+    lock();
+    try {
+      await DashboardPasskey.enroll(pass);
+      showMethods();
+      el("gmMsg").textContent = "등록했습니다. 지문으로 열기를 눌러 주세요.";
+    } catch (error) {
+      el("gmMsg").textContent = error.name === "Error" ? error.message : "등록을 완료하지 못했습니다. 비밀번호로 열어 다시 등록할 수 있습니다.";
+    } finally { busy = false; }
+  });
+  function lockWhenAway() {
+    if (useDeviceLock() && !el("gm-open").hidden) lock();
+  }
+  document.addEventListener("visibilitychange", () => { if (document.hidden) lockWhenAway(); });
+  window.addEventListener("pagehide", lockWhenAway);
   document.getElementById("gmLock").addEventListener("click", lock);
 })();
 </script>
