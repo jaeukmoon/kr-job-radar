@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "sources_ok": [
   "naver",
   "kakao",
@@ -16,10 +16,169 @@
  "errors": [],
  "jobs": [
   {
+   "id": "toss:7611090003",
+   "source": "toss",
+   "company": "토스뱅크",
+   "title": "Product Manager (LLM)",
+   "team": "Product Operations",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=7611090003",
+   "tags": [],
+   "categories": [
+    "llm"
+   ],
+   "first_seen": "2026-11-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-11-30"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "data-analysis"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "kt:270968",
+   "source": "kt",
+   "company": "kt nasmedia",
+   "title": "[kt nasmedia] 2026년 11월 kt nasmedia 채용 (채용 시 마감)",
+   "team": "마케팅-미디어플래너 · 마케팅-옥외광고 영업 · 마케팅-옥외 매체 관리 및 운영 · 마케팅-매체관리 · 마케팅-OTT 캠페인  운영 및 관리 · 플랫폼-DSP 플랫폼 운영 · 플랫폼-모바일광고플랫폼 세일즈 · 경영기획-IR/공시 · 데이터분석-데이터 분석 및 컨설팅",
+   "location": "",
+   "employment_type": "일반채용",
+   "career_type": "신입/경력",
+   "deadline": "2026-11-30",
+   "url": "https://kt.recruiter.co.kr/career/jobs/132966",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-11-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-11-30"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "naver:30005773",
+   "source": "naver",
+   "company": "NAVER Cloud",
+   "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)",
+   "team": "Tech · Data Center Engineering",
+   "location": "",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-16",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005773",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-11-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-11-30"
+   },
+   "domains": [
+    "recsys",
+    "data-eng"
+   ],
+   "skills": [
+    "python",
+    "k8s",
+    "linux"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "k8s"
+   ]
+  },
+  {
+   "id": "coupang:8418785",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[CES] Business Analyst 팀 매니저 (Operation Strategy)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8418785",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-11-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-11-30"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "timeseries",
+    "data-eng",
+    "data-analysis",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "airflow",
+    "rag"
+   ],
+   "pref_domains": [
+    "agent",
+    "data-eng",
+    "retrieval"
+   ],
+   "pref_skills": [
+    "rag"
+   ]
+  },
+  {
    "id": "toss:8217490003",
    "source": "toss",
    "company": "토스뱅크",
-   "title": "AI 매니저",
+   "title": "AI Manager",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -225,7 +384,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-11-29"
+    "fetched_at": "2026-11-30"
    },
    "domains": [],
    "skills": [],
@@ -889,38 +1048,6 @@
    "pref_skills": []
   },
   {
-   "id": "sk:R262514",
-   "source": "sk",
-   "company": "SK텔레콤",
-   "title": "통계 및 사무지원 담당자",
-   "team": "사무/행정지원/기타(사무/행정지원)",
-   "location": "서울",
-   "employment_type": "계약",
-   "career_type": "경력",
-   "deadline": "2026-11-29",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262514",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-24",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-24"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262509",
    "source": "sk",
    "company": "SK텔레콤",
@@ -1189,7 +1316,7 @@
    "id": "toss:8210340003",
    "source": "toss",
    "company": "토스뱅크",
-   "title": "카프카 엔지니어",
+   "title": "Kafka Engineer",
    "team": "Data Engineering",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -2366,38 +2493,6 @@
    "pref_skills": []
   },
   {
-   "id": "naver:30005689",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[네이버웹툰] Localization Specialist – 일본어 번역 품질 연구개발 (계약직)",
-   "team": "Corporate · 통번역",
-   "location": "",
-   "employment_type": "계약",
-   "career_type": "경력",
-   "deadline": "2026-11-29",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005689",
-   "tags": [],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-11-10",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "coupang:8354788",
    "source": "coupang",
    "company": "Coupang",
@@ -3071,84 +3166,6 @@
    ]
   },
   {
-   "id": "toss:7604234003",
-   "source": "toss",
-   "company": "토스플레이스",
-   "title": "모의해킹 및 취약점 분석 전문가",
-   "team": "Security Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=7604234003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-03",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent"
-   ],
-   "skills": [
-    "python",
-    "k8s",
-    "fastapi"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "toss:5847765003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "모의해킹 및 취약점 분석 전문가",
-   "team": "Security Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=5847765003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-03",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "evaluation"
-   ],
-   "skills": [
-    "python",
-    "k8s",
-    "aws",
-    "fastapi"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "coupang:8273424",
    "source": "coupang",
    "company": "Coupang",
@@ -3196,46 +3213,10 @@
    ]
   },
   {
-   "id": "toss:7569891003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "보안 분석가",
-   "team": "Security Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=7569891003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-02",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "evaluation"
-   ],
-   "skills": [
-    "python"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "toss:6675539003",
    "source": "toss",
    "company": "토스뱅크",
-   "title": "데이터 프로덕트 매니저 (AI)",
+   "title": "Data Product Manager (AI)",
    "team": "Data Managing",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -4318,40 +4299,6 @@
    ]
   },
   {
-   "id": "coupang:8258122",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 로켓배송 상품 판매 콘텐츠 에디터 (AI 콘텐츠 제작 경험 우대, 상품 포트폴리오 필수)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8258122",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-10-12",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "coupang:8260755",
    "source": "coupang",
    "company": "Coupang",
@@ -4478,7 +4425,7 @@
    "id": "toss:7728018003",
    "source": "toss",
    "company": "토스",
-   "title": "데이터 사이언티스트",
+   "title": "Data Scientist",
    "team": "Data Analysis",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -4487,7 +4434,8 @@
    "url": "https://toss.im/career/job-detail?gh_jid=7728018003",
    "tags": [],
    "categories": [
-    "data-analysis"
+    "data-analysis",
+    "research"
    ],
    "first_seen": "2026-10-08",
    "degree_requirements": {
@@ -4608,7 +4556,7 @@
    "id": "toss:8011144003",
    "source": "toss",
    "company": "토스",
-   "title": "Commerce Fulfillment Planning Lead",
+   "title": "Commerce Fulfillment Planning Team Leader",
    "team": "Strategy",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -4848,7 +4796,7 @@
    "id": "toss:8007436003",
    "source": "toss",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어",
+   "title": "AI Platform Engineer",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -4993,7 +4941,7 @@
    "id": "toss:7995370003",
    "source": "toss",
    "company": "토스",
-   "title": "DataOps 매니저",
+   "title": "DataOps Manager",
    "team": "Data Analysis",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5089,7 +5037,7 @@
    "id": "toss:6025151003",
    "source": "toss",
    "company": "토스뱅크",
-   "title": "ML 데이터 어시스턴트",
+   "title": "ML Data Assistant",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "단기계약직",
@@ -5167,7 +5115,7 @@
    "id": "toss:8000575003",
    "source": "toss",
    "company": "토스",
-   "title": "AI 솔루션 엔지니어",
+   "title": "AI Solution Engineer",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5210,7 +5158,7 @@
    "id": "toss:7998953003",
    "source": "toss",
    "company": "토스",
-   "title": "ML 엔지니어 (Ads)",
+   "title": "ML Engineer (Ads)",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5253,7 +5201,7 @@
    "id": "toss:7825079003",
    "source": "toss",
    "company": "토스",
-   "title": "ML 엔지니어",
+   "title": "ML Engineer",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5392,7 +5340,7 @@
    "id": "toss:7992223003",
    "source": "toss",
    "company": "토스",
-   "title": "ML 엔지니어 (Commerce)",
+   "title": "ML Engineer (Commerce)",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5487,7 +5435,7 @@
    "id": "toss:7990802003",
    "source": "toss",
    "company": "토스",
-   "title": "AI 엔지니어",
+   "title": "AI Engineer",
    "team": "ML",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5532,7 +5480,7 @@
    "id": "toss:7742346003",
    "source": "toss",
    "company": "토스",
-   "title": "데이터 분석가",
+   "title": "Data Analyst",
    "team": "Data Analysis",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -5661,7 +5609,7 @@
    "id": "toss:7985134003",
    "source": "toss",
    "company": "토스",
-   "title": "재무 데이터 분석가 (Accounting)",
+   "title": "Financial Data Analyst (Accounting)",
    "team": "Finance",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -6728,7 +6676,7 @@
    "id": "toss:4695176003",
    "source": "toss",
    "company": "토스뱅크",
-   "title": "데이터 엔지니어",
+   "title": "Data Engineer",
    "team": "Data Engineering",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -6809,64 +6757,6 @@
    "pref_skills": []
   },
   {
-   "id": "kakao:P-14469",
-   "source": "kakao",
-   "company": "카카오",
-   "title": "AI Platform 추론 최적화 Engineer(경력)",
-   "team": "테크",
-   "location": "판교",
-   "employment_type": "정규직",
-   "career_type": "완전선택근무제",
-   "deadline": "상시",
-   "url": "https://careers.kakao.com/jobs/P-14469",
-   "tags": [],
-   "categories": [
-    "ml",
-    "mlops"
-   ],
-   "first_seen": "2026-07-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "mlops",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "go",
-    "pytorch",
-    "k8s",
-    "cuda",
-    "vllm",
-    "huggingface"
-   ],
-   "pref_domains": [
-    "llm",
-    "mlops",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "python",
-    "cpp",
-    "go",
-    "pytorch",
-    "cuda",
-    "vllm",
-    "huggingface"
-   ]
-  },
-  {
    "id": "lgairesearch:4623079005",
    "source": "lgairesearch",
    "company": "LG AI Research",
@@ -6918,41 +6808,6 @@
    "pref_skills": [
     "pytorch"
    ]
-  },
-  {
-   "id": "toss:7668948003",
-   "source": "toss",
-   "company": "토스",
-   "title": "Product Owner (Search)",
-   "team": "Product Ownership",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=7668948003",
-   "tags": [],
-   "categories": [
-    "recsys"
-   ],
-   "first_seen": "2026-07-07",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "recsys",
-    "data-analysis"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
   },
   {
    "id": "hyundai:2026-N2-27",
@@ -7140,10 +6995,46 @@
    "pref_skills": []
   },
   {
+   "id": "toss:6600650003",
+   "source": "toss",
+   "company": "토스뱅크",
+   "title": "ML Backend Engineer",
+   "team": "ML",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=6600650003",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-07-05",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-11-16"
+   },
+   "domains": [],
+   "skills": [
+    "python",
+    "go",
+    "k8s"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
    "id": "toss:6434513003",
    "source": "toss",
    "company": "토스뱅크",
-   "title": "재무 데이터 시스템 개발자",
+   "title": "Finance Data System Developer",
    "team": "Data Engineering",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -7179,98 +7070,10 @@
    "pref_skills": []
   },
   {
-   "id": "toss:6600650003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "ML 백엔드 엔지니어",
-   "team": "ML",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=6600650003",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [
-    "python",
-    "go",
-    "k8s"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "toss:5960616003",
-   "source": "toss",
-   "company": "토스",
-   "title": "데이터 분석 엔지니어",
-   "team": "Data Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=5960616003",
-   "tags": [],
-   "categories": [
-    "data-analysis",
-    "data-eng"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "data-eng",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "scala",
-    "sql",
-    "spark",
-    "hadoop",
-    "kafka",
-    "airflow"
-   ],
-   "pref_domains": [
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "sql",
-    "hadoop",
-    "airflow"
-   ]
-  },
-  {
    "id": "toss:4770769003",
    "source": "toss",
    "company": "토스",
-   "title": "ML 엔지니어 [전문연구요원]",
+   "title": "ML Engineer [전문연구요원]",
    "team": "병역특례",
    "location": "Seoul",
    "employment_type": "정규직",
@@ -7317,6 +7120,58 @@
    ],
    "pref_domains": [],
    "pref_skills": []
+  },
+  {
+   "id": "toss:5960616003",
+   "source": "toss",
+   "company": "토스",
+   "title": "Data Analytics Engineer",
+   "team": "Data Engineering",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=5960616003",
+   "tags": [],
+   "categories": [
+    "data-analysis",
+    "data-eng"
+   ],
+   "first_seen": "2026-07-05",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-11-16"
+   },
+   "domains": [
+    "llm",
+    "data-eng",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "scala",
+    "sql",
+    "spark",
+    "hadoop",
+    "kafka",
+    "airflow"
+   ],
+   "pref_domains": [
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "sql",
+    "hadoop",
+    "airflow"
+   ]
   },
   {
    "id": "toss:4071131003",
