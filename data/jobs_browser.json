@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "sources_ok": [
   "sk",
   "hyundai",
@@ -7,71 +7,6 @@
  ],
  "errors": [],
  "jobs": [
-  {
-   "id": "sk:R262266",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "반도체 Cloud/AI Platform 개발/운영 전문가 영입",
-   "team": "IT/Platform/Solution",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-11-30",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262266",
-   "tags": [],
-   "categories": [
-    "ml",
-    "mlops"
-   ]
-  },
-  {
-   "id": "sk:R262529",
-   "source": "sk",
-   "company": "SK바이오사이언스",
-   "title": "AX Engineering (AI Application 개발) 경력사원 채용",
-   "team": "IT",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-11-30",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262529",
-   "tags": [],
-   "categories": [
-    "ml"
-   ]
-  },
-  {
-   "id": "sk:R262275",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "AX/AI 프로젝트 PM/PL 영입 (계약직)",
-   "team": "IT/구축/운영/최적화",
-   "location": "서울",
-   "employment_type": "계약",
-   "career_type": "경력",
-   "deadline": "2026-12-01",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262275",
-   "tags": [],
-   "categories": [
-    "ml"
-   ]
-  },
-  {
-   "id": "sk:R262283",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "AX/AI 프로젝트 PM/PL 영입",
-   "team": "IT/구축/운영/최적화",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-01",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262283",
-   "tags": [],
-   "categories": [
-    "ml"
-   ]
-  },
   {
    "id": "sk:R262558",
    "source": "sk",
@@ -384,6 +319,23 @@
    ]
   },
   {
+   "id": "sk:R262606",
+   "source": "sk",
+   "company": "SK온",
+   "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
+   "team": "제조",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-31",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262606",
+   "tags": [],
+   "categories": [
+    "ml",
+    "mlops"
+   ]
+  },
+  {
    "id": "sk:R262568",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -496,61 +448,6 @@
    ]
   },
   {
-   "id": "hyundai:2026-N2-395",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "로보틱스 및 AI 기술 전략",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-11-30",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=395",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "ml",
-    "robotics"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-397",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "[제조물류지능화] 지능형 AMR 로봇시스템 통합 엔지니어",
-   "team": "생산/제조 · 스마트제조",
-   "location": "의왕연구소",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-11-30",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=397",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "robotics"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-400",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "[제조AI] 제조 비전 AI 모델 운영 및 최적화",
-   "team": "생산/제조 · 생산기술",
-   "location": "의왕연구소",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-11-30",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=400",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "ml"
-   ]
-  },
-  {
    "id": "hyundai:2026-N2-408",
    "source": "hyundai",
    "company": "현대자동차",
@@ -561,9 +458,7 @@
    "career_type": "",
    "deadline": "2026-12-07",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=408",
-   "tags": [
-    "11월 경력 채용"
-   ],
+   "tags": [],
    "categories": [
     "speech"
    ]

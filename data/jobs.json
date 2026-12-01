@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,237 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "toss:7998884003",
+   "source": "toss",
+   "company": "토스뱅크",
+   "title": "Data Analyst",
+   "team": "Data Analysis",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=7998884003",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-01",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-01"
+   },
+   "domains": [
+    "llm",
+    "data-eng",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "tableau"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "toss:8215133003",
+   "source": "toss",
+   "company": "토스",
+   "title": "음성 검수 어시스턴트",
+   "team": "Product Operations",
+   "location": "Seoul",
+   "employment_type": "단기계약직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=8215133003",
+   "tags": [],
+   "categories": [
+    "speech"
+   ],
+   "first_seen": "2026-12-01",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-01"
+   },
+   "domains": [
+    "speech"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "toss:8219288003",
+   "source": "toss",
+   "company": "토스",
+   "title": "AI Platform Engineer",
+   "team": "ML",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=8219288003",
+   "tags": [],
+   "categories": [
+    "ml",
+    "mlops"
+   ],
+   "first_seen": "2026-12-01",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-01"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "rl",
+    "vision",
+    "posttraining"
+   ],
+   "skills": [
+    "huggingface"
+   ],
+   "pref_domains": [
+    "agent"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "kt:274051",
+   "source": "kt",
+   "company": "kt nasmedia",
+   "title": "[kt nasmedia] 2026년 12월 kt nasmedia 채용 (채용 시 마감)",
+   "team": "마케팅-미디어플래너 · 마케팅-옥외광고 영업 · 마케팅-옥외 매체 관리 및 운영 · 마케팅-매체관리 · 마케팅-OTT 캠페인  운영 및 관리 · 플랫폼-DSP 플랫폼 운영 · 플랫폼-모바일광고플랫폼 세일즈 · 경영기획-IR/공시 · 데이터분석-데이터 분석 및 컨설팅",
+   "location": "",
+   "employment_type": "일반채용",
+   "career_type": "신입/경력",
+   "deadline": "2026-12-31",
+   "url": "https://kt.recruiter.co.kr/career/jobs/136134",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-01",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-01"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262606",
+   "source": "sk",
+   "company": "SK온",
+   "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
+   "team": "제조",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-31",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262606",
+   "tags": [],
+   "categories": [
+    "ml",
+    "mlops"
+   ],
+   "first_seen": "2026-12-01",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-01"
+   },
+   "domains": [
+    "mlops"
+   ],
+   "skills": [
+    "airflow",
+    "k8s",
+    "git"
+   ],
+   "pref_domains": [
+    "mlops"
+   ],
+   "pref_skills": [
+    "airflow",
+    "k8s"
+   ]
+  },
+  {
+   "id": "naver:30005770",
+   "source": "naver",
+   "company": "NAVER",
+   "title": "[NAVER] AI 콘텐츠 제작 및 기획 (계약)",
+   "team": "Design · Visual Comm. & Brand Design",
+   "location": "",
+   "employment_type": "계약",
+   "career_type": "경력",
+   "deadline": "2026-12-09",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005770",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-01",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-01"
+   },
+   "domains": [
+    "llm",
+    "recsys",
+    "data-eng"
+   ],
+   "skills": [
+    "k8s"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
   {
    "id": "toss:7611090003",
    "source": "toss",
@@ -47,38 +278,6 @@
     "agent",
     "data-analysis"
    ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "kt:270968",
-   "source": "kt",
-   "company": "kt nasmedia",
-   "title": "[kt nasmedia] 2026년 11월 kt nasmedia 채용 (채용 시 마감)",
-   "team": "마케팅-미디어플래너 · 마케팅-옥외광고 영업 · 마케팅-옥외 매체 관리 및 운영 · 마케팅-매체관리 · 마케팅-OTT 캠페인  운영 및 관리 · 플랫폼-DSP 플랫폼 운영 · 플랫폼-모바일광고플랫폼 세일즈 · 경영기획-IR/공시 · 데이터분석-데이터 분석 및 컨설팅",
-   "location": "",
-   "employment_type": "일반채용",
-   "career_type": "신입/경력",
-   "deadline": "2026-11-30",
-   "url": "https://kt.recruiter.co.kr/career/jobs/132966",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-30",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": false
-   },
-   "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": "2026-11-30"
-   },
-   "domains": [],
    "skills": [],
    "pref_domains": [],
    "pref_skills": []
@@ -384,7 +583,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-11-30"
+    "fetched_at": "2026-12-01"
    },
    "domains": [],
    "skills": [],
@@ -1569,120 +1768,6 @@
    "pref_skills": []
   },
   {
-   "id": "sk:R262529",
-   "source": "sk",
-   "company": "SK바이오사이언스",
-   "title": "AX Engineering (AI Application 개발) 경력사원 채용",
-   "team": "IT",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-11-30",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262529",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-17",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-17"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "aws",
-    "rag"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "python",
-    "java",
-    "aws",
-    "rag"
-   ]
-  },
-  {
-   "id": "lg:1002421",
-   "source": "lg",
-   "company": "LG이노텍",
-   "title": "[광학솔루션] R&D분야(개발기획/AI ISP/광기구설계) 경력사원 모집",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "경력",
-   "deadline": "2026-11-30",
-   "url": "https://careers.lg.com/apply/detail?id=1002421",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-17",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "초소형 카메라 기구물 설계 (8년 이상; 석사기간 포함 가능) 또는"
-     },
-     {
-      "degree": "masters",
-      "text": "설비용 기구물 설계 (8년 이상; 석사기간 포함 가능)"
-     },
-     {
-      "degree": "phd",
-      "text": "딥러닝 기반 영상 복원·향상 모델 개발 경력 6년 이상 (박사는 3년 이상)"
-     }
-    ],
-    "preferred": [
-     {
-      "degree": "masters",
-      "text": "기술경영(MOT) 또는 관련 분야 석사 학위 소지"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-17"
-   },
-   "domains": [
-    "mlops",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "pytorch",
-    "cuda",
-    "vllm"
-   ],
-   "pref_domains": [
-    "mlops",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "cuda",
-    "vllm"
-   ]
-  },
-  {
    "id": "hyundai:2026-N2-398",
    "source": "hyundai",
    "company": "현대자동차",
@@ -1731,9 +1816,7 @@
    "career_type": "",
    "deadline": "2026-12-07",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=408",
-   "tags": [
-    "11월 경력 채용"
-   ],
+   "tags": [],
    "categories": [
     "speech"
    ],
@@ -1803,153 +1886,6 @@
    "skills": [],
    "pref_domains": [],
    "pref_skills": []
-  },
-  {
-   "id": "hyundai:2026-N2-395",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "로보틱스 및 AI 기술 전략",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-11-30",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=395",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "ml",
-    "robotics"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [
-     {
-      "degree": "masters",
-      "text": "· 로보틱스 및 Physical AI 분야 공학계열 석/박사 학위 보유자 또는 졸업 예정이신 분"
-     },
-     {
-      "degree": "phd",
-      "text": "· 로보틱스 및 Physical AI 분야 공학계열 석/박사 학위 보유자 또는 졸업 예정이신 분"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "vision",
-    "robotics",
-    "world-model"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "robotics"
-   ],
-   "pref_skills": []
-  },
-  {
-   "id": "hyundai:2026-N2-397",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "[제조물류지능화] 지능형 AMR 로봇시스템 통합 엔지니어",
-   "team": "생산/제조 · 스마트제조",
-   "location": "의왕연구소",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-11-30",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=397",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "robotics"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "recsys",
-    "robotics"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "linux"
-   ],
-   "pref_domains": [
-    "robotics"
-   ],
-   "pref_skills": [
-    "python",
-    "cpp"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-400",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "[제조AI] 제조 비전 AI 모델 운영 및 최적화",
-   "team": "생산/제조 · 생산기술",
-   "location": "의왕연구소",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-11-30",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=400",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "k8s",
-    "cuda",
-    "vllm",
-    "linux"
-   ],
-   "pref_domains": [
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "python",
-    "cpp",
-    "cuda",
-    "vllm"
-   ]
   },
   {
    "id": "hyundai:2026-N2-401",
@@ -3249,48 +3185,6 @@
    "pref_skills": []
   },
   {
-   "id": "lg:1001432",
-   "source": "lg",
-   "company": "LG CNS",
-   "title": "[LG CNS] 어플리케이션 아키텍트/AI 아키텍트 모집(경력)",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "경력",
-   "deadline": "2026-11-30",
-   "url": "https://careers.lg.com/apply/detail?id=1001432",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-02",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "k8s",
-    "rag",
-    "git"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "coupang:8332845",
    "source": "coupang",
    "company": "Coupang",
@@ -3758,214 +3652,6 @@
     "data-eng"
    ],
    "pref_skills": []
-  },
-  {
-   "id": "sk:R262275",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "AX/AI 프로젝트 PM/PL 영입 (계약직)",
-   "team": "IT/구축/운영/최적화",
-   "location": "서울",
-   "employment_type": "계약",
-   "career_type": "경력",
-   "deadline": "2026-12-01",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262275",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-10-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "sql",
-    "k8s",
-    "aws",
-    "azure",
-    "langchain",
-    "rag",
-    "git"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "python",
-    "java",
-    "sql",
-    "k8s",
-    "aws",
-    "azure",
-    "langchain",
-    "rag"
-   ]
-  },
-  {
-   "id": "sk:R262283",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "AX/AI 프로젝트 PM/PL 영입",
-   "team": "IT/구축/운영/최적화",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-01",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262283",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-10-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "sql",
-    "k8s",
-    "aws",
-    "azure",
-    "langchain",
-    "rag",
-    "git"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "python",
-    "java",
-    "sql",
-    "k8s",
-    "aws",
-    "azure",
-    "langchain",
-    "rag"
-   ]
-  },
-  {
-   "id": "sk:R262266",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "반도체 Cloud/AI Platform 개발/운영 전문가 영입",
-   "team": "IT/Platform/Solution",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-11-30",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262266",
-   "tags": [],
-   "categories": [
-    "ml",
-    "mlops"
-   ],
-   "first_seen": "2026-10-17",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [
-    "k8s"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "lgairesearch:4744424005",
-   "source": "lgairesearch",
-   "company": "LG AI Research",
-   "title": "AI Engineer Internship - Agentic AI (Backend)",
-   "team": "",
-   "location": "Gangseo-gu, Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.lgresearch.ai/careers?gh_jid=4744424005",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-10-17",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "유관 전공 (컴퓨터공학, 전자 전기공학, 인공지능 등) 학/석사 재학생 및 졸업생"
-     }
-    ],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "javascript",
-    "go",
-    "sql",
-    "k8s",
-    "fastapi",
-    "git"
-   ],
-   "pref_domains": [
-    "llm"
-   ],
-   "pref_skills": [
-    "javascript",
-    "go",
-    "k8s"
-   ]
   },
   {
    "id": "coupang:8283901",
@@ -4749,101 +4435,6 @@
    ]
   },
   {
-   "id": "coupang:8175787",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 사업전략 및 비즈니스 분석 담당자 (Eats Business Strategy & Analytics)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8175787",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-01",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "vision",
-    "data-analysis"
-   ],
-   "skills": [
-    "sql",
-    "tableau",
-    "powerbi"
-   ],
-   "pref_domains": [
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "tableau",
-    "powerbi"
-   ]
-  },
-  {
-   "id": "toss:8007436003",
-   "source": "toss",
-   "company": "토스",
-   "title": "AI Platform Engineer",
-   "team": "ML",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=8007436003",
-   "tags": [],
-   "categories": [
-    "ml",
-    "mlops"
-   ],
-   "first_seen": "2026-09-29",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "rl",
-    "vision",
-    "posttraining",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "k8s",
-    "aws",
-    "gcp",
-    "vllm",
-    "huggingface"
-   ],
-   "pref_domains": [
-    "llm"
-   ],
-   "pref_skills": [
-    "k8s"
-   ]
-  },
-  {
    "id": "lgairesearch:4738301005",
    "source": "lgairesearch",
    "company": "LG AI Research",
@@ -5472,42 +5063,6 @@
    "skills": [
     "rag",
     "huggingface"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "toss:7742346003",
-   "source": "toss",
-   "company": "토스",
-   "title": "Data Analyst",
-   "team": "Data Analysis",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=7742346003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-09-08",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "sql"
    ],
    "pref_domains": [],
    "pref_skills": []
