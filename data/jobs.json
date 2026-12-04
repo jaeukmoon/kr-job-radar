@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-04",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,113 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "lgairesearch:4693138005",
+   "source": "lgairesearch",
+   "company": "LG AI Research",
+   "title": "Research Internship - Robot Foundation Model",
+   "team": "",
+   "location": "Gangseo-gu, Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4693138005",
+   "tags": [],
+   "categories": [
+    "llm"
+   ],
+   "first_seen": "2026-12-04",
+   "degree_requirements": {
+    "required": [
+     {
+      "degree": "masters",
+      "text": "유관분야 석사/박사 재학 또는 이에 준하는 연구 경험 보유"
+     },
+     {
+      "degree": "phd",
+      "text": "유관분야 석사/박사 재학 또는 이에 준하는 연구 경험 보유"
+     }
+    ],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-04"
+   },
+   "domains": [
+    "llm",
+    "rl",
+    "vision",
+    "robotics",
+    "multimodal",
+    "pretraining",
+    "posttraining",
+    "world-model"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "world-model"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8441015",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Staff Data Scientist (Growth Marketing)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8441015",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-04",
+   "degree_requirements": {
+    "required": [
+     {
+      "degree": "masters",
+      "text": "A bachelor's/master's degree or equivalent relevant experience in Computer Science, Statistics, Mathematics, Economics, Operations Research, or a related quantitative discipline."
+     }
+    ],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-04"
+   },
+   "domains": [
+    "llm",
+    "rl",
+    "vision",
+    "recsys",
+    "data-eng",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "aws"
+   ],
+   "pref_domains": [
+    "llm",
+    "rl",
+    "vision",
+    "recsys"
+   ],
+   "pref_skills": [
+    "aws"
+   ]
+  },
   {
    "id": "lgairesearch:4530367005",
    "source": "lgairesearch",
@@ -110,40 +217,6 @@
    "pref_skills": []
   },
   {
-   "id": "toss:8215133003",
-   "source": "toss",
-   "company": "토스",
-   "title": "음성 검수 어시스턴트",
-   "team": "Product Operations",
-   "location": "Seoul",
-   "employment_type": "단기계약직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=8215133003",
-   "tags": [],
-   "categories": [
-    "speech"
-   ],
-   "first_seen": "2026-12-01",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-01"
-   },
-   "domains": [
-    "speech"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "toss:8219288003",
    "source": "toss",
    "company": "토스",
@@ -211,7 +284,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-02"
+    "fetched_at": "2026-12-04"
    },
    "domains": [],
    "skills": [],
@@ -637,7 +710,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-02"
+    "fetched_at": "2026-12-04"
    },
    "domains": [],
    "skills": [],
@@ -2708,45 +2781,6 @@
    "pref_skills": []
   },
   {
-   "id": "woowahan:26417",
-   "source": "woowahan",
-   "company": "우아한형제들",
-   "title": "AI 개인화 마케팅(파트장급)",
-   "team": "",
-   "location": "서울",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://career.woowahan.com/recruitment/26417/detail",
-   "tags": [],
-   "categories": [
-    "ml",
-    "recsys"
-   ],
-   "first_seen": "2026-11-06",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "recsys",
-    "data-analysis"
-   ],
-   "skills": [
-    "sql"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262417",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -3061,46 +3095,6 @@
     "python",
     "sql",
     "airflow"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "coupang:8352094",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "Staff Security Engineer(AI-Driven Vulnerability Discovery & Remediation)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8352094",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "aws",
-    "langchain"
    ],
    "pref_domains": [],
    "pref_skills": []
@@ -3994,48 +3988,6 @@
    "pref_skills": [
     "langchain",
     "rag"
-   ]
-  },
-  {
-   "id": "coupang:8248619",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8248619",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-10-12",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "data-analysis"
-   ],
-   "skills": [
-    "sql"
-   ],
-   "pref_domains": [
-    "llm",
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "sql"
    ]
   },
   {
@@ -7783,48 +7735,6 @@
    ],
    "skills": [
     "tensorflow"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "lgairesearch:4012564005",
-   "source": "lgairesearch",
-   "company": "LG AI Research",
-   "title": "MLOps Engineer",
-   "team": "",
-   "location": "Gangseo-gu, Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4012564005",
-   "tags": [],
-   "categories": [
-    "mlops"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "mlops"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "k8s",
-    "fastapi",
-    "git"
    ],
    "pref_domains": [],
    "pref_skills": []
