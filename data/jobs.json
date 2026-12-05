@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,79 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "naver:30005787",
+   "source": "naver",
+   "company": "NAVER WEBTOON",
+   "title": "[네이버웹툰] 웹툰 제작 오퍼레이터 (퀄리티업·컬러링) (계약직)",
+   "team": "Tech · AI/ML",
+   "location": "",
+   "employment_type": "계약",
+   "career_type": "무관",
+   "deadline": "2026-12-27",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005787",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-05",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-05"
+   },
+   "domains": [
+    "llm"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8428590",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡로지스틱스서비스] 밀크런 운송 관리 및 데이터 분석 담당자 모집",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428590",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-05",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-05"
+   },
+   "domains": [
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "python"
+   ]
+  },
   {
    "id": "lgairesearch:4693138005",
    "source": "lgairesearch",
@@ -284,7 +357,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-04"
+    "fetched_at": "2026-12-05"
    },
    "domains": [],
    "skills": [],
@@ -710,7 +783,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-04"
+    "fetched_at": "2026-12-05"
    },
    "domains": [],
    "skills": [],
@@ -2430,7 +2503,7 @@
    "id": "coupang:8382219",
    "source": "coupang",
    "company": "Coupang",
-   "title": "[쿠팡] 패션 이커머스 Senior, Program Manager (사업운영·데이터분석_계약직)",
+   "title": "[쿠팡] Senior Program Manager (Business Operations & Data Analytics_계약직)",
    "team": "",
    "location": "Seoul, South Korea",
    "employment_type": "",
@@ -5165,43 +5238,6 @@
     "pytorch",
     "langchain"
    ]
-  },
-  {
-   "id": "toss:7985134003",
-   "source": "toss",
-   "company": "토스",
-   "title": "Financial Data Analyst (Accounting)",
-   "team": "Finance",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=7985134003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-09-04",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "sql",
-    "tableau"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
   },
   {
    "id": "kakao:S-4750",
