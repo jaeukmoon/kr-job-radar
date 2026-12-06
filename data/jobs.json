@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "sources_ok": [
   "naver",
   "kakao",
@@ -357,7 +357,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-05"
+    "fetched_at": "2026-12-06"
    },
    "domains": [],
    "skills": [],
@@ -783,7 +783,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-05"
+    "fetched_at": "2026-12-06"
    },
    "domains": [],
    "skills": [],
