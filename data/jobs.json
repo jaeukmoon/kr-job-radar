@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,345 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "toss:8215133003",
+   "source": "toss",
+   "company": "토스",
+   "title": "음성 검수 어시스턴트",
+   "team": "Product Operations",
+   "location": "Seoul",
+   "employment_type": "단기계약직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=8215133003",
+   "tags": [],
+   "categories": [
+    "speech"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262645",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
+   "team": "Infra/E2E Infra",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [
+     {
+      "degree": "phd",
+      "text": "보안관련 업무 5년 이상 경력 또는 통신망 보안 분야 박사 이상 학력 보유"
+     }
+    ],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [],
+   "skills": [
+    "k8s"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "k8s"
+   ]
+  },
+  {
+   "id": "sk:R262634",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
+   "team": "Tech R&D/Backend 개발",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [
+    "agent",
+    "data-eng"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "scala",
+    "go",
+    "sql",
+    "spark",
+    "hadoop",
+    "kafka",
+    "flink",
+    "k8s",
+    "aws",
+    "azure",
+    "linux"
+   ],
+   "pref_domains": [
+    "agent"
+   ],
+   "pref_skills": [
+    "hadoop",
+    "k8s",
+    "aws",
+    "azure"
+   ]
+  },
+  {
+   "id": "sk:R262583",
+   "source": "sk",
+   "company": "SK이노베이션",
+   "title": "Data Scientist 경력채용",
+   "team": "기타",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-21",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262583",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [
+     {
+      "degree": "masters",
+      "text": "유관 전공 관련 석사 또는 박사 학위 보유"
+     },
+     {
+      "degree": "phd",
+      "text": "유관 전공 관련 석사 또는 박사 학위 보유"
+     }
+    ],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "data-eng",
+    "data-analysis",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "azure",
+    "langchain",
+    "rag",
+    "git"
+   ],
+   "pref_domains": [
+    "agent",
+    "data-eng",
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "sql",
+    "azure",
+    "langchain",
+    "git"
+   ]
+  },
+  {
+   "id": "sk:R262588",
+   "source": "sk",
+   "company": "SK이노베이션",
+   "title": "AI/DT Engineer 경력채용",
+   "team": "기타",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-17",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262588",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "data-eng",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "kafka",
+    "k8s",
+    "aws",
+    "gcp",
+    "azure",
+    "rag",
+    "git"
+   ],
+   "pref_domains": [
+    "agent",
+    "data-eng"
+   ],
+   "pref_skills": [
+    "kafka",
+    "k8s",
+    "aws",
+    "gcp",
+    "azure",
+    "git"
+   ]
+  },
+  {
+   "id": "naver:30005778",
+   "source": "naver",
+   "company": "NAVER",
+   "title": "[NAVER] AI 연구 엔지니어 (경력)",
+   "team": "Tech · AI/ML",
+   "location": "",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-16",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005778",
+   "tags": [],
+   "categories": [
+    "ml",
+    "research"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "rl",
+    "recsys",
+    "data-eng",
+    "pretraining",
+    "posttraining",
+    "efficient-inference"
+   ],
+   "skills": [
+    "python",
+    "pytorch",
+    "distributed",
+    "huggingface",
+    "git"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8418448",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Senior, Data Analyst (Coupang Ads-Ads Insights)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8418448",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-07",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-07"
+   },
+   "domains": [
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "tableau"
+   ],
+   "pref_domains": [
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "tableau"
+   ]
+  },
   {
    "id": "naver:30005787",
    "source": "naver",
@@ -357,7 +696,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-06"
+    "fetched_at": "2026-12-07"
    },
    "domains": [],
    "skills": [],
@@ -783,7 +1122,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-06"
+    "fetched_at": "2026-12-07"
    },
    "domains": [],
    "skills": [],
@@ -831,38 +1170,6 @@
     "python",
     "cpp"
    ]
-  },
-  {
-   "id": "naver:30005764",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[네이버웹툰] Localization Specialist – 태국어 번역 품질 연구개발 (계약직)",
-   "team": "Corporate · 통번역",
-   "location": "",
-   "employment_type": "계약",
-   "career_type": "무관",
-   "deadline": "2026-12-06",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005764",
-   "tags": [],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-11-26",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-26"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
   },
   {
    "id": "naver:30005755",
@@ -1185,113 +1492,6 @@
    "pref_skills": []
   },
   {
-   "id": "naver:30005756",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer",
-   "team": "Tech · AI/ML",
-   "location": "",
-   "employment_type": "정규",
-   "career_type": "신입",
-   "deadline": "2026-12-06",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005756",
-   "tags": [],
-   "categories": [
-    "ml",
-    "recsys"
-   ],
-   "first_seen": "2026-11-25",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-25"
-   },
-   "domains": [
-    "llm",
-    "vision",
-    "recsys",
-    "mlops",
-    "data-eng",
-    "retrieval",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "kafka",
-    "airflow",
-    "k8s",
-    "vllm",
-    "rag"
-   ],
-   "pref_domains": [
-    "llm",
-    "vision",
-    "recsys",
-    "mlops",
-    "data-eng",
-    "retrieval",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "kafka",
-    "airflow",
-    "k8s",
-    "vllm",
-    "rag"
-   ]
-  },
-  {
-   "id": "naver:30005757",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher",
-   "team": "Tech · AI/ML",
-   "location": "",
-   "employment_type": "정규",
-   "career_type": "신입",
-   "deadline": "2026-12-06",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005757",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-25",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-25"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "speech",
-    "multimodal",
-    "posttraining"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "speech",
-    "multimodal",
-    "posttraining"
-   ],
-   "pref_skills": []
-  },
-  {
    "id": "coupang:8413602",
    "source": "coupang",
    "company": "Coupang",
@@ -1543,42 +1743,6 @@
    "pref_skills": []
   },
   {
-   "id": "lg:1002433",
-   "source": "lg",
-   "company": "로보스타",
-   "title": "[로보스타] 로봇 응용 소프트웨어 개발자",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "경력",
-   "deadline": "2026-12-06",
-   "url": "https://careers.lg.com/apply/detail?id=1002433",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ],
-   "first_seen": "2026-11-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-23"
-   },
-   "domains": [
-    "robotics"
-   ],
-   "skills": [
-    "javascript"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262551",
    "source": "sk",
    "company": "SK바이오텍",
@@ -1613,59 +1777,6 @@
    },
    "domains": [],
    "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "lg:1002062",
-   "source": "lg",
-   "company": "LG유플러스",
-   "title": "[CTO] Speech AI 경력 채용 ",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "경력",
-   "deadline": "2026-12-06",
-   "url": "https://careers.lg.com/apply/detail?id=1002062",
-   "tags": [],
-   "categories": [
-    "ml",
-    "speech"
-   ],
-   "first_seen": "2026-11-23",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "석사이상"
-     }
-    ],
-    "preferred": [
-     {
-      "degree": "phd",
-      "text": "박사이상"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-23"
-   },
-   "domains": [
-    "llm",
-    "speech",
-    "multimodal",
-    "posttraining",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "pytorch",
-    "git"
-   ],
    "pref_domains": [],
    "pref_skills": []
   },
@@ -5796,43 +5907,6 @@
    "pref_domains": [
     "robotics"
    ],
-   "pref_skills": []
-  },
-  {
-   "id": "toss:6279876003",
-   "source": "toss",
-   "company": "토스",
-   "title": "Business Analyst",
-   "team": "Sales Support",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=6279876003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-08-25",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "agent",
-    "data-analysis"
-   ],
-   "skills": [
-    "sql"
-   ],
-   "pref_domains": [],
    "pref_skills": []
   },
   {

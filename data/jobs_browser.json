@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "sources_ok": [
   "sk",
   "hyundai",
@@ -122,6 +122,22 @@
    ]
   },
   {
+   "id": "sk:R262588",
+   "source": "sk",
+   "company": "SK이노베이션",
+   "title": "AI/DT Engineer 경력채용",
+   "team": "기타",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-17",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262588",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
    "id": "sk:R262392",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -151,6 +167,22 @@
    "tags": [],
    "categories": [
     "ml",
+    "research"
+   ]
+  },
+  {
+   "id": "sk:R262583",
+   "source": "sk",
+   "company": "SK이노베이션",
+   "title": "Data Scientist 경력채용",
+   "team": "기타",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-21",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262583",
+   "tags": [],
+   "categories": [
     "research"
    ]
   },
@@ -333,6 +365,38 @@
    "categories": [
     "ml",
     "mlops"
+   ]
+  },
+  {
+   "id": "sk:R262634",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
+   "team": "Tech R&D/Backend 개발",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ]
+  },
+  {
+   "id": "sk:R262645",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
+   "team": "Infra/E2E Infra",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+   "tags": [],
+   "categories": [
+    "data-analysis"
    ]
   },
   {
