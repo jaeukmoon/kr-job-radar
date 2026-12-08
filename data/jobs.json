@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "sources_ok": [
   "naver",
   "kakao",
@@ -10,11 +10,283 @@
   "lgairesearch",
   "coupang",
   "sk",
-  "hyundai",
-  "samsung"
+  "hyundai"
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "sk:R262657",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "제조 AI·MES 분야 전문가 영입",
+   "team": "IT/구축/운영/최적화",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262657",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-08",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-08"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "javascript",
+    "langchain",
+    "rag"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent"
+   ],
+   "pref_skills": [
+    "langchain"
+   ]
+  },
+  {
+   "id": "sk:R262655",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "Digital Twin Physical AI 개발 전문가 영입",
+   "team": "Tech R&D/Software Engineering",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262655",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-08",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [
+     {
+      "degree": "masters",
+      "text": "관련 분야 석사 이상 학위 또는 논문·오픈소스 기여 실적을 보유하신 분"
+     }
+    ],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-08"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "rl",
+    "mlops",
+    "posttraining",
+    "world-model"
+   ],
+   "skills": [
+    "python",
+    "pytorch",
+    "k8s",
+    "linux"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "rl",
+    "mlops",
+    "posttraining",
+    "world-model"
+   ],
+   "pref_skills": [
+    "k8s"
+   ]
+  },
+  {
+   "id": "sk:R262673",
+   "source": "sk",
+   "company": "SK인텔릭스",
+   "title": "[SK인텔릭스] Data Scientist(데이터 분석/AI 모델링) 경력 인재 채용",
+   "team": "Tech R&D/Data Science",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-27",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262673",
+   "tags": [],
+   "categories": [
+    "ml",
+    "research",
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-08",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-08"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "data-analysis",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "rag"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "retrieval"
+   ],
+   "pref_skills": [
+    "rag"
+   ]
+  },
+  {
+   "id": "naver:30005775",
+   "source": "naver",
+   "company": "NAVER CLOUD",
+   "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)",
+   "team": "Service & Business · Business Development",
+   "location": "",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-23",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005775",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-08",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-08"
+   },
+   "domains": [
+    "recsys",
+    "data-eng"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [
+    "aws"
+   ]
+  },
+  {
+   "id": "coupang:8455787",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡] 카탈로그 운영 개선 비즈니스 분석가",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455787",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-08",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-08"
+   },
+   "domains": [
+    "llm",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "tableau",
+    "powerbi"
+   ],
+   "pref_domains": [
+    "llm"
+   ],
+   "pref_skills": [
+    "python"
+   ]
+  },
+  {
+   "id": "coupang:8461917",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Sr~Staff Data Scientist (Coupang Eats)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461917",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-08",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-08"
+   },
+   "domains": [
+    "llm",
+    "agent"
+   ],
+   "skills": [
+    "python",
+    "sql"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
   {
    "id": "toss:8215133003",
    "source": "toss",
@@ -40,7 +312,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-07"
+    "fetched_at": "2026-12-08"
    },
    "domains": [],
    "skills": [],
@@ -216,7 +488,7 @@
    "location": "서울",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-21",
    "url": "https://www.skcareers.com/Recruit/Detail/R262588",
    "tags": [],
    "categories": [
@@ -696,7 +968,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-07"
+    "fetched_at": "2026-12-08"
    },
    "domains": [],
    "skills": [],
@@ -824,7 +1096,7 @@
   {
    "id": "naver:30005773",
    "source": "naver",
-   "company": "NAVER Cloud",
+   "company": "NAVER CLOUD",
    "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)",
    "team": "Tech · Data Center Engineering",
    "location": "",
@@ -1122,7 +1394,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-07"
+    "fetched_at": "2026-12-08"
    },
    "domains": [],
    "skills": [],
@@ -1606,47 +1878,6 @@
    "pref_skills": []
   },
   {
-   "id": "sk:R262558",
-   "source": "sk",
-   "company": "SK하이닉스",
-   "title": "[11월] 월간 hy-way(경력)",
-   "team": "Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digital Design(Back-end),HBM Digital Design(Strategy),회로설계(HBM),SoC Design,High-Speed Interface,Digital IP Design,SoC Design Verification,SoC Silicon Validation,Logical Implementation,AI Research",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-07",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262558",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-24",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "학사/석사/박사 졸업자의 경우 입력하지 않으셔도 무방하며 별도 불이익은 없습니다."
-     },
-     {
-      "degree": "phd",
-      "text": "학사/석사/박사 졸업자의 경우 입력하지 않으셔도 무방하며 별도 불이익은 없습니다."
-     }
-    ],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-24"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262509",
    "source": "sk",
    "company": "SK텔레콤",
@@ -1751,7 +1982,7 @@
    "location": "대전",
    "employment_type": "정규",
    "career_type": "신입",
-   "deadline": "2026-12-07",
+   "deadline": "2026-12-14",
    "url": "https://www.skcareers.com/Recruit/Detail/R262551",
    "tags": [],
    "categories": [
@@ -2117,49 +2348,6 @@
    "pref_skills": []
   },
   {
-   "id": "hyundai:2026-N2-408",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "오디오/라디오 시스템 소프트웨어 개발",
-   "team": "연구개발 · 전자개발",
-   "location": "판교",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-07",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=408",
-   "tags": [],
-   "categories": [
-    "speech"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [
-     {
-      "degree": "masters",
-      "text": "· 전자/전기, 컴퓨터 공학 분야에서 석사 이상의 학위를 보유하신 분"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "speech"
-   ],
-   "skills": [
-    "linux"
-   ],
-   "pref_domains": [
-    "speech"
-   ],
-   "pref_skills": []
-  },
-  {
    "id": "hyundai:2026-N2-399",
    "source": "hyundai",
    "company": "현대자동차",
@@ -2386,48 +2574,6 @@
    "pref_skills": []
   },
   {
-   "id": "sk:R262507",
-   "source": "sk",
-   "company": "SK바이오텍",
-   "title": "[신입] SK바이오텍 Peptide 공정개발 연구원(R&D) 신입사원 모집",
-   "team": "Tech R&D/연구개발",
-   "location": "대전",
-   "employment_type": "정규",
-   "career_type": "신입",
-   "deadline": "2026-12-07",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262507",
-   "tags": [],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-11-14",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "석사 이상 (화학, 생화학, 약학, 생명과학 및 관련 전공)"
-     }
-    ],
-    "preferred": [
-     {
-      "degree": "phd",
-      "text": "박사 학위 보유자"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262503",
    "source": "sk",
    "company": "SK바이오텍",
@@ -2436,7 +2582,7 @@
    "location": "대전",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-07",
+   "deadline": "2026-12-14",
    "url": "https://www.skcareers.com/Recruit/Detail/R262503",
    "tags": [],
    "categories": [
@@ -2452,48 +2598,6 @@
      }
     ],
     "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "sk:R262506",
-   "source": "sk",
-   "company": "SK바이오텍",
-   "title": "[경력] SK바이오텍 Peptide 공정개발 연구원(R&D) 경력사원 모집",
-   "team": "Tech R&D/연구개발",
-   "location": "대전",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-07",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262506",
-   "tags": [],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-11-14",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "석사 이상 (화학, 생화학, 약학, 생명과학 등 관련 전공)"
-     }
-    ],
-    "preferred": [
-     {
-      "degree": "phd",
-      "text": "박사 학위자(화학, 생화학, 약학, 생명과학 등 관련 전공)"
-     }
-    ],
     "unclassified": [],
     "available": true
    },
