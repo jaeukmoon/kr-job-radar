@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "sources_ok": [
   "naver",
   "kakao",
@@ -14,6 +14,171 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "sk:R262660",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "제조 에너지/화학 계열 AI/DT 과제수행 및 시스템 운영  담당자 영입 (울산 근무, 계약직)",
+   "team": "IT/구축/운영/최적화",
+   "location": "울산",
+   "employment_type": "계약",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262660",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-09",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": null
+   }
+  },
+  {
+   "id": "naver:30005802",
+   "source": "naver",
+   "company": "NAVER WEBTOON",
+   "title": "[네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)",
+   "team": "Service & Business · Product Development",
+   "location": "",
+   "employment_type": "인턴",
+   "career_type": "신입",
+   "deadline": "2026-12-22",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005802",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-09",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-09"
+   },
+   "domains": [
+    "llm"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "llm"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8466057",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[Coupang Eats] Sr~Staff Data & Analytics (DAE / DA / DS)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8466057",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-09",
+   "degree_requirements": {
+    "required": [
+     {
+      "degree": "masters",
+      "text": "정량적 전공(STEM, 금융, 경제학, 통계 등) 학사 학위 이상 (석사 MS 또는 MBA 학위 보유자 우대)"
+     },
+     {
+      "degree": "masters",
+      "text": "Bachelor's degree or higher in a quantitative field (e.g., STEM, finance, economics, statistics); MS or MBA preferred"
+     }
+    ],
+    "preferred": [
+     {
+      "degree": "masters",
+      "text": "정량적 전공(STEM, 금융, 경제학, 통계 등) 학사 학위 이상 (석사 MS 또는 MBA 학위 보유자 우대)"
+     },
+     {
+      "degree": "masters",
+      "text": "Bachelor's degree or higher in a quantitative field (e.g., STEM, finance, economics, statistics); MS or MBA preferred"
+     }
+    ],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-09"
+   },
+   "domains": [
+    "agent",
+    "data-eng",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql"
+   ],
+   "pref_domains": [
+    "llm",
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "python"
+   ]
+  },
+  {
+   "id": "coupang:8421685",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Principal, Product Manager  (Fulfillment and Automation)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8421685",
+   "tags": [],
+   "categories": [
+    "llm"
+   ],
+   "first_seen": "2026-12-09",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-09"
+   },
+   "domains": [
+    "llm",
+    "robotics"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "robotics"
+   ],
+   "pref_skills": [
+    "aws"
+   ]
+  },
   {
    "id": "sk:R262657",
    "source": "sk",
@@ -172,7 +337,7 @@
    "id": "naver:30005775",
    "source": "naver",
    "company": "NAVER CLOUD",
-   "title": "[NAVER Cloud] AI Factory 사업개발 및 세일즈 (경력)",
+   "title": "[NAVER CLOUD] AI Factory 사업개발 및 세일즈 (경력)",
    "team": "Service & Business · Business Development",
    "location": "",
    "employment_type": "정규",
@@ -250,44 +415,6 @@
    ]
   },
   {
-   "id": "coupang:8461917",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "Sr~Staff Data Scientist (Coupang Eats)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461917",
-   "tags": [],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-12-08",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-08"
-   },
-   "domains": [
-    "llm",
-    "agent"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "toss:8215133003",
    "source": "toss",
    "company": "토스",
@@ -312,7 +439,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-08"
+    "fetched_at": "2026-12-09"
    },
    "domains": [],
    "skills": [],
@@ -968,7 +1095,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-08"
+    "fetched_at": "2026-12-09"
    },
    "domains": [],
    "skills": [],
@@ -1020,44 +1147,6 @@
    ]
   },
   {
-   "id": "naver:30005770",
-   "source": "naver",
-   "company": "NAVER",
-   "title": "[NAVER] AI 콘텐츠 제작 및 기획 (계약)",
-   "team": "Design · Visual Comm. & Brand Design",
-   "location": "",
-   "employment_type": "계약",
-   "career_type": "경력",
-   "deadline": "2026-12-09",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005770",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-12-01",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-01"
-   },
-   "domains": [
-    "llm",
-    "recsys",
-    "data-eng"
-   ],
-   "skills": [
-    "k8s"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "toss:7611090003",
    "source": "toss",
    "company": "토스뱅크",
@@ -1097,7 +1186,7 @@
    "id": "naver:30005773",
    "source": "naver",
    "company": "NAVER CLOUD",
-   "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)",
+   "title": "[NAVER CLOUD] LINE WORKS AI Infrastructure Operations Engineer (경력)",
    "team": "Tech · Data Center Engineering",
    "location": "",
    "employment_type": "정규",
@@ -1394,7 +1483,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-08"
+    "fetched_at": "2026-12-09"
    },
    "domains": [],
    "skills": [],

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "sources_ok": [
   "sk",
   "hyundai"
@@ -509,6 +509,22 @@
    "career_type": "경력",
    "deadline": "2027-01-28",
    "url": "https://www.skcareers.com/Recruit/Detail/R262657",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
+   "id": "sk:R262660",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "제조 에너지/화학 계열 AI/DT 과제수행 및 시스템 운영  담당자 영입 (울산 근무, 계약직)",
+   "team": "IT/구축/운영/최적화",
+   "location": "울산",
+   "employment_type": "계약",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262660",
    "tags": [],
    "categories": [
     "ml"
