@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "sources_ok": [
   "sk",
   "hyundai"
@@ -371,6 +371,22 @@
    ]
   },
   {
+   "id": "sk:R262690",
+   "source": "sk",
+   "company": "SK바이오팜",
+   "title": "Senior Data Engineer 구성원 영입",
+   "team": "Tech R&D/Data Engineering",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ]
+  },
+  {
    "id": "sk:R262568",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -525,6 +541,22 @@
    "career_type": "경력",
    "deadline": "2027-01-28",
    "url": "https://www.skcareers.com/Recruit/Detail/R262660",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
+   "id": "sk:R262672",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "AI Security 전문가 영입",
+   "team": "정보보안/Cloud 보안",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262672",
    "tags": [],
    "categories": [
     "ml"

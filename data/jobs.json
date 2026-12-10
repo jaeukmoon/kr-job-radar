@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "sources_ok": [
   "naver",
   "kakao",
@@ -14,6 +14,144 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "sk:R262672",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "AI Security 전문가 영입",
+   "team": "정보보안/Cloud 보안",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-10",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-10"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "mlops",
+    "retrieval",
+    "evaluation"
+   ],
+   "skills": [
+    "python",
+    "k8s",
+    "rag"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "mlops",
+    "retrieval",
+    "evaluation"
+   ],
+   "pref_skills": [
+    "python",
+    "k8s",
+    "rag"
+   ]
+  },
+  {
+   "id": "sk:R262690",
+   "source": "sk",
+   "company": "SK바이오팜",
+   "title": "Senior Data Engineer 구성원 영입",
+   "team": "Tech R&D/Data Engineering",
+   "location": "경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "first_seen": "2026-12-10",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-10"
+   },
+   "domains": [
+    "llm",
+    "data-eng"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "spark",
+    "airflow",
+    "aws"
+   ],
+   "pref_domains": [
+    "llm",
+    "data-eng"
+   ],
+   "pref_skills": [
+    "spark",
+    "airflow"
+   ]
+  },
+  {
+   "id": "naver:30005786",
+   "source": "naver",
+   "company": "NAVER CLOUD",
+   "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력)",
+   "team": "Service & Business · Product Development",
+   "location": "",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2026-12-30",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005786",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-10",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-10"
+   },
+   "domains": [
+    "recsys",
+    "data-eng"
+   ],
+   "skills": [
+    "linux"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "aws"
+   ]
+  },
   {
    "id": "sk:R262660",
    "source": "sk",
@@ -34,13 +172,26 @@
     "required": [],
     "preferred": [],
     "unclassified": [],
-    "available": false
+    "available": true
    },
    "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": null
-   }
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-10"
+   },
+   "domains": [],
+   "skills": [
+    "python",
+    "java",
+    "javascript",
+    "spring"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "python",
+    "java",
+    "javascript"
+   ]
   },
   {
    "id": "naver:30005802",
@@ -439,7 +590,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-09"
+    "fetched_at": "2026-12-10"
    },
    "domains": [],
    "skills": [],
@@ -1095,7 +1246,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-09"
+    "fetched_at": "2026-12-10"
    },
    "domains": [],
    "skills": [],
@@ -1483,7 +1634,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-09"
+    "fetched_at": "2026-12-10"
    },
    "domains": [],
    "skills": [],
@@ -2893,44 +3044,6 @@
     "azure",
     "spring"
    ]
-  },
-  {
-   "id": "coupang:8364665",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] CS 리드타임 데이터 분석 담당자  ",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8364665",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-11",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "powerbi"
-   ],
-   "pref_domains": [],
-   "pref_skills": []
   },
   {
    "id": "coupang:8354788",
