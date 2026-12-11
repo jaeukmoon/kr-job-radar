@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "sources_ok": [
   "naver",
   "kakao",
@@ -14,6 +14,85 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "naver:30005814",
+   "source": "naver",
+   "company": "NAVER WEBTOON",
+   "title": "[네이버웹툰] Localization Specialist – 일본어 번역·식자 품질 연구개발 (계약직)",
+   "team": "Corporate · 통번역",
+   "location": "",
+   "employment_type": "계약",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005814",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-11",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-11"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8466204",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Senior Staff Back-end Engineer (AI Security Engineering)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8466204",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-11",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-11"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "go",
+    "rag"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "retrieval"
+   ],
+   "pref_skills": [
+    "rag"
+   ]
+  },
   {
    "id": "sk:R262672",
    "source": "sk",
@@ -590,7 +669,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-10"
+    "fetched_at": "2026-12-11"
    },
    "domains": [],
    "skills": [],
@@ -1246,7 +1325,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-10"
+    "fetched_at": "2026-12-11"
    },
    "domains": [],
    "skills": [],
@@ -1634,7 +1713,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-10"
+    "fetched_at": "2026-12-11"
    },
    "domains": [],
    "skills": [],
@@ -3510,47 +3589,6 @@
    ]
   },
   {
-   "id": "coupang:8345707",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡로지스틱스서비스] 물류 운영 분석가 (Quickflex CX)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345707",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "python"
-   ]
-  },
-  {
    "id": "coupang:8351940",
    "source": "coupang",
    "company": "Coupang",
@@ -3721,45 +3759,6 @@
    "skills": [],
    "pref_domains": [],
    "pref_skills": []
-  },
-  {
-   "id": "coupang:8332845",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 이츠 카탈로그 데이터 분석 및 운영개선 담당자 (SQL/자동화) - 주니어",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8332845",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-02",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "python"
-   ]
   },
   {
    "id": "sk:R262392",
@@ -4816,55 +4815,6 @@
    "pref_skills": [
     "cuda",
     "distributed"
-   ]
-  },
-  {
-   "id": "coupang:8242506",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 비즈니스 분석가 (Business Analyst_Compliance Analytics)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8242506",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-02",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "data-eng",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "hadoop",
-    "airflow",
-    "tableau",
-    "powerbi"
-   ],
-   "pref_domains": [
-    "llm",
-    "data-eng"
-   ],
-   "pref_skills": [
-    "hadoop",
-    "airflow"
    ]
   },
   {
