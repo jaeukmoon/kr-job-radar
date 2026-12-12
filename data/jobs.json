@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "sources_ok": [
   "naver",
   "kakao",
@@ -669,7 +669,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-11"
+    "fetched_at": "2026-12-12"
    },
    "domains": [],
    "skills": [],
@@ -1325,7 +1325,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-11"
+    "fetched_at": "2026-12-12"
    },
    "domains": [],
    "skills": [],
@@ -1713,7 +1713,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-11"
+    "fetched_at": "2026-12-12"
    },
    "domains": [],
    "skills": [],
