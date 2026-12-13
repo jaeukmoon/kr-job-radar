@@ -2,11 +2,10 @@
  "generated": "2026-12-13",
  "sources_ok": [
   "sk",
-  "hyundai"
+  "hyundai",
+  "samsung"
  ],
- "errors": [
-  "samsung: 0 jobs returned"
- ],
+ "errors": [],
  "jobs": [
   {
    "id": "sk:R262547",
@@ -910,22 +909,6 @@
    "tags": [],
    "categories": [
     "robotics"
-   ]
-  },
-  {
-   "id": "samsung:23545",
-   "source": "samsung",
-   "company": "삼성문화재단",
-   "title": "경력사원 채용(개인정보보호, AI·IT보안)",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-07",
-   "url": "https://www.samsungcareers.com/hr/",
-   "tags": [],
-   "categories": [
-    "ml"
    ]
   }
  ]

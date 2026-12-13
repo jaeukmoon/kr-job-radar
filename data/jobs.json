@@ -10,7 +10,8 @@
   "lgairesearch",
   "coupang",
   "sk",
-  "hyundai"
+  "hyundai",
+  "samsung"
  ],
  "errors": [],
  "jobs": [
@@ -2159,42 +2160,6 @@
    "pref_skills": [
     "python"
    ]
-  },
-  {
-   "id": "samsung:23545",
-   "source": "samsung",
-   "company": "삼성문화재단",
-   "title": "경력사원 채용(개인정보보호, AI·IT보안)",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-07",
-   "url": "https://www.samsungcareers.com/hr/",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-24",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-24"
-   },
-   "domains": [
-    "agent"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "agent"
-   ],
-   "pref_skills": []
   },
   {
    "id": "sk:R262509",
