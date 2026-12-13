@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   fetch:
-    runs-on: ubuntu-latest
+    # Runs on the home Mac (home internet address; browser sources block cloud addresses).
+    runs-on: [self-hosted, home-mac]
     steps:
       - uses: actions/checkout@v4
 
@@ -21,7 +22,7 @@ jobs:
       - name: Install Playwright (for Samsung/Hyundai/SK)
         run: |
           pip install playwright
-          python -m playwright install --with-deps chromium
+          python -m playwright install chromium   # macOS needs no system packages
 
       # Browser sources sit behind bot-protection (SK WAF, Hyundai NetFunnel queue,
       # Samsung SPA). continue-on-error so a block never fails the whole run — the
