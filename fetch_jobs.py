@@ -16,7 +16,7 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -409,19 +409,31 @@ SOURCES = {
 
 
 # ------------------------------------------------------------------ main --
+STALE_KEEP_DAYS = 14  # a failed source's previous postings are kept at most this long
+
+
+def keep_previous(prev_jobs, source, today):
+    """A failed source's previous postings, marked with the day they went stale, so the site
+    neither vanishes from the page nor returns later flagged as new. Expire after STALE_KEEP_DAYS."""
+    expiry = (date.fromisoformat(today) - timedelta(days=STALE_KEEP_DAYS)).isoformat()
+    return [dict(j, stale_since=j.get("stale_since") or today) for j in prev_jobs
+            if j.get("source") == source and (j.get("stale_since") or today) > expiry]
+
+
 def main():
     only = None
     if "--source" in sys.argv:
         only = sys.argv[sys.argv.index("--source") + 1]
 
-    prev = {}
+    prev, prev_jobs = {}, []
     prev_path = DATA / "jobs.json"
     if prev_path.exists():
         try:
-            for j in json.loads(prev_path.read_text(encoding="utf-8")).get("jobs", []):
+            prev_jobs = json.loads(prev_path.read_text(encoding="utf-8")).get("jobs", [])
+            for j in prev_jobs:
                 prev[j["id"]] = j.get("first_seen")
         except (json.JSONDecodeError, KeyError):
-            pass
+            prev_jobs = []
 
     today = date.today().isoformat()
     all_jobs, errors, successful_sources = [], [], []
@@ -430,6 +442,9 @@ def main():
             continue
         try:
             js = fn()
+            # Most fetchers turn a blocked or reshaped reply into an empty list instead of an error.
+            if not js and any(j.get("source") == name for j in prev_jobs):
+                raise RuntimeError("0 jobs returned")
             for j in js:
                 j["first_seen"] = prev.get(j["id"]) or today
             all_jobs.extend(js)
@@ -439,6 +454,12 @@ def main():
             errors.append(f"{name}: {e}")
             print(f"[{name}] ERROR: {e}", file=sys.stderr)
             print(f"::warning::Source {name} fetch failed: {e}")
+            # Keep the source's previous postings, marked with the day they went stale, so a
+            # failing site neither vanishes from the page nor returns later flagged as new.
+            kept = keep_previous(prev_jobs, name, today)
+            all_jobs.extend(kept)
+            if kept:
+                print(f"[{name}] kept {len(kept)} previous jobs")
 
     # merge browser-fetched sources (Samsung/Hyundai/SK via Playwright), if present.
     # fetch_browser.py writes data/jobs_browser.json in a prior workflow step; if it is
@@ -456,8 +477,8 @@ def main():
         except Exception as e:
             print(f"[browser] merge skipped: {e}", file=sys.stderr)
 
-    if errors and not successful_sources and not browser_ok:
-        raise SystemExit("INSUFFICIENT-DATA: every source failed; previous snapshot preserved")
+    if errors and not successful_sources:
+        raise SystemExit("INSUFFICIENT-DATA: every static source failed; previous snapshot preserved")
     all_jobs.sort(key=lambda j: (j["first_seen"], j["company"], j["title"]), reverse=True)
     out = {
         "generated": today,

@@ -10,8 +10,9 @@ the same JSON/DOM the site shows a visitor. Output schema matches fetch_jobs.py.
 Writes data/jobs_browser.json (its own ledger of the 3 sources). fetch_jobs.py
 merges this file into the final data/jobs.json, so if this fetcher is blocked or
 absent the static 6-source feed still updates. Each source is isolated: one
-failing does not drop the others, and on a source error the previous file's
-entries for that source are carried over so a transient block does not wipe data.
+failing does not drop the others, and on a source error (no postings on the page at
+all) the previous file's entries for that source are carried over so a transient
+block does not wipe data.
 
 Usage:  python fetch_browser.py            # writes data/jobs_browser.json
         python fetch_browser.py --debug    # + dumps raw samples for tuning
@@ -25,7 +26,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 # reuse the same AI/ML/Data category filter as the static fetcher
-from fetch_jobs import categorize
+from fetch_jobs import categorize, keep_previous
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -62,6 +63,8 @@ def fetch_sk(ctx):
     resp = captured.get("list")
     data = json.loads(resp.text()) if resp else {}
     page.close()
+    if not data.get("list"):
+        raise RuntimeError("no postings on the page (blocked or page changed)")
     out = []
     for j in data.get("list", []):
         title = j.get("title", "")
@@ -110,6 +113,8 @@ def fetch_hyundai(ctx):
                           return await r.json(); }""", HY_LIST)
     page.close()
     rows = ((data or {}).get("data") or {}).get("list") or []
+    if not rows:
+        raise RuntimeError("no postings on the page (blocked or page changed)")
     out = []
     for j in rows:
         title = j.get("recuNoticeNm") or ""
@@ -170,6 +175,8 @@ def fetch_samsung(ctx):
     if DEBUG:
         print("  [samsung debug] raw cards:", json.dumps(cards, ensure_ascii=False)[:1500])
     page.close()
+    if not cards:
+        raise RuntimeError("no postings on the page (blocked or page changed)")
     out = []
     for c in cards:
         title = c["title"]
@@ -218,16 +225,16 @@ def main():
             if only and name != only:
                 continue
             try:
+                # A fetcher raises when the site showed no postings at all. A page that listed
+                # postings, none of them AI/data roles, is a real empty result: old entries go.
                 js = fn(ctx)
-                if not js and prev_by_source.get(name):
-                    raise RuntimeError("0 jobs returned")
                 all_jobs.extend(js)
                 ok.append(name)
                 print(f"[{name}] {len(js)} jobs")
             except Exception as e:
                 errors.append(f"{name}: {e}")
                 print(f"[{name}] ERROR: {e}", file=sys.stderr)
-                all_jobs.extend(prev_by_source.get(name, []))  # keep last-good
+                all_jobs.extend(keep_previous(prev_by_source.get(name, []), name, today))  # keep last-good
         browser.close()
 
     out = {"generated": today, "sources_ok": ok, "errors": errors, "jobs": all_jobs}
