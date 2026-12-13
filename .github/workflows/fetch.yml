@@ -12,6 +12,8 @@ jobs:
   fetch:
     # Runs on the home Mac (home internet address; browser sources block cloud addresses).
     runs-on: [self-hosted, home-mac]
+    env:
+      TZ: UTC   # same clock as the cloud runners
     steps:
       - uses: actions/checkout@v4
 
