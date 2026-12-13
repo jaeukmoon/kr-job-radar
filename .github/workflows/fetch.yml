@@ -15,9 +15,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+      # The Mac runner uses the Homebrew Python (setup-python cannot install into /Users/runner here).
+      - name: Python 3.12 venv
+        run: |
+          /opt/homebrew/bin/python3.12 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
 
       - name: Install Playwright (for Samsung/Hyundai/SK)
         run: |
