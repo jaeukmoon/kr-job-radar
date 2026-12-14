@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "sources_ok": [
   "sk",
   "hyundai",
@@ -7,38 +7,6 @@
  ],
  "errors": [],
  "jobs": [
-  {
-   "id": "sk:R262547",
-   "source": "sk",
-   "company": "SK이노베이션",
-   "title": "Electronics and Control Engineer – Prototyping & Innovation Specialist",
-   "team": "Tech R&D/기술연구",
-   "location": "대전",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-13",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262547",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ]
-  },
-  {
-   "id": "sk:R262231",
-   "source": "sk",
-   "company": "SK시그넷",
-   "title": "경영관리(예산·손익관리) 담당자 채용 (경력)",
-   "team": "재무/경영분석",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-14",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262231",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ]
-  },
   {
    "id": "sk:R262503",
    "source": "sk",
@@ -386,6 +354,22 @@
    ]
   },
   {
+   "id": "sk:R262716",
+   "source": "sk",
+   "company": "SK에코플랜트",
+   "title": "AI DC사업 공사(건축,전기,설비) 정규직 채용",
+   "team": "건설/공사(건축),공사(전기),공사(설비)",
+   "location": "전국",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262716",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
    "id": "sk:R262568",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -559,60 +543,6 @@
    "tags": [],
    "categories": [
     "ml"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-398",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "정책 연구",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-14",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=398",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "research"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-399",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "에너지 기술/시장 동향 연구",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-14",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=399",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "research"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-413",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "[ICT] Backend Developer - MLOps 개발",
-   "team": "IT · SW Development",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-14",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=413",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "mlops"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,140 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "toss:8232299003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "토스증권 Data Engineer  적극 채용 (~12/31)",
+   "team": "Data Engineering",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "2026-12-31",
+   "url": "https://toss.im/career/job-detail?gh_jid=8232299003",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "first_seen": "2026-12-14",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-14"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262716",
+   "source": "sk",
+   "company": "SK에코플랜트",
+   "title": "AI DC사업 공사(건축,전기,설비) 정규직 채용",
+   "team": "건설/공사(건축),공사(전기),공사(설비)",
+   "location": "전국",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-03",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262716",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-14",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-14"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8484170",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡] 가격 운영 디렉터 (AI 에이전트 기반 운영 및 ML 데이터 엔진)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484170",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-14",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-14"
+   },
+   "domains": [
+    "llm",
+    "agent"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8484159",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[Coupang] Director, Pricing Operations (Agentic Ops & ML Data Engine)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484159",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-14",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-14"
+   },
+   "domains": [
+    "llm",
+    "agent"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
   {
    "id": "naver:30005814",
    "source": "naver",
@@ -646,38 +780,6 @@
    ]
   },
   {
-   "id": "toss:8215133003",
-   "source": "toss",
-   "company": "토스",
-   "title": "음성 검수 어시스턴트",
-   "team": "Product Operations",
-   "location": "Seoul",
-   "employment_type": "단기계약직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=8215133003",
-   "tags": [],
-   "categories": [
-    "speech"
-   ],
-   "first_seen": "2026-12-07",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": false
-   },
-   "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": "2026-12-13"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262645",
    "source": "sk",
    "company": "SK텔레콤",
@@ -1227,7 +1329,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=7998884003",
    "tags": [],
    "categories": [
@@ -1326,7 +1428,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-13"
+    "fetched_at": "2026-12-14"
    },
    "domains": [],
    "skills": [],
@@ -1386,7 +1488,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=7611090003",
    "tags": [],
    "categories": [
@@ -1513,7 +1615,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=8217490003",
    "tags": [],
    "categories": [
@@ -1714,96 +1816,11 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-13"
+    "fetched_at": "2026-12-14"
    },
    "domains": [],
    "skills": [],
    "pref_domains": [],
-   "pref_skills": []
-  },
-  {
-   "id": "sk:R262547",
-   "source": "sk",
-   "company": "SK이노베이션",
-   "title": "Electronics and Control Engineer – Prototyping & Innovation Specialist",
-   "team": "Tech R&D/기술연구",
-   "location": "대전",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-13",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262547",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ],
-   "first_seen": "2026-11-26",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-26"
-   },
-   "domains": [
-    "recsys"
-   ],
-   "skills": [
-    "python",
-    "cpp"
-   ],
-   "pref_domains": [
-    "recsys"
-   ],
-   "pref_skills": [
-    "python",
-    "cpp"
-   ]
-  },
-  {
-   "id": "naver:30005755",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)",
-   "team": "Tech · AI/ML",
-   "location": "",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-13",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005755",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-26",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-26"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "vision",
-    "nlp",
-    "multimodal"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "vision",
-    "multimodal"
-   ],
    "pref_skills": []
   },
   {
@@ -2296,48 +2313,6 @@
    "pref_skills": []
   },
   {
-   "id": "naver:30005739",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[네이버웹툰] AI Engineer (체험형 인턴)",
-   "team": "Service & Business · Product Development",
-   "location": "",
-   "employment_type": "인턴",
-   "career_type": "신입",
-   "deadline": "2026-12-13",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005739",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-21",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-21"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "vision",
-    "multimodal"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "vision",
-    "multimodal"
-   ],
-   "pref_skills": []
-  },
-  {
    "id": "toss:8210340003",
    "source": "toss",
    "company": "토스뱅크",
@@ -2346,7 +2321,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=8210340003",
    "tags": [],
    "categories": [
@@ -2594,83 +2569,6 @@
    "pref_skills": []
   },
   {
-   "id": "hyundai:2026-N2-398",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "정책 연구",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-14",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=398",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "robotics"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "robotics"
-   ],
-   "pref_skills": []
-  },
-  {
-   "id": "hyundai:2026-N2-399",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "에너지 기술/시장 동향 연구",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-14",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=399",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [
-     {
-      "degree": "masters",
-      "text": "· 공학/경영학 석사 이상의 학위 또는 MBA를 소지하신 분"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "hyundai:2026-N2-401",
    "source": "hyundai",
    "company": "현대자동차",
@@ -2707,55 +2605,6 @@
     "robotics"
    ],
    "pref_skills": []
-  },
-  {
-   "id": "hyundai:2026-N2-413",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "[ICT] Backend Developer - MLOps 개발",
-   "team": "IT · SW Development",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-14",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=413",
-   "tags": [
-    "11월 경력 채용"
-   ],
-   "categories": [
-    "mlops"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "mlops",
-    "efficient-inference"
-   ],
-   "skills": [
-    "java",
-    "k8s",
-    "vllm",
-    "spring"
-   ],
-   "pref_domains": [
-    "llm",
-    "mlops",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "vllm"
-   ]
   },
   {
    "id": "hyundai:2026-N2-391",
@@ -3698,7 +3547,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=6675539003",
    "tags": [],
    "categories": [
@@ -3988,50 +3837,6 @@
    ]
   },
   {
-   "id": "coupang:8323832",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "재무기획 분야 Business Analyst (Retail FP&A)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8323832",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-27",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "sql",
-    "tableau",
-    "powerbi"
-   ],
-   "pref_domains": [
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "sql",
-    "tableau",
-    "powerbi"
-   ]
-  },
-  {
    "id": "coupang:8323929",
    "source": "coupang",
    "company": "Coupang",
@@ -4196,38 +4001,6 @@
    "pref_skills": [
     "aws"
    ]
-  },
-  {
-   "id": "sk:R262231",
-   "source": "sk",
-   "company": "SK시그넷",
-   "title": "경영관리(예산·손익관리) 담당자 채용 (경력)",
-   "team": "재무/경영분석",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-14",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262231",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-14",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
   },
   {
    "id": "coupang:8280199",
@@ -5044,7 +4817,7 @@
    "location": "Seoul",
    "employment_type": "단기계약직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=6025151003",
    "tags": [],
    "categories": [
@@ -6573,7 +6346,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=4695176003",
    "tags": [],
    "categories": [
@@ -6895,7 +6668,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=6600650003",
    "tags": [],
    "categories": [
@@ -6931,7 +6704,7 @@
    "location": "Seoul",
    "employment_type": "정규직",
    "career_type": "",
-   "deadline": "상시",
+   "deadline": "2026-12-27",
    "url": "https://toss.im/career/job-detail?gh_jid=6434513003",
    "tags": [],
    "categories": [
