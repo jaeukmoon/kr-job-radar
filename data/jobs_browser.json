@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "sources_ok": [
   "sk",
   "hyundai",
@@ -7,40 +7,6 @@
  ],
  "errors": [],
  "jobs": [
-  {
-   "id": "sk:R262503",
-   "source": "sk",
-   "company": "SK바이오텍",
-   "title": "[경력] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 경력사원 모집",
-   "team": "Tech R&D/연구개발",
-   "location": "대전",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-14",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262503",
-   "tags": [],
-   "categories": [
-    "research",
-    "data-analysis"
-   ]
-  },
-  {
-   "id": "sk:R262551",
-   "source": "sk",
-   "company": "SK바이오텍",
-   "title": "[신입] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 신입사원 모집",
-   "team": "Tech R&D/연구개발",
-   "location": "대전",
-   "employment_type": "정규",
-   "career_type": "신입",
-   "deadline": "2026-12-14",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262551",
-   "tags": [],
-   "categories": [
-    "research",
-    "data-analysis"
-   ]
-  },
   {
    "id": "sk:R262392",
    "source": "sk",
