@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,168 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "toss:8237516003",
+   "source": "toss",
+   "company": "토스",
+   "title": "Data Scientist (Ads Marketplace)",
+   "team": "Data Analysis",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=8237516003",
+   "tags": [],
+   "categories": [
+    "data-analysis",
+    "research"
+   ],
+   "first_seen": "2026-12-17",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-17"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "lg:1002520",
+   "source": "lg",
+   "company": "로보스타",
+   "title": "[로보스타] 로봇 AI · SW 개발자",
+   "team": "",
+   "location": "",
+   "employment_type": "",
+   "career_type": "경력",
+   "deadline": "2026-12-30",
+   "url": "https://careers.lg.com/apply/detail?id=1002520",
+   "tags": [],
+   "categories": [
+    "ml",
+    "robotics"
+   ],
+   "first_seen": "2026-12-17",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-17"
+   },
+   "domains": [
+    "vision",
+    "robotics",
+    "world-model"
+   ],
+   "skills": [
+    "python",
+    "cpp",
+    "pytorch"
+   ],
+   "pref_domains": [
+    "vision",
+    "robotics",
+    "world-model"
+   ],
+   "pref_skills": [
+    "pytorch"
+   ]
+  },
+  {
+   "id": "coupang:8258113",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8258113",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-17",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-17"
+   },
+   "domains": [
+    "llm",
+    "data-analysis"
+   ],
+   "skills": [
+    "sql"
+   ],
+   "pref_domains": [
+    "llm",
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "sql"
+   ]
+  },
+  {
+   "id": "coupang:8461778",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Staff Data Scientist (Eats AI & Automation)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8461778",
+   "tags": [],
+   "categories": [
+    "ml",
+    "research"
+   ],
+   "first_seen": "2026-12-17",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-17"
+   },
+   "domains": [
+    "llm",
+    "agent"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "aws"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
   {
    "id": "toss:8236659003",
    "source": "toss",
@@ -40,7 +202,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-16"
+    "fetched_at": "2026-12-17"
    },
    "domains": [],
    "skills": [],
@@ -56,7 +218,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-06",
    "url": "https://careers.lg.com/apply/detail?id=1001889",
    "tags": [],
    "categories": [
@@ -332,7 +494,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-16"
+    "fetched_at": "2026-12-17"
    },
    "domains": [],
    "skills": [],
@@ -1413,7 +1575,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4693138005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4693138005",
    "tags": [],
    "categories": [
     "llm"
@@ -1520,7 +1682,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4530367005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4530367005",
    "tags": [],
    "categories": [
     "mlops"
@@ -1672,7 +1834,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-16"
+    "fetched_at": "2026-12-17"
    },
    "domains": [],
    "skills": [],
@@ -2019,7 +2181,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-16"
+    "fetched_at": "2026-12-17"
    },
    "domains": [],
    "skills": [],
@@ -2451,7 +2613,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4608205005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4608205005",
    "tags": [],
    "categories": [
     "ml"
@@ -2526,7 +2688,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4756278005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4756278005",
    "tags": [],
    "categories": [
     "ml",
@@ -2742,7 +2904,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=401",
    "tags": [
     "집중 상시 채용"
@@ -2780,7 +2942,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=391",
    "tags": [
     "집중 상시 채용"
@@ -3825,50 +3987,6 @@
    "pref_skills": []
   },
   {
-   "id": "coupang:8179064",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 광고 사업전략 및 비즈니스 분석 담당자 (8년 이상)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8179064",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-28",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "timeseries",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "tableau",
-    "powerbi"
-   ],
-   "pref_domains": [
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "python"
-   ]
-  },
-  {
    "id": "coupang:8130045",
    "source": "coupang",
    "company": "Coupang",
@@ -4013,7 +4131,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4223874005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4223874005",
    "tags": [],
    "categories": [
     "ml",
@@ -4437,7 +4555,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4693142005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4693142005",
    "tags": [],
    "categories": [
     "robotics"
@@ -4610,7 +4728,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4739196005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4739196005",
    "tags": [],
    "categories": [
     "research"
@@ -4673,7 +4791,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4738301005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4738301005",
    "tags": [],
    "categories": [
     "research"
@@ -4718,7 +4836,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4738783005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4738783005",
    "tags": [],
    "categories": [
     "ml",
@@ -4804,7 +4922,7 @@
    "location": "남양연구소",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-03-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=366",
    "tags": [],
    "categories": [
@@ -5082,7 +5200,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4734450005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4734450005",
    "tags": [],
    "categories": [
     "research"
@@ -5402,7 +5520,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=323",
    "tags": [],
    "categories": [
@@ -5446,7 +5564,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=328",
    "tags": [],
    "categories": [
@@ -5491,7 +5609,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=325",
    "tags": [],
    "categories": [
@@ -5527,7 +5645,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=331",
    "tags": [],
    "categories": [
@@ -5563,7 +5681,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=326",
    "tags": [],
    "categories": [
@@ -5612,7 +5730,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=329",
    "tags": [],
    "categories": [
@@ -5648,7 +5766,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=324",
    "tags": [],
    "categories": [
@@ -5685,7 +5803,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=322",
    "tags": [],
    "categories": [
@@ -5737,7 +5855,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=327",
    "tags": [],
    "categories": [
@@ -5789,7 +5907,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=321",
    "tags": [],
    "categories": [
@@ -5841,7 +5959,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=330",
    "tags": [],
    "categories": [
@@ -6182,7 +6300,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4719752005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4719752005",
    "tags": [],
    "categories": [
     "research"
@@ -6252,7 +6370,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4591478005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4591478005",
    "tags": [],
    "categories": [
     "ml"
@@ -6396,7 +6514,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4623079005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4623079005",
    "tags": [],
    "categories": [
     "ml",
@@ -6491,7 +6609,7 @@
    "location": "서울",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=99",
    "tags": [],
    "categories": [
@@ -6535,7 +6653,7 @@
    "location": "서울",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=98",
    "tags": [],
    "categories": [
@@ -6588,7 +6706,7 @@
    "location": "판교",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-12-31",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=209",
    "tags": [],
    "categories": [
@@ -7405,7 +7523,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4708027005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4708027005",
    "tags": [],
    "categories": [
     "research",
@@ -7454,7 +7572,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4080978005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4080978005",
    "tags": [],
    "categories": [
     "recsys"
@@ -7489,7 +7607,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4012547005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4012547005",
    "tags": [],
    "categories": [
     "research",
@@ -7532,7 +7650,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4179238005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4179238005",
    "tags": [],
    "categories": [
     "research"
@@ -7583,7 +7701,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4080869005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4080869005",
    "tags": [],
    "categories": [
     "ml",
@@ -7632,7 +7750,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4080871005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4080871005",
    "tags": [],
    "categories": [
     "ml",
@@ -7689,7 +7807,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4603031005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4603031005",
    "tags": [],
    "categories": [
     "research"
@@ -7724,7 +7842,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4083477005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4083477005",
    "tags": [],
    "categories": [
     "research",
@@ -7776,7 +7894,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4024293005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4024293005",
    "tags": [],
    "categories": [
     "llm"
@@ -7818,7 +7936,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4180455005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4180455005",
    "tags": [],
    "categories": [
     "research",
@@ -7877,7 +7995,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4607350005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4607350005",
    "tags": [],
    "categories": [
     "llm",
@@ -7929,7 +8047,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4130830005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4130830005",
    "tags": [],
    "categories": [
     "ml",
@@ -7968,7 +8086,7 @@
    "employment_type": "",
    "career_type": "",
    "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/lgairesearch/jobs/4325674005",
+   "url": "https://www.lgresearch.ai/careers?gh_jid=4325674005",
    "tags": [],
    "categories": [
     "research"
