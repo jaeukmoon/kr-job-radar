@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "sources_ok": [
   "sk",
   "hyundai",
@@ -124,6 +124,22 @@
    ]
   },
   {
+   "id": "sk:R262750",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "AI 에이전트 평가 및 사용성 개선 리서처",
+   "team": "기술/현장지원/IT 개발/운영 지원",
+   "location": "서울",
+   "employment_type": "계약",
+   "career_type": "무관",
+   "deadline": "2026-12-27",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262750",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
    "id": "sk:R262523",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -154,87 +170,6 @@
    "categories": [
     "ml",
     "mlops"
-   ]
-  },
-  {
-   "id": "sk:R261800",
-   "source": "sk",
-   "company": "티맵모빌리티",
-   "title": "AI Agent TPM (Technical Project Manager)",
-   "team": "Tech R&D/Project Management",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-31",
-   "url": "https://www.skcareers.com/Recruit/Detail/R261800",
-   "tags": [],
-   "categories": [
-    "ml"
-   ]
-  },
-  {
-   "id": "sk:R262015",
-   "source": "sk",
-   "company": "티맵모빌리티",
-   "title": "LLMOps Engineer",
-   "team": "Tech R&D/ML/DL 개발",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-31",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262015",
-   "tags": [],
-   "categories": [
-    "ml",
-    "llm"
-   ]
-  },
-  {
-   "id": "sk:R262169",
-   "source": "sk",
-   "company": "티맵모빌리티",
-   "title": "Data Analytics (리더)",
-   "team": "Tech R&D/Data 분석/개발",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-31",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262169",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ]
-  },
-  {
-   "id": "sk:R262196",
-   "source": "sk",
-   "company": "티맵모빌리티",
-   "title": "AI Agent Engineer",
-   "team": "Tech R&D/Software",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-31",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262196",
-   "tags": [],
-   "categories": [
-    "ml"
-   ]
-  },
-  {
-   "id": "sk:R262339",
-   "source": "sk",
-   "company": "티맵모빌리티",
-   "title": "Data Platform Engineer",
-   "team": "Tech R&D/Data Engineering",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-31",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262339",
-   "tags": [],
-   "categories": [
-    "data-eng"
    ]
   },
   {
@@ -509,6 +444,119 @@
    "tags": [],
    "categories": [
     "ml"
+   ]
+  },
+  {
+   "id": "sk:R262749",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입 ",
+   "team": "건설/플랜트/Utility기술(공조/배기, 배관)",
+   "location": "전라,울산,경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262749",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
+   "id": "sk:R261800",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "AI Agent TPM (Technical Project Manager)",
+   "team": "Tech R&D/Project Management",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R261800",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
+   "id": "sk:R262015",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "LLMOps Engineer",
+   "team": "Tech R&D/ML/DL 개발",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262015",
+   "tags": [],
+   "categories": [
+    "ml",
+    "llm"
+   ]
+  },
+  {
+   "id": "sk:R262169",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "Data Analytics (리더)",
+   "team": "Tech R&D/Data 분석/개발",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262169",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ]
+  },
+  {
+   "id": "sk:R262196",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "AI Agent Engineer",
+   "team": "Tech R&D/Software",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262196",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
+   "id": "sk:R262339",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "Data Platform Engineer",
+   "team": "Tech R&D/Data Engineering",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262339",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ]
+  },
+  {
+   "id": "sk:R262746",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "Search Engineer",
+   "team": "Tech R&D",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262746",
+   "tags": [],
+   "categories": [
+    "recsys"
    ]
   },
   {

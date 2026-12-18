@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "sources_ok": [
   "naver",
   "kakao",
@@ -16,34 +16,260 @@
  "errors": [],
  "jobs": [
   {
-   "id": "toss:8237516003",
-   "source": "toss",
-   "company": "토스",
-   "title": "Data Scientist (Ads Marketplace)",
-   "team": "Data Analysis",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=8237516003",
+   "id": "sk:R262746",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "Search Engineer",
+   "team": "Tech R&D",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262746",
    "tags": [],
    "categories": [
-    "data-analysis",
-    "research"
+    "recsys"
    ],
-   "first_seen": "2026-12-17",
+   "first_seen": "2026-12-18",
    "degree_requirements": {
     "required": [],
     "preferred": [],
     "unclassified": [],
-    "available": false
+    "available": true
    },
    "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": "2026-12-17"
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-18"
+   },
+   "domains": [
+    "agent",
+    "data-eng"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "scala",
+    "kafka",
+    "aws"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "kafka",
+    "aws"
+   ]
+  },
+  {
+   "id": "naver:30005850",
+   "source": "naver",
+   "company": "SNOW",
+   "title": "[SNOW] AI 콘텐츠 디자이너 (계약직)",
+   "team": "Design · Visual Comm. & Brand Design",
+   "location": "",
+   "employment_type": "계약",
+   "career_type": "무관",
+   "deadline": "2027-01-03",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005850",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-18",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-18"
+   },
+   "domains": [
+    "llm",
+    "agent"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "agent"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262750",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "AI 에이전트 평가 및 사용성 개선 리서처",
+   "team": "기술/현장지원/IT 개발/운영 지원",
+   "location": "서울",
+   "employment_type": "계약",
+   "career_type": "무관",
+   "deadline": "2026-12-27",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262750",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-18",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-18"
+   },
+   "domains": [
+    "agent",
+    "nlp",
+    "evaluation"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "agent",
+    "nlp",
+    "evaluation"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262749",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입 ",
+   "team": "건설/플랜트/Utility기술(공조/배기, 배관)",
+   "location": "전라,울산,경기/인천",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262749",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-18",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-18"
    },
    "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "lg:1002532",
+   "source": "lg",
+   "company": "LG CNS",
+   "title": "[LG CNS] AI Factory 구축/운영 분야 모집(경력)",
+   "team": "",
+   "location": "",
+   "employment_type": "",
+   "career_type": "경력",
+   "deadline": "2027-01-31",
+   "url": "https://careers.lg.com/apply/detail?id=1002532",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-18",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-18"
+   },
+   "domains": [
+    "data-analysis"
+   ],
+   "skills": [
+    "k8s"
+   ],
+   "pref_domains": [
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "k8s"
+   ]
+  },
+  {
+   "id": "coupang:8497504",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡페이] IT & AI Compliance 담당자",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497504",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-18",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-18"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "coupang:8492362",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[CES] CX 운영기획 담당자 (Customer Service & Analytics)",
+   "team": "",
+   "location": "South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8492362",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-18",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-18"
+   },
+   "domains": [
+    "data-analysis"
+   ],
    "skills": [],
    "pref_domains": [],
    "pref_skills": []
@@ -202,7 +428,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-17"
+    "fetched_at": "2026-12-18"
    },
    "domains": [],
    "skills": [],
@@ -494,7 +720,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-17"
+    "fetched_at": "2026-12-18"
    },
    "domains": [],
    "skills": [],
@@ -1527,45 +1753,6 @@
    "pref_skills": []
   },
   {
-   "id": "coupang:8428590",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡로지스틱스서비스] 밀크런 운송 관리 및 데이터 분석 담당자 모집",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8428590",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-12-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-05"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "python"
-   ]
-  },
-  {
    "id": "lgairesearch:4693138005",
    "source": "lgairesearch",
    "company": "LG AI Research",
@@ -1670,60 +1857,6 @@
    ],
    "pref_skills": [
     "aws"
-   ]
-  },
-  {
-   "id": "lgairesearch:4530367005",
-   "source": "lgairesearch",
-   "company": "LG AI Research",
-   "title": "MLOps Engineer Internship",
-   "team": "",
-   "location": "Gangseo-gu, Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.lgresearch.ai/careers?gh_jid=4530367005",
-   "tags": [],
-   "categories": [
-    "mlops"
-   ],
-   "first_seen": "2026-12-02",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-02"
-   },
-   "domains": [
-    "mlops",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "airflow",
-    "k8s",
-    "aws",
-    "gcp",
-    "azure",
-    "vllm",
-    "linux"
-   ],
-   "pref_domains": [
-    "mlops",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "airflow",
-    "aws",
-    "gcp",
-    "azure",
-    "vllm"
    ]
   },
   {
@@ -1834,7 +1967,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-17"
+    "fetched_at": "2026-12-18"
    },
    "domains": [],
    "skills": [],
@@ -2181,7 +2314,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-17"
+    "fetched_at": "2026-12-18"
    },
    "domains": [],
    "skills": [],
@@ -3228,49 +3361,6 @@
    ]
   },
   {
-   "id": "coupang:8354788",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "Senior~Staff, Data Analyst (Growth Marketing / Contract: 1년 6개월)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354788",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-11-09",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [
-    "llm",
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "python"
-   ]
-  },
-  {
    "id": "woowahan:26400",
    "source": "woowahan",
    "company": "우아한형제들",
@@ -3877,47 +3967,6 @@
    ]
   },
   {
-   "id": "coupang:8305266",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡로지스틱스서비스] Senior Business Analyst (Supply Chain Solutions)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8305266",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-30",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "tableau",
-    "powerbi"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "python"
-   ]
-  },
-  {
    "id": "coupang:8330368",
    "source": "coupang",
    "company": "Coupang",
@@ -4088,7 +4137,7 @@
    "location": "서울",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-06-30",
    "url": "https://www.skcareers.com/Recruit/Detail/R262339",
    "tags": [],
    "categories": [
@@ -4334,7 +4383,7 @@
    "location": "서울",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-06-30",
    "url": "https://www.skcareers.com/Recruit/Detail/R262196",
    "tags": [],
    "categories": [
@@ -4471,7 +4520,7 @@
    "location": "서울",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-06-30",
    "url": "https://www.skcareers.com/Recruit/Detail/R262169",
    "tags": [],
    "categories": [
@@ -5147,7 +5196,7 @@
    "location": "서울",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-06-30",
    "url": "https://www.skcareers.com/Recruit/Detail/R262015",
    "tags": [],
    "categories": [
@@ -6043,7 +6092,7 @@
    "location": "서울",
    "employment_type": "정규",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-06-30",
    "url": "https://www.skcareers.com/Recruit/Detail/R261800",
    "tags": [],
    "categories": [
@@ -6961,88 +7010,6 @@
     "python",
     "sql"
    ]
-  },
-  {
-   "id": "kakao:S-4689",
-   "source": "kakao",
-   "company": "카카오헬스케어",
-   "title": "[공동체] 카카오헬스케어 Data Engineer(Healthcare)",
-   "team": "",
-   "location": "",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://careers.kakao.com/jobs/S-4689",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-eng",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "spark",
-    "hadoop",
-    "aws",
-    "gcp"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "spark",
-    "hadoop",
-    "aws",
-    "gcp"
-   ]
-  },
-  {
-   "id": "kakao:S-4699",
-   "source": "kakao",
-   "company": "카카오헬스케어",
-   "title": "[공동체] 카카오헬스케어 AI Native EHR 개발",
-   "team": "",
-   "location": "",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://careers.kakao.com/jobs/S-4699",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
   },
   {
    "id": "kakao:S-4706",
