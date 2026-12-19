@@ -264,14 +264,20 @@
       if (!pass) return;
       phase = "download";
       msg.textContent = "공고를 불러오는 중…";
-      const enc = await fetch("data/jobmon.enc.json", {cache: "no-store"}).then(r => { if (!r.ok) throw new Error("payload"); return r.json(); });
+      const enc = await fetch("data/jobmon.enc.json", {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error("payload"); return r.json(); });
       phase = "decrypt";
       const km = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
       const key = await crypto.subtle.deriveKey(
         { name: "PBKDF2", salt: b64(enc.salt), iterations: enc.iter, hash: "SHA-256" },
         km, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
       const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(enc.nonce) }, key, b64(enc.ct));
-      const data = JSON.parse(new TextDecoder().decode(pt));
+      // "z": "gzip" marks a snapshot that was compressed before encryption (about 8x smaller download).
+      phase = "decompress";
+      if (enc.z && enc.z !== "gzip") throw new Error("format");
+      const plain = enc.z === "gzip"
+        ? await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()
+        : pt;
+      const data = JSON.parse(new TextDecoder().decode(plain));
       if (document.hidden && useDeviceLock()) return;
       if (useDeviceLock()) clearRemembered();
       else (el("gmRemember").checked ? localStorage : sessionStorage).setItem("gmpass", pass);
@@ -292,6 +298,7 @@
       msg.textContent = "";
     } catch (e) {
       if (phase === "download") msg.textContent = "공고를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.";
+      else if (phase === "decompress") msg.textContent = "이 브라우저 버전에서는 공고를 펼 수 없습니다. 페이지를 새로고침하거나 브라우저를 업데이트해 주세요.";
       else if (phase === "authenticate") msg.textContent = "기기 인증을 완료하지 못했습니다. 다시 시도하거나 비밀번호를 사용하세요.";
       else {
         clearRemembered();
@@ -334,7 +341,20 @@
   function lockWhenAway() {
     if (useDeviceLock() && !el("gm-open").hidden) lock();
   }
-  document.addEventListener("visibilitychange", () => { if (document.hidden) lockWhenAway(); });
+  // Opening a posting in a new tab hides this page. Keep the dashboard open for a short
+  // absence and lock only after AWAY_LOCK_MS, checked on return and by a timer.
+  const AWAY_LOCK_MS = 5 * 60 * 1000;
+  let hiddenAt = 0, awayTimer = 0;
+  document.addEventListener("visibilitychange", () => {
+    clearTimeout(awayTimer);
+    if (document.hidden) {
+      hiddenAt = Date.now();
+      awayTimer = setTimeout(lockWhenAway, AWAY_LOCK_MS);
+    } else {
+      if (hiddenAt && Date.now() - hiddenAt >= AWAY_LOCK_MS) lockWhenAway();
+      hiddenAt = 0;
+    }
+  });
   window.addEventListener("pagehide", lockWhenAway);
   document.getElementById("gmLock").addEventListener("click", lock);
 })();

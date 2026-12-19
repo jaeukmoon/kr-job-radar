@@ -184,6 +184,7 @@ function render() {
       <div class="row1">
         <span class="company">${esc(j.company)}</span>
         ${isNew ? '<span class="badge new">NEW</span>' : ""}
+        ${j.stale_since ? `<span class="badge due" title="이 회사 수집이 실패해 이전 공고를 그대로 보여줍니다">수집 실패 · ${esc(j.stale_since)}부터 이전 자료</span>` : ""}
         ${dueSoon ? `<span class="badge due">마감 D-${daysTo(j.deadline)}</span>` : ""}
         ${daysTo(j.deadline) !== null && daysTo(j.deadline) < 0 ? '<span class="badge due">마감일 경과</span>' : ""}
         ${m && m.score > 0 ? `<span class="badge match">매칭 ${m.score}%</span>` : ""}
