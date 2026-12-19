@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "sources_ok": [
   "sk",
   "hyundai",
@@ -7,22 +7,6 @@
  ],
  "errors": [],
  "jobs": [
-  {
-   "id": "sk:R262392",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "SAP BW/BDC/BI/Data Analytics 분야 전문가 영입",
-   "team": "Tech R&D/Solution SW",
-   "location": "서울,경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-18",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262392",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ]
-  },
   {
    "id": "sk:R262509",
    "source": "sk",
@@ -127,7 +111,7 @@
    "id": "sk:R262750",
    "source": "sk",
    "company": "SK텔레콤",
-   "title": "AI 에이전트 평가 및 사용성 개선 리서처",
+   "title": "AI 에이전트 평가 및 사용성 개선 리서치 담당자",
    "team": "기술/현장지원/IT 개발/운영 지원",
    "location": "서울",
    "employment_type": "계약",
@@ -136,7 +120,8 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262750",
    "tags": [],
    "categories": [
-    "ml"
+    "ml",
+    "research"
    ]
   },
   {
@@ -463,6 +448,22 @@
    ]
   },
   {
+   "id": "sk:R262761",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
+   "team": "IT/구축/운영/최적화",
+   "location": "울산",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262761",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
    "id": "sk:R261800",
    "source": "sk",
    "company": "티맵모빌리티",
@@ -560,6 +561,22 @@
    ]
   },
   {
+   "id": "sk:R262757",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "Machine Learning Engineer",
+   "team": "Tech R&D/ML/DL 개발",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262757",
+   "tags": [],
+   "categories": [
+    "ml"
+   ]
+  },
+  {
    "id": "hyundai:2026-N2-27",
    "source": "hyundai",
    "company": "현대자동차",
@@ -575,22 +592,6 @@
    ],
    "categories": [
     "research"
-   ]
-  },
-  {
-   "id": "hyundai:2026-N2-366",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "달 탐사 모빌리티 자율주행 소프트웨어 엔지니어",
-   "team": "연구개발 · 자율주행",
-   "location": "남양연구소",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2027-03-31",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=366",
-   "tags": [],
-   "categories": [
-    "robotics"
    ]
   },
   {

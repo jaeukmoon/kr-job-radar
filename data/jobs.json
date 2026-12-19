@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "sources_ok": [
   "naver",
   "kakao",
@@ -15,6 +15,126 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "sk:R262757",
+   "source": "sk",
+   "company": "티맵모빌리티",
+   "title": "Machine Learning Engineer",
+   "team": "Tech R&D/ML/DL 개발",
+   "location": "서울",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-06-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262757",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-19",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-19"
+   },
+   "domains": [
+    "recsys",
+    "timeseries"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "recsys",
+    "timeseries"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262761",
+   "source": "sk",
+   "company": "SK주식회사(AX)",
+   "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
+   "team": "IT/구축/운영/최적화",
+   "location": "울산",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-28",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262761",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-19",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-19"
+   },
+   "domains": [],
+   "skills": [
+    "python",
+    "java",
+    "javascript",
+    "spring"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "python",
+    "java",
+    "javascript"
+   ]
+  },
+  {
+   "id": "naver:30005818",
+   "source": "naver",
+   "company": "NAVER LABS",
+   "title": "[네이버랩스] Frontend Engineer (3D Graphics, 인턴십)",
+   "team": "Tech · AI/ML",
+   "location": "",
+   "employment_type": "인턴",
+   "career_type": "신입",
+   "deadline": "2027-01-03",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005818",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-19",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-19"
+   },
+   "domains": [
+    "agent",
+    "vision",
+    "recsys",
+    "robotics",
+    "data-eng"
+   ],
+   "skills": [
+    "python",
+    "javascript"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
   {
    "id": "sk:R262746",
    "source": "sk",
@@ -100,7 +220,7 @@
    "id": "sk:R262750",
    "source": "sk",
    "company": "SK텔레콤",
-   "title": "AI 에이전트 평가 및 사용성 개선 리서처",
+   "title": "AI 에이전트 평가 및 사용성 개선 리서치 담당자",
    "team": "기술/현장지원/IT 개발/운영 지원",
    "location": "서울",
    "employment_type": "계약",
@@ -109,7 +229,8 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262750",
    "tags": [],
    "categories": [
-    "ml"
+    "ml",
+    "research"
    ],
    "first_seen": "2026-12-18",
    "degree_requirements": {
@@ -322,48 +443,6 @@
    ]
   },
   {
-   "id": "coupang:8258113",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8258113",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-12-17",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-17"
-   },
-   "domains": [
-    "llm",
-    "data-analysis"
-   ],
-   "skills": [
-    "sql"
-   ],
-   "pref_domains": [
-    "llm",
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "sql"
-   ]
-  },
-  {
    "id": "coupang:8461778",
    "source": "coupang",
    "company": "Coupang",
@@ -428,7 +507,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-18"
+    "fetched_at": "2026-12-19"
    },
    "domains": [],
    "skills": [],
@@ -720,7 +799,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-18"
+    "fetched_at": "2026-12-19"
    },
    "domains": [],
    "skills": [],
@@ -1967,7 +2046,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-18"
+    "fetched_at": "2026-12-19"
    },
    "domains": [],
    "skills": [],
@@ -2314,7 +2393,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-18"
+    "fetched_at": "2026-12-19"
    },
    "domains": [],
    "skills": [],
@@ -3915,58 +3994,6 @@
    "pref_skills": []
   },
   {
-   "id": "sk:R262392",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "SAP BW/BDC/BI/Data Analytics 분야 전문가 영입",
-   "team": "Tech R&D/Solution SW",
-   "location": "서울,경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-18",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262392",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-31",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "data-eng",
-    "data-analysis"
-   ],
-   "skills": [
-    "aws",
-    "gcp",
-    "azure",
-    "tableau",
-    "powerbi"
-   ],
-   "pref_domains": [
-    "llm",
-    "data-eng",
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "aws",
-    "gcp",
-    "azure",
-    "tableau",
-    "powerbi"
-   ]
-  },
-  {
    "id": "coupang:8330368",
    "source": "coupang",
    "company": "Coupang",
@@ -4961,64 +4988,6 @@
    ],
    "pref_domains": [],
    "pref_skills": []
-  },
-  {
-   "id": "hyundai:2026-N2-366",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "달 탐사 모빌리티 자율주행 소프트웨어 엔지니어",
-   "team": "연구개발 · 자율주행",
-   "location": "남양연구소",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2027-03-31",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=366",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ],
-   "first_seen": "2026-09-22",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "· 컴퓨터공학, 소프트웨어공학, 로봇공학 분야에서 석사 이상의 학위를 보유하신 분"
-     }
-    ],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "vision",
-    "robotics",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "pytorch",
-    "tensorflow",
-    "cuda",
-    "vllm",
-    "linux"
-   ],
-   "pref_domains": [
-    "vision",
-    "robotics",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "pytorch",
-    "tensorflow",
-    "cuda",
-    "vllm"
-   ]
   },
   {
    "id": "toss:7996773003",
