@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Monitor — 국내 AI·ML·데이터 채용</title>
+<meta name="description" content="국내 대기업·스타트업 AI·ML·데이터 채용 공고 모음 + 브라우저 내 CV 매칭">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Job Monitor">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<script defer src="/visitor-counter.js" data-site="kr-job-radar"></script>
+</head>
+<body>
+<header>
+  <h1>Job Monitor</h1>
+  <span class="sub">국내 AI/ML/데이터 채용 · <span id="genDate"></span> 갱신</span>
+  <span class="spacer"></span>
+  <input id="search" type="search" placeholder="직무·기술·회사 검색..." aria-label="공고 검색">
+  <button class="iconbtn" id="installBtn">앱 받기</button>
+  <button class="iconbtn" id="settingsBtn" title="Claude API 설정">⚙ AI 설정</button>
+  <button class="iconbtn" id="themeToggle" title="테마 전환">◐</button>
+</header>
+
+<div class="wrap">
+  <p id="offlineNotice" class="notice" role="status" hidden></p>
+  <p id="freshnessNotice" class="notice" role="status" hidden></p>
+  <div class="tabs">
+    <button class="tab active" data-view="jobs" data-segment="large">국내 대기업</button>
+    <button class="tab" data-view="jobs" data-segment="startup">스타트업</button>
+    <button class="tab" data-view="global">🔒 주인장 개인페이지</button>
+    <button class="tab" data-view="issues">제보·이슈</button>
+  </div>
+
+  <div id="jobsView">
+  <div class="filters overview-filters">
+    <label>등록확인 기간 <select id="periodFilter"><option value="all">전체</option><option value="7">최근 7일</option><option value="30">최근 30일</option></select></label>
+    <label>공고 상태 <select id="deadlineFilter"><option value="open">마감일이 지나지 않은 공고</option><option value="all">마감 포함 전체</option></select></label>
+    <label>학위 언급 <select id="degreeFilter"><option value="all">전체</option><option value="graduate">석사 또는 박사</option><option value="masters">석사</option><option value="phd">박사</option></select></label>
+    <label>언급 위치 <select id="degreeSection"><option value="all">전체 위치</option><option value="required">기본 자격</option><option value="preferred">우대사항</option><option value="unclassified">본문·구분 미확인</option></select></label>
+    <label id="militaryLabel" hidden>전문연구요원 <select id="militaryFilter"><option value="all">전체</option><option value="any">가능 전체</option><option value="new">신규 편입 (석사 이상)</option><option value="transfer">전직 (복무 중 · 박사 취득 후)</option><option value="unstated">가능, 방식 안 적힘</option></select></label>
+    <button class="chip" id="savedOnly" aria-pressed="false">관심 공고</button>
+    <button class="iconbtn" id="resetFilters">필터 초기화</button>
+    <span id="resultCount" role="status"></span>
+  </div>
+  <p class="hint">학위가 명시된 문구를 찾습니다. 학위 또는 동등 경력 같은 대안은 원문 그대로 표시하며, 최소 학력·지원 자격 충족을 판정하지 않습니다. 미검출·미확보는 학위 무관을 뜻하지 않습니다.</p>
+  <details class="hint" id="militaryHelp" hidden>
+    <summary>전문연구요원, 나는 어떤 걸 골라야 하나요?</summary>
+    <ul>
+      <li><b>석사 졸업(예정)이고 아직 편입 전</b>이면 <b>신규 편입</b>을 고르세요. 석사 이상 학위 취득자와 석·박사 통합과정 수료자가 대상입니다.</li>
+      <li><b>다른 회사에서 전문연구요원으로 1년 6개월 이상 복무</b>했다면 <b>전직</b>을 고르세요.</li>
+      <li><b>박사과정 전문연구요원으로 편입해 박사 학위를 받은 경우</b>에도 다른 업체로 옮겨야 하므로 <b>전직</b>을 고르세요. 공고는 이 경우를 따로 적지 않으니 지원 전에 회사에 확인하세요.</li>
+      <li><b>방식 안 적힘</b>은 가능하다고만 쓰여 있거나 고용형태가 병역특례로만 등록된 공고입니다.</li>
+    </ul>
+    <p>공고에 적힌 문구만 찾으며, 배정 인원(TO)과 개인 자격은 판정하지 않습니다. 학위 조건은 위의 학위 필터와 함께 쓰면 좁힐 수 있습니다. 기준: <a href="https://www.mma.go.kr/contents.do?mc=mma0000764" target="_blank" rel="noopener">병무청 편입</a> · <a href="https://www.mma.go.kr/contents.do?mc=mma0000765" target="_blank" rel="noopener">병무청 전직</a></p>
+  </details>
+  <section class="trend" id="trend" data-scope="pref" hidden>
+    <div class="trend-head">
+      <div>
+        <h2>채용 트렌드</h2>
+        <div class="trend-sub" id="trendSub"></div>
+      </div>
+      <div class="seg" role="group" aria-label="집계 기준">
+        <button type="button" data-scope="pref" class="active" aria-pressed="true">우대사항</button>
+        <button type="button" data-scope="all" aria-pressed="false">본문 전체</button>
+      </div>
+    </div>
+    <div class="trend-body">
+      <div>
+        <div class="trend-label">분야 <em id="domScope"></em></div>
+        <div class="bars" id="domBars"></div>
+      </div>
+      <div>
+        <div class="trend-label">스킬 · 키워드 <em id="skScope"></em></div>
+        <div class="tags" id="skillTags"></div>
+      </div>
+    </div>
+    <details class="trend-details">
+      <summary>세부 분야 · 기술별 공고 수, 비율, 채용 회사 보기</summary>
+      <p class="hint">기간·회사·검색 조건을 반영합니다. 한 공고가 여러 항목에 포함되므로 비율 합계는 100%를 넘을 수 있습니다.</p>
+      <div class="table-scroll"><table><thead><tr><th>분야 / 기술</th><th>공고</th><th>분석 공고 대비</th><th>회사</th></tr></thead><tbody id="trendTable"></tbody></table></div>
+    </details>
+    <div class="trend-foot" id="trendFoot"></div>
+  </section>
+
+  <div class="filters" id="sectorChips" hidden></div>
+  <div class="filters" id="companyChips"></div>
+  <div class="filters">
+    <button class="chip" id="newOnly">NEW만</button>
+    <button class="chip" id="sortDeadline">마감임박순</button>
+    <button class="chip" id="sortMatch" style="display:none">매칭순</button>
+  </div>
+
+  <div class="layout">
+    <div id="jobList"><div class="empty">불러오는 중...</div></div>
+
+    <aside id="cvPanel">
+      <details><summary>내 CV/이력서 매칭</summary>
+      <div class="hint">이력서 텍스트를 붙여넣거나 파일(.txt/.md/.pdf)을 올리면 <b>브라우저 안에서만</b> 분석해 공고별 매칭 점수를 보여줍니다. 서버로 전송되지 않습니다.</div>
+      <textarea id="cvText" placeholder="이력서 내용을 여기에 붙여넣기..."></textarea>
+      <div class="btnrow">
+        <input type="file" id="cvFile" accept=".txt,.md,.pdf" style="display:none">
+        <button class="iconbtn" id="cvFileBtn">파일 업로드</button>
+        <button class="iconbtn" id="cvApply">매칭 계산</button>
+        <button class="iconbtn" id="cvClear">지우기</button>
+      </div>
+      <div id="cvSkills"></div>
+      <div class="privacy">
+        🔒 CV·API 키는 이 브라우저(localStorage)에만 저장됩니다.<br>
+        AI 기능 사용 시에만 본인 Claude API 키로 Anthropic에 직접 전송됩니다.
+      </div>
+      </details>
+    </aside>
+  </div>
+  </div><!-- /#jobsView -->
+
+  <div id="issuesView" hidden>
+    <div class="issue-intro">
+      <h2>제보 · 이슈</h2>
+      <p class="hint">사이트 오류나 <b>집계 안 된 공고</b>를 제보해 주세요. 등록하면 GitHub Issues로 자동 접수되고, 아래 목록에 바로 반영됩니다. (등록에는 무료 GitHub 로그인이 필요합니다.)</p>
+    </div>
+
+    <div class="issue-form">
+      <label>유형</label>
+      <select id="issueType">
+        <option value="공고누락">공고 집계 안 됨 (누락)</option>
+        <option value="사이트오류">사이트 오류 · 버그</option>
+        <option value="기타">기타 제안</option>
+      </select>
+      <label>제목</label>
+      <input id="issueTitle" type="text" placeholder="예: 카카오 ML 엔지니어 공고가 목록에 안 보여요">
+      <label>관련 회사 · 원문 링크 (선택)</label>
+      <input id="issueRef" type="text" placeholder="예: 카카오 / https://careers.kakao.com/...">
+      <label>내용</label>
+      <textarea id="issueBody" placeholder="어떤 문제인지, 어떤 공고가 누락됐는지 자세히 적어주세요."></textarea>
+      <div class="btnrow">
+        <button class="iconbtn primary" id="issueSubmit">GitHub에 제보 등록</button>
+      </div>
+      <p class="privacy">🔒 입력 내용은 이 사이트 서버로 전송되지 않습니다. 버튼을 누르면 내용이 채워진 GitHub 이슈 작성 화면이 새 탭으로 열리고, 거기서 검토 후 <b>Submit</b>하면 등록됩니다.</p>
+    </div>
+
+    <div class="issue-list-head">
+      <h3>접수된 제보</h3>
+      <button class="iconbtn" id="issueRefresh">새로고침</button>
+    </div>
+    <div id="issueList"><div class="empty">제보 탭을 열면 불러옵니다.</div></div>
+  </div>
+
+  <div id="globalView" hidden>
+    <div id="gm-locked" class="gm-lock">
+      <div class="gm-box">
+        <h2>🔒 주인장 개인페이지</h2>
+        <p class="hint" id="gmHint">처음에는 비밀번호로 열어 주세요. 지원하는 기기에서는 지문 로그인을 등록할 수 있습니다.</p>
+        <button class="iconbtn primary" id="gmBiometric" hidden>지문으로 열기</button>
+        <button class="iconbtn" id="gmFallback" hidden>비밀번호 사용</button>
+        <div id="gmPasswordForm">
+        <input type="password" id="gmPass" placeholder="passphrase" autocomplete="current-password">
+        <label class="hint" id="gmRememberLabel"><input type="checkbox" id="gmRemember"> 이 기기에서 기억</label>
+        <div class="btnrow"><button class="iconbtn primary" id="gmUnlock">열기</button></div>
+        </div>
+        <p class="hint" id="gmMsg" role="status"></p>
+      </div>
+    </div>
+    <div id="gm-open" hidden>
+      <div class="gm-bar">
+        <span id="gmInfo" class="hint"></span>
+        <button class="iconbtn" id="gmEnroll" hidden>이 기기에 지문 로그인 등록</button>
+        <button class="iconbtn" id="gmLock">🔒 잠그기</button>
+      </div>
+      <iframe id="gmFrame" title="주인장 개인페이지"></iframe>
+    </div>
+  </div>
+</div>
+
+<dialog id="installDialog" class="install-dialog" aria-labelledby="installTitle">
+  <h2 id="installTitle">Job Monitor 앱 받기</h2>
+  <p>홈 화면에 추가하면 앱처럼 바로 열 수 있습니다.</p>
+  <button id="installAction" class="iconbtn primary" hidden>이 기기에 설치</button>
+  <h3>iPhone · iPad</h3>
+  <ol><li>이 페이지를 Safari에서 엽니다.</li><li>공유 메뉴 → <b>홈 화면에 추가</b>를 누릅니다.</li><li>표시되는 경우 <b>웹 앱으로 열기</b>를 켜고 추가합니다.</li></ol>
+  <h3>Galaxy · Android</h3>
+  <ol><li>이 페이지를 Chrome 또는 Samsung Internet에서 엽니다.</li><li>설치 버튼이 표시되면 누릅니다. 또는 브라우저 메뉴에서 <b>앱 설치</b> / <b>홈 화면에 추가</b>를 선택합니다.</li><li>Samsung Internet에서는 <b>페이지 추가 → 홈 화면</b>으로 표시될 수 있습니다.</li></ol>
+  <p class="hint">카카오톡·네이버 등의 앱 안에서 열었다면 외부 브라우저로 열어 주세요. 메뉴 이름은 브라우저 버전에 따라 다를 수 있습니다. PC에서도 지원 브라우저의 주소창 설치 메뉴를 사용할 수 있습니다.</p>
+  <p id="installStatus" role="status"></p>
+  <button id="installClose" class="iconbtn">닫기</button>
+</dialog>
+
+<!-- settings modal -->
+<div class="modal-back" id="settingsModal">
+  <div class="modal">
+    <h2>Claude AI 설정 (BYOK — 본인 키 사용)</h2>
+    <label>Anthropic API 키 (<a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">발급받기</a>)</label>
+    <input id="apiKey" type="password" placeholder="sk-ant-...">
+    <label>모델</label>
+    <select id="apiModel">
+      <option value="claude-sonnet-4-6">Claude Sonnet 4.6 (권장)</option>
+      <option value="claude-haiku-4-5-20251001">Claude Haiku 4.5 (저렴/빠름)</option>
+      <option value="claude-opus-4-8">Claude Opus 4.8 (고급)</option>
+    </select>
+    <div class="privacy">키는 이 브라우저에만 저장되며, AI 버튼을 누를 때 브라우저에서 Anthropic API로 직접 호출합니다. 이 사이트 운영자는 키·CV에 접근할 수 없습니다.</div>
+    <div class="btnrow">
+      <button class="iconbtn" id="settingsSave">저장</button>
+      <button class="iconbtn" id="settingsClose">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- AI result modal -->
+<div class="modal-back" id="aiModal">
+  <div class="modal">
+    <h2 id="aiTitle">AI 분석</h2>
+    <div class="out" id="aiOut"></div>
+    <div class="btnrow">
+      <button class="iconbtn" id="aiCopy">복사</button>
+      <button class="iconbtn" id="aiClose">닫기</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  공고 정보는 각 사 채용 사이트에서 수집한 제목·메타데이터 요약이며, 상세 내용과 지원은 원문 링크에서 확인하세요.<br>
+  소스: 네이버 · 카카오 · 삼성 · 현대 · LG그룹 · SK · KT · 우아한형제들 · 토스 · LG AI연구원 · 쿠팡 · 스타트업 등 190여 곳의 자체 채용 페이지 (매일 자동 갱신) ·
+  <a href="https://github.com/jaeukmoon/kr-job-radar" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+<script src="data/jobs.js"></script>
+<script src="insights.js"></script>
+<script src="degree_filters.js"></script>
+<script src="military_filter.js"></script>
+<script src="app.js"></script>
+<script src="install.js"></script>
+<script src="dashboard_passkey.js"></script>
+<script>
+/* 🔒 주인장 개인페이지 잠금 탭 — jobmon.enc.json(AES-256-GCM) 을 WebCrypto로 복호화해 iframe 렌더 */
+(function () {
+  const el = id => document.getElementById(id);
+  const mobile = navigator.maxTouchPoints > 0 || matchMedia("(pointer: coarse)").matches;
+  let verifiedPass = "";
+  let busy = false;
+  let supportsPasskey = false;
+  function clearRemembered() {
+    sessionStorage.removeItem("gmpass"); localStorage.removeItem("gmpass");
+  }
+  function useDeviceLock() { return mobile || DashboardPasskey.registered(); }
+  function showMethods() {
+    const registered = supportsPasskey && DashboardPasskey.registered();
+    el("gmBiometric").hidden = el("gmFallback").hidden = !registered;
+    el("gmPasswordForm").hidden = registered;
+    el("gmRememberLabel").hidden = useDeviceLock();
+    el("gmEnroll").hidden = !supportsPasskey || !verifiedPass;
+    el("gmEnroll").textContent = registered ? "지문 로그인 다시 등록" : "이 기기에 지문 로그인 등록";
+    if (registered) el("gmHint").textContent = "휴대폰에 설정된 지문, 얼굴 또는 화면 잠금으로 인증하세요.";
+  }
+  if (useDeviceLock()) clearRemembered();
+  showMethods();
+  DashboardPasskey.available().then(value => { supportsPasskey = value; showMethods(); });
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  function syncFrameTheme() {
+    try {
+      const doc = document.getElementById("gmFrame").contentDocument;
+      if (!doc) return;
+      if (document.documentElement.dataset.theme === "dark") doc.documentElement.dataset.theme = "dark";
+      else delete doc.documentElement.dataset.theme;
+    } catch (e) { /* iframe not ready */ }
+  }
+  new MutationObserver(syncFrameTheme).observe(
+    document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  async function unlock(method) {
+    if (busy) return;
+    const msg = document.getElementById("gmMsg");
+    busy = true;
+    let phase = "authenticate";
+    try {
+      const pass = method === "passkey" ? await DashboardPasskey.unlock() : el("gmPass").value;
+      if (!pass) return;
+      phase = "download";
+      msg.textContent = "공고를 불러오는 중…";
+      const enc = await fetch("data/jobmon.enc.json", {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error("payload"); return r.json(); });
+      phase = "decrypt";
+      const km = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+      const key = await crypto.subtle.deriveKey(
+        { name: "PBKDF2", salt: b64(enc.salt), iterations: enc.iter, hash: "SHA-256" },
+        km, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(enc.nonce) }, key, b64(enc.ct));
+      // "z": "gzip" marks a snapshot that was compressed before encryption (about 8x smaller download).
+      phase = "decompress";
+      if (enc.z && enc.z !== "gzip") throw new Error("format");
+      const plain = enc.z === "gzip"
+        ? await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()
+        : pt;
+      const data = JSON.parse(new TextDecoder().decode(plain));
+      if (document.hidden && useDeviceLock()) return;
+      if (useDeviceLock()) clearRemembered();
+      else (el("gmRemember").checked ? localStorage : sessionStorage).setItem("gmpass", pass);
+      verifiedPass = method === "passkey" ? "" : pass;
+      el("gmPass").value = "";
+      showMethods();
+      const frame = document.getElementById("gmFrame");
+      frame.onload = syncFrameTheme;   // 잠금 대시보드 테마를 허브와 동기화
+      frame.srcdoc = data.html;
+      document.getElementById("gmInfo").textContent =
+        `${data.n_jobs} 공고 · 스냅샷 ${data.source_generated || data.generated_at}`;
+      const snapshotDay = (data.source_generated || "").slice(0, 10);
+      const age = JobInsights.daysTo(snapshotDay);
+      if (age !== null && age < -2) document.getElementById("gmInfo").textContent +=
+        ` · ${-age}일 전 수집 자료입니다. 원문의 모집 상태를 확인하세요.`;
+      document.getElementById("gm-locked").hidden = true;
+      document.getElementById("gm-open").hidden = false;
+      msg.textContent = "";
+    } catch (e) {
+      if (phase === "download") msg.textContent = "공고를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.";
+      else if (phase === "decompress") msg.textContent = "이 브라우저 버전에서는 공고를 펼 수 없습니다. 페이지를 새로고침하거나 브라우저를 업데이트해 주세요.";
+      else if (phase === "authenticate") msg.textContent = "기기 인증을 완료하지 못했습니다. 다시 시도하거나 비밀번호를 사용하세요.";
+      else {
+        clearRemembered();
+        msg.textContent = "공고를 열 수 없습니다. 현재 비밀번호로 다시 열어 주세요.";
+      }
+    } finally { busy = false; }
+  }
+  function lock() {
+    clearRemembered();
+    verifiedPass = "";
+    document.getElementById("gmFrame").srcdoc = "";
+    document.getElementById("gmPass").value = "";
+    document.getElementById("gm-open").hidden = true;
+    document.getElementById("gm-locked").hidden = false;
+    el("gmMsg").textContent = "";
+    showMethods();
+  }
+  window.__globalInit = function () {
+    if (useDeviceLock() || !el("gm-open").hidden || busy) return;
+    const saved = sessionStorage.getItem("gmpass") || localStorage.getItem("gmpass");
+    if (saved) { el("gmPass").value = saved; unlock("password"); }
+  };
+  el("gmUnlock").addEventListener("click", () => unlock("password"));
+  el("gmPass").addEventListener("keydown", e => { if (e.key === "Enter") unlock("password"); });
+  el("gmBiometric").addEventListener("click", () => unlock("passkey"));
+  el("gmFallback").addEventListener("click", () => { el("gmPasswordForm").hidden = false; el("gmPass").focus(); });
+  el("gmEnroll").addEventListener("click", async () => {
+    if (!verifiedPass || busy) return;
+    const pass = verifiedPass;
+    busy = true;
+    lock();
+    try {
+      await DashboardPasskey.enroll(pass);
+      showMethods();
+      el("gmMsg").textContent = "등록했습니다. 지문으로 열기를 눌러 주세요.";
+    } catch (error) {
+      el("gmMsg").textContent = error.name === "Error" ? error.message : "등록을 완료하지 못했습니다. 비밀번호로 열어 다시 등록할 수 있습니다.";
+    } finally { busy = false; }
+  });
+  function lockWhenAway() {
+    if (useDeviceLock() && !el("gm-open").hidden) lock();
+  }
+  // Opening a posting in a new tab hides this page. Keep the dashboard open for a short
+  // absence and lock only after AWAY_LOCK_MS, checked on return and by a timer.
+  const AWAY_LOCK_MS = 5 * 60 * 1000;
+  let hiddenAt = 0, awayTimer = 0;
+  document.addEventListener("visibilitychange", () => {
+    clearTimeout(awayTimer);
+    if (document.hidden) {
+      hiddenAt = Date.now();
+      awayTimer = setTimeout(lockWhenAway, AWAY_LOCK_MS);
+    } else {
+      if (hiddenAt && Date.now() - hiddenAt >= AWAY_LOCK_MS) lockWhenAway();
+      hiddenAt = 0;
+    }
+  });
+  window.addEventListener("pagehide", lockWhenAway);
+  document.getElementById("gmLock").addEventListener("click", lock);
+})();
+</script>
+</body>
+</html>
