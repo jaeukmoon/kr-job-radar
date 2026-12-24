@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "sources_ok": [
   "naver",
   "kakao",
@@ -209,6 +209,51 @@
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "greeting@career.spoonlabs.com:249488",
+   "source": "greeting@career.spoonlabs.com",
+   "company": "스푼랩스",
+   "title": "[Vigloo] AI 크리에이터 (1년 계약직)",
+   "team": "AI",
+   "location": "SpoonLabs Seoul HQ",
+   "employment_type": "계약직",
+   "career_type": "경력무관",
+   "deadline": "상시",
+   "url": "https://career.spoonlabs.com/ko/o/249488",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "platform",
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [
+    "llm"
+   ],
+   "skills": [
+    "aws"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "aws"
+   ]
+  },
   {
    "id": "greeting@career.gangnamunni.com:167209",
    "source": "greeting@career.gangnamunni.com",
@@ -2209,7 +2254,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -2405,7 +2450,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -4631,7 +4676,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -6845,7 +6890,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -6885,7 +6930,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -9868,7 +9913,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -9908,7 +9953,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -9948,7 +9993,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -9988,7 +10033,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -10029,7 +10074,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -10118,7 +10163,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -29092,7 +29137,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -30208,7 +30253,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -30535,7 +30580,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -31709,7 +31754,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
@@ -32096,7 +32141,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-23"
+    "fetched_at": "2026-12-24"
    },
    "domains": [],
    "skills": [],
