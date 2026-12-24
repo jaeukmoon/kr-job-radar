@@ -1,4 +1,4 @@
-/* KR Job Radar — dashboard + in-browser CV matching + BYOK Claude */
+/* KR Job Radar — dashboard + in-browser skill matching */
 "use strict";
 
 /* ---------------------------------------------------------- data load -- */
@@ -8,8 +8,9 @@ let state = { segment: "large", sector: "all", military: "all", company: "all", 
               degree: "all", degreeSection: "all", trendScope: "pref", trendFilter: null, period: "all", deadline: "open", savedOnly: false };
 let savedJobs = new Set();
 try { savedJobs = new Set(JSON.parse(localStorage.getItem("kjr_saved") || "[]")); } catch (_) {}
-let cvSkills = [];          // extracted skill ids from CV
-let matchScores = {};       // job id -> {score, hits[]}
+let matchScores = new Map();   // job id -> result of SkillMatch score()
+// The Claude API features are gone: do not leave a visitor's key or resume text behind in the browser.
+for (const key of ["kjr_api_key", "kjr_api_model", "kjr_cv"]) localStorage.removeItem(key);
 
 async function init() {
   if (!DATA) {
@@ -28,8 +29,9 @@ async function init() {
   notice.textContent = age === null ? "국내 공고 수집 날짜를 확인할 수 없습니다." :
     `국내 공고는 ${-age}일 전 수집 자료입니다. 최신 모집 상태는 원문을 확인해 주세요.`;
   renderChips();
-  restoreCv();
   render();
+  renderProfile();
+  if (hasProfile()) applyProfile();
 }
 
 /* ------------------------------------------------- 대기업 / 스타트업 -- */
@@ -199,7 +201,7 @@ function visibleJobs() {
     list = [...list].sort((a, b) =>
       (a.deadline === "상시" ? "9999" : a.deadline).localeCompare(b.deadline === "상시" ? "9999" : b.deadline));
   } else if (state.sort === "match") {
-    list = [...list].sort((a, b) => (matchScores[b.id]?.score || 0) - (matchScores[a.id]?.score || 0));
+    list = [...list].sort((a, b) => (matchScores.get(b.id)?.fit || 0) - (matchScores.get(a.id)?.fit || 0));
   } else {
     list = [...list].sort((a, b) => b.first_seen.localeCompare(a.first_seen));
   }
@@ -216,7 +218,7 @@ function render() {
   for (const j of list) {
     const isNew = j.first_seen === today;
     const dueSoon = daysTo(j.deadline) !== null && daysTo(j.deadline) <= 7 && daysTo(j.deadline) >= 0;
-    const m = matchScores[j.id];
+    const m = matchScores.get(j.id);
     const doms = (j.domains || []).map(id => `<span class="jd">${esc(taxName("domains", id))}</span>`).join("");
     const pset = new Set(j.pref_skills || []);
     const sks = (j.skills || []).slice(0, 6).map(id =>
@@ -229,7 +231,7 @@ function render() {
         ${j.stale_since ? `<span class="badge due" title="이 회사 수집이 실패해 이전 공고를 그대로 보여줍니다">수집 실패 · ${esc(j.stale_since)}부터 이전 자료</span>` : ""}
         ${dueSoon ? `<span class="badge due">마감 D-${daysTo(j.deadline)}</span>` : ""}
         ${daysTo(j.deadline) !== null && daysTo(j.deadline) < 0 ? '<span class="badge due">마감일 경과</span>' : ""}
-        ${m && m.score > 0 ? `<span class="badge match">매칭 ${m.score}%</span>` : ""}
+        ${m ? `<span class="badge match ${m.level}">${LEVEL_NAMES[m.level]}</span>` : ""}
       </div>
       <h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
       <div class="meta">
@@ -239,14 +241,12 @@ function render() {
         <span>${j.deadline === "채용시 마감" ? "채용 시 마감" : `마감 ${esc(j.deadline)}`}</span>
         <span>등록확인 ${esc(j.first_seen)}</span>
       </div>
-      ${m && m.hits.length ? `<div class="mk">${m.hits.map(h => `<span>${esc(h)}</span>`).join("")}</div>` : ""}
+      ${matchMarkup(j)}
       ${(doms || sks) ? `<div class="jtags">${doms}${sks}</div>` : ""}
       ${state.segment === "startup" ? MilitaryFilter.markup(j, esc) : ""}
       ${DegreeFilters.markup(j, esc)}
       <div class="actions">
         <button class="iconbtn save-job" data-job-id="${esc(j.id)}" aria-pressed="${savedJobs.has(j.id)}">${savedJobs.has(j.id) ? "관심 해제" : "관심 저장"}</button>
-        <button class="iconbtn" onclick="aiAnalyze('${esc(j.id)}')">AI 적합도 분석</button>
-        <button class="iconbtn" onclick="aiTailor('${esc(j.id)}')">CV 맞춤 제안</button>
       </div>
     </div>`);
   }
@@ -260,84 +260,99 @@ function esc(s) {
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-/* -------------------------------------------------- CV skill matching -- */
-/* Skill dictionary: id, display, aliases (lowercase substring match). */
-const SKILLS = [
-  ["python", "Python", ["python", "파이썬"]],
-  ["cpp", "C++", ["c++"]],
-  ["java", "Java", ["java ", "java,", "java/", "자바"]],
-  ["javascript", "JS/TS", ["javascript", "typescript", "node.js"]],
-  ["pytorch", "PyTorch", ["pytorch", "torch"]],
-  ["tensorflow", "TensorFlow", ["tensorflow", "keras"]],
-  ["ml", "머신러닝", ["machine learning", "머신러닝", "기계학습", " ml "]],
-  ["dl", "딥러닝", ["deep learning", "딥러닝", "neural network", "신경망"]],
-  ["llm", "LLM", ["llm", "large language", "gpt", "claude", "언어모델", "sllm", "rag", "파인튜닝", "fine-tun", "finetun"]],
-  ["nlp", "NLP", ["nlp", "자연어", "natural language"]],
-  ["cv", "Computer Vision", ["computer vision", "컴퓨터비전", "컴퓨터 비전", "vision", "이미지 인식", "object detection", "segmentation"]],
-  ["rl", "강화학습", ["reinforcement learning", "강화학습", " rl ", "rlhf"]],
-  ["timeseries", "시계열", ["time series", "time-series", "시계열", "forecasting", "예측 모델"]],
-  ["recsys", "추천시스템", ["recommendation", "recsys", "추천"]],
-  ["search", "검색", ["search", "검색", "retrieval", "ranking"]],
-  ["speech", "음성", ["speech", "음성", "asr", "tts", "audio"]],
-  ["robotics", "로보틱스", ["robotics", "로보틱스", "로봇", "slam", "자율주행", "autonomous"]],
-  ["mlops", "MLOps", ["mlops", "kubeflow", "mlflow", "model serving", "모델 서빙", "sagemaker", "vertex"]],
-  ["data-eng", "데이터 엔지니어링", ["data engineer", "데이터 엔지니어", "etl", "airflow", "spark", "hadoop", "kafka", "데이터 파이프라인", "data pipeline"]],
-  ["data-analysis", "데이터 분석", ["data analy", "데이터 분석", "데이터분석", "a/b test", "ab test", "통계", "statistics", "bi ", "tableau", "looker"]],
-  ["sql", "SQL/DB", ["sql", "database", "bigquery", "redshift", "snowflake"]],
-  ["cloud", "클라우드", ["aws", "gcp", "azure", "cloud", "클라우드"]],
-  ["k8s", "Docker/K8s", ["kubernetes", "k8s", "docker", "컨테이너"]],
-  ["distributed", "분산학습", ["distributed", "분산", "multi-gpu", "deepspeed", "fsdp", "megatron", "slurm"]],
-  ["research", "연구/논문", ["research", "논문", "paper", "publication", "phd", "박사", "석사", "neurips", "icml", "cvpr", "acl", "aaai"]],
-  ["backend", "백엔드", ["backend", "백엔드", "server", "서버 개발", "api 개발", "spring", "django", "fastapi"]],
-  ["frontend", "프론트엔드", ["frontend", "프론트엔드", "react", "vue"]],
-];
+/* ------------------------------------------------------ skill matching -- */
+const LEVEL_NAMES = { high: "잘 맞음", mid: "보통", low: "낮음" };
+const SKILL_CHIPS = 18;   // the most requested skills; the rest open on request
+let matcher = null, allSkills = false;
+let profile = { tags: [], words: [], years: null };
+try { profile = { ...profile, ...JSON.parse(localStorage.getItem("kjr_profile") || "{}") }; } catch (_) {}
 
-function extractSkills(text) {
-  const hay = " " + text.toLowerCase().replace(/\s+/g, " ") + " ";
-  return SKILLS.filter(([, , aliases]) => aliases.some(a => hay.includes(a))).map(([id]) => id);
-}
-
-function scoreJobs() {
-  matchScores = {};
-  if (!cvSkills.length) return;
-  for (const j of jobs) {
-    const jobText = (j.title + " " + (j.tags || []).join(" ") + " " + j.team).toLowerCase();
-    const jobSkills = SKILLS.filter(([, , aliases]) => aliases.some(a => jobText.includes(a)));
-    if (!jobSkills.length) { matchScores[j.id] = { score: 0, hits: [] }; continue; }
-    const hits = jobSkills.filter(([id]) => cvSkills.includes(id));
-    matchScores[j.id] = {
-      score: Math.round(100 * hits.length / jobSkills.length),
-      hits: hits.map(([, name]) => name),
-    };
+/* The word index is only downloaded by visitors who use the matching. */
+async function loadMatcher() {
+  if (!matcher) {
+    const response = await fetch("data/match.json");
+    if (!response.ok) throw new Error(`match.json ${response.status}`);
+    matcher = SkillMatch.create(jobs, await response.json());
   }
+  return matcher;
+}
+function matchNote(text) { document.getElementById("matchNote").textContent = text; }
+function hasProfile() { return profile.tags.length + profile.words.length > 0; }
+
+function renderProfile() {
+  const uses = {};
+  for (const j of jobs) for (const id of j.skills || []) uses[id] = (uses[id] || 0) + 1;
+  const skills = Object.keys(DATA.taxonomy.skills).sort((a, b) => (uses[b] || 0) - (uses[a] || 0));
+  const shown = allSkills ? skills : skills.filter((id, i) => i < SKILL_CHIPS || profile.tags.includes(id));
+  const chip = (id, name) => `<button class="chip${profile.tags.includes(id) ? " active" : ""}" data-tag="${id}" aria-pressed="${profile.tags.includes(id)}">${esc(name)}</button>`;
+  document.getElementById("matchDomains").innerHTML = Object.entries(DATA.taxonomy.domains).map(([id, name]) => chip(id, name)).join("");
+  document.getElementById("matchSkills").innerHTML = shown.map(id => chip(id, DATA.taxonomy.skills[id])).join("") +
+    (shown.length < skills.length ? `<button class="chip more" data-more>${skills.length - shown.length}개 더 보기</button>` : "");
+  const steps = [8, 5, 3, 1, 0];
+  document.getElementById("matchYears").value = profile.years == null ? "" : String(steps.find(n => profile.years >= n));
+  document.getElementById("matchWords").innerHTML = profile.words.map((w, i) =>
+    `<button class="chip active" data-word="${i}" aria-label="${esc(w)} 빼기">${esc(w)} ×</button>`).join("");
 }
 
-function applyCv() {
-  const text = document.getElementById("cvText").value.trim();
-  if (!text) { alert("이력서 텍스트를 먼저 입력하세요."); return; }
-  localStorage.setItem("kjr_cv", text);
-  cvSkills = extractSkills(text);
-  document.getElementById("cvSkills").innerHTML =
-    cvSkills.length
-      ? cvSkills.map(id => `<span>${esc(SKILLS.find(s => s[0] === id)[1])}</span>`).join("")
-      : '<span style="background:none;color:var(--muted)">인식된 기술 키워드 없음 — 기술 스택을 CV에 명시해보세요</span>';
-  scoreJobs();
+/* Score every posting for the current profile and sort by fit. */
+async function applyProfile(note = "") {
+  localStorage.setItem("kjr_profile", JSON.stringify(profile));
+  renderProfile();
+  if (!hasProfile()) {
+    matchScores = new Map();
+    matchNote(note);
+    document.getElementById("sortMatch").style.display = "none";
+    setSort("recent");
+    return;
+  }
+  try { await loadMatcher(); }
+  catch (_) { matchNote("매칭 자료를 내려받지 못했습니다. 연결을 확인하고 다시 눌러 주세요."); return; }
+  matchScores = matcher.score(profile);
+  const count = segment => jobs.filter(j => (j.segment || "large") === segment && matchScores.get(j.id).level === "high").length;
+  matchNote(`${note ? note + " " : ""}` + (profile.tags.length + profile.words.length === 1
+    ? "하나만 고르면 정확히 가리기 어렵습니다. 2개 이상 골라 주세요."
+    : `잘 맞는 공고: 국내 대기업 ${count("large")}건, 스타트업 ${count("startup")}건`));
   document.getElementById("sortMatch").style.display = "";
   setSort("match");
 }
 
-function restoreCv() {
-  const saved = localStorage.getItem("kjr_cv");
-  if (saved) {
-    document.getElementById("cvText").value = saved;
-    cvSkills = extractSkills(saved);
-    if (cvSkills.length) {
-      document.getElementById("cvSkills").innerHTML =
-        cvSkills.map(id => `<span>${esc(SKILLS.find(s => s[0] === id)[1])}</span>`).join("");
-      scoreJobs();
-      document.getElementById("sortMatch").style.display = "";
-    }
-  }
+async function addWord() {
+  const input = document.getElementById("matchWord");
+  const word = input.value.replace(/\s+/g, " ").trim().slice(0, 40);
+  if (!word) return;
+  try { await loadMatcher(); }
+  catch (_) { matchNote("매칭 자료를 내려받지 못했습니다. 연결을 확인하고 다시 눌러 주세요."); return; }
+  input.value = "";
+  // A word the dictionary knows becomes its chip, so 파이썬 and Python count once.
+  const known = matcher.tagsIn(word).filter(id => !profile.tags.includes(id));
+  if (known.length) profile.tags.push(...known);
+  else if (matcher.tagsIn(word).length || profile.words.includes(word)) return matchNote(`"${word}"은(는) 이미 선택되어 있습니다.`);
+  else if (!matcher.postingsWith(word).size) return matchNote(`"${word}"이(가) 나오는 공고가 없습니다.`);
+  else profile.words.push(word);
+  applyProfile();
+}
+
+async function applyCv() {
+  const text = document.getElementById("cvText").value.trim();
+  if (!text) { alert("이력서 텍스트를 먼저 입력하세요."); return; }
+  try { await loadMatcher(); }
+  catch (_) { matchNote("매칭 자료를 내려받지 못했습니다. 연결을 확인하고 다시 눌러 주세요."); return; }
+  const { tags: found, years } = matcher.readResume(text);
+  if (!found.length) return matchNote("이력서에서 아는 기술을 찾지 못했습니다. 위에서 직접 골라 주세요.");
+  profile.tags = found;
+  profile.years = years;
+  applyProfile(`이력서에서 ${found.length}개를 찾았습니다. 맞지 않는 것은 눌러서 빼세요.`);
+}
+
+function matchMarkup(job) {
+  const m = matchScores.get(job.id);
+  if (!m) return "";
+  const names = ids => ids.map(id => esc(DATA.taxonomy.domains[id] || DATA.taxonomy.skills[id])).join(", ");
+  const hits = [names(m.tags), m.words.map(esc).join(", ")].filter(Boolean).join(", ");
+  if (!hits) return "";
+  const years = m.tooFew ? `<div class="match-years-short">경력 ${job.min_years}년 이상을 찾는 공고입니다</div>` : "";
+  return `<div class="match-why"><div><b>맞는 키워드</b> ${hits}</div>` + years +
+    (m.missing.length ? `<div><b>공고에 있지만 선택하지 않은 기술</b> ${names(m.missing.slice(0, 6))}${m.missing.length > 6 ? ` 외 ${m.missing.length - 6}개` : ""}</div>` : "") + "</div>";
 }
 
 /* ------------------------------------------------------- file upload -- */
@@ -374,85 +389,6 @@ function loadPdfJs() {
     document.head.appendChild(s);
   });
 }
-
-/* ------------------------------------------------------- BYOK Claude -- */
-function apiConfig() {
-  return {
-    key: localStorage.getItem("kjr_api_key") || "",
-    model: localStorage.getItem("kjr_api_model") || "claude-sonnet-4-6",
-  };
-}
-
-async function callClaude(system, user) {
-  const { key, model } = apiConfig();
-  if (!key) {
-    openModal("settingsModal");
-    throw new Error("no-key");
-  }
-  const res = await fetch("https://api.anthropic.com/v1/messages", {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      "x-api-key": key,
-      "anthropic-version": "2023-06-01",
-      "anthropic-dangerous-direct-browser-access": "true",
-    },
-    body: JSON.stringify({
-      model, max_tokens: 1500, system,
-      messages: [{ role: "user", content: user }],
-    }),
-  });
-  if (!res.ok) {
-    const t = await res.text();
-    throw new Error(`API ${res.status}: ${t.slice(0, 300)}`);
-  }
-  const d = await res.json();
-  return d.content.map(c => c.text || "").join("");
-}
-
-function jobById(id) { return jobs.find(j => j.id === id); }
-
-function jobBrief(j) {
-  return `회사: ${j.company}\n공고 제목: ${j.title}\n` +
-    (j.team ? `조직: ${j.team}\n` : "") +
-    (j.location ? `근무지: ${j.location}\n` : "") +
-    `마감: ${j.deadline}\n원문: ${j.url}`;
-}
-
-async function aiRun(title, system, user) {
-  document.getElementById("aiTitle").textContent = title;
-  document.getElementById("aiOut").innerHTML = '<span class="spin">◌</span> 분석 중...';
-  openModal("aiModal");
-  try {
-    const out = await callClaude(system, user);
-    document.getElementById("aiOut").textContent = out;
-  } catch (e) {
-    if (e.message === "no-key") { closeModal("aiModal"); return; }
-    document.getElementById("aiOut").textContent = "오류: " + e.message;
-  }
-}
-
-window.aiAnalyze = function (id) {
-  const j = jobById(id);
-  const cv = document.getElementById("cvText").value.trim();
-  if (!cv) { alert("좌측 CV 패널에 이력서를 먼저 입력하세요."); return; }
-  aiRun(`AI 적합도 분석 — ${j.company}`,
-    "당신은 한국 대기업 채용 전문 커리어 코치입니다. 지원자의 CV와 공고 정보를 보고 적합도를 냉정하게 평가하세요. 공고 제목/회사에서 유추되는 요구역량 기준으로 (1) 적합도 점수(0~100)와 근거, (2) 강점 3개, (3) 부족한 부분과 보완 방법, (4) 서류 통과 확률을 높일 핵심 어필 포인트를 한국어로 간결히 답하세요.",
-    `[공고]\n${jobBrief(j)}\n\n[지원자 CV]\n${cv.slice(0, 8000)}`);
-};
-
-window.aiTailor = function (id) {
-  const j = jobById(id);
-  const cv = document.getElementById("cvText").value.trim();
-  if (!cv) { alert("좌측 CV 패널에 이력서를 먼저 입력하세요."); return; }
-  aiRun(`CV 맞춤 제안 — ${j.company}`,
-    "당신은 한국 대기업 서류전형에 정통한 이력서 컨설턴트입니다. 아래 공고에 맞춰 CV를 어떻게 수정할지 제안하세요: (1) 이 공고에 맞게 강조 순서를 바꿀 항목, (2) 문장 단위 수정 제안 3~5개 (원문 → 수정문 형식), (3) 추가하면 좋을 키워드, (4) 삭제/축소할 항목. 사실을 지어내지 말고 CV에 있는 내용만 재구성하세요. 한국어로 답하세요.",
-    `[공고]\n${jobBrief(j)}\n\n[현재 CV]\n${cv.slice(0, 8000)}`);
-};
-
-/* -------------------------------------------------------------- modal -- */
-function openModal(id) { document.getElementById(id).classList.add("open"); }
-function closeModal(id) { document.getElementById(id).classList.remove("open"); }
 
 /* --------------------------------------------------------- listeners -- */
 function setSort(mode) {
@@ -519,15 +455,26 @@ document.querySelectorAll("#trend .seg button").forEach(b => b.addEventListener(
   render();
 }));
 
-document.getElementById("cvApply").addEventListener("click", applyCv);
-document.getElementById("cvClear").addEventListener("click", () => {
-  document.getElementById("cvText").value = "";
-  document.getElementById("cvSkills").innerHTML = "";
-  localStorage.removeItem("kjr_cv");
-  cvSkills = []; matchScores = {};
-  document.getElementById("sortMatch").style.display = "none";
-  setSort("recent");
+document.getElementById("cvPanel").addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (!chip) return;
+  if (chip.dataset.more !== undefined) { allSkills = true; return renderProfile(); }
+  if (chip.dataset.word !== undefined) profile.words.splice(Number(chip.dataset.word), 1);
+  else if (profile.tags.includes(chip.dataset.tag)) profile.tags = profile.tags.filter(id => id !== chip.dataset.tag);
+  else profile.tags.push(chip.dataset.tag);
+  applyProfile();
 });
+document.getElementById("matchYears").addEventListener("change", e => {
+  profile.years = e.target.value === "" ? null : Number(e.target.value);
+  applyProfile();
+});
+document.getElementById("matchAdd").addEventListener("submit", e => { e.preventDefault(); addWord(); });
+document.getElementById("matchClear").addEventListener("click", () => {
+  profile = { tags: [], words: [], years: null };
+  document.getElementById("cvText").value = "";
+  applyProfile();
+});
+document.getElementById("cvApply").addEventListener("click", applyCv);
 document.getElementById("cvFileBtn").addEventListener("click", () => document.getElementById("cvFile").click());
 document.getElementById("cvFile").addEventListener("change", async e => {
   if (!e.target.files[0]) return;
@@ -536,23 +483,6 @@ document.getElementById("cvFile").addEventListener("change", async e => {
     applyCv();
   } catch (err) { /* alert shown in readCvFile */ }
 });
-
-document.getElementById("settingsBtn").addEventListener("click", () => {
-  document.getElementById("apiKey").value = apiConfig().key;
-  document.getElementById("apiModel").value = apiConfig().model;
-  openModal("settingsModal");
-});
-document.getElementById("settingsSave").addEventListener("click", () => {
-  localStorage.setItem("kjr_api_key", document.getElementById("apiKey").value.trim());
-  localStorage.setItem("kjr_api_model", document.getElementById("apiModel").value);
-  closeModal("settingsModal");
-});
-document.getElementById("settingsClose").addEventListener("click", () => closeModal("settingsModal"));
-document.getElementById("aiClose").addEventListener("click", () => closeModal("aiModal"));
-document.getElementById("aiCopy").addEventListener("click", () =>
-  navigator.clipboard.writeText(document.getElementById("aiOut").textContent));
-document.querySelectorAll(".modal-back").forEach(m =>
-  m.addEventListener("click", e => { if (e.target === m) m.classList.remove("open"); }));
 
 document.getElementById("themeToggle").addEventListener("click", () => {
   const root = document.documentElement;

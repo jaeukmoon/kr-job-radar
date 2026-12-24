@@ -2,6 +2,9 @@
 (function (root) {
   "use strict";
   const UPDATES = [
+    {id: "skill-match", date: "2026-12-24", title: "나와 맞는 공고 찾기",
+      text: "내 분야와 기술을 고르거나 이력서를 붙여넣으면 잘 맞는 공고부터 보여드립니다. 이력서는 어디에도 전송하거나 저장하지 않습니다.",
+      go: {label: "맞는 공고 찾기", view: "jobs", segment: "startup", panel: "matchBox"}},
     // Listed only once the alert button is live (see ENDPOINT in alerts.js).
     {id: "email-alerts", date: "2026-12-24", title: "메일 알림", needs: "alertOpen",
       text: "원하는 필터를 고르고 '이 조건으로 메일 알림'을 누르면, 조건에 맞는 새 공고가 올라온 날 메일로 알려드립니다.",
@@ -37,11 +40,15 @@
   el("updateList").addEventListener("click", event => {
     const button = event.target.closest("[data-update]");
     if (!button) return;
-    const {view, segment, military} = listed[button.dataset.update].go;
+    const {view, segment, military, panel} = listed[button.dataset.update].go;
     switchView(view, segment);
     if (military) {
       el("militaryFilter").value = military;
       el("militaryFilter").dispatchEvent(new Event("change"));
+    }
+    if (panel) {
+      el(panel).open = true;
+      el(panel).scrollIntoView({block: "center"});
     }
   });
   root.openUpdates = () => {

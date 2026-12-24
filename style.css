@@ -84,22 +84,22 @@ header .spacer { flex: 1; }
 .badge.new { background: var(--green-soft); color: var(--green); }
 .badge.due { background: var(--amber-soft); color: var(--amber); }
 .badge.own { border: 1px solid var(--border); color: var(--muted); }
-.badge.match { background: var(--accent-soft); color: var(--accent); }
+.badge.match.high { background: var(--accent); color: #fff; }
+.badge.match.mid { background: var(--accent-soft); color: var(--accent); }
+.badge.match.low { border: 1px solid var(--border); color: var(--muted); font-weight: 400; }
 .job h3 { font-size: 0.98rem; margin: 3px 0 5px; }
 .job h3 a { text-decoration: none; }
 .job h3 a:hover { text-decoration: underline; }
 .job .meta { color: var(--muted); font-size: 0.8rem; display: flex; gap: 12px; flex-wrap: wrap; }
-.job .mk { margin-top: 6px; display: flex; gap: 6px; flex-wrap: wrap; }
-.job .mk span {
-  font-size: 0.72rem; background: var(--accent-soft); color: var(--accent);
-  padding: 1px 8px; border-radius: 999px;
-}
+.job .match-why { margin-top: 8px; font-size: 0.78rem; line-height: 1.55; }
+.job .match-why b { color: var(--muted); font-weight: 600; margin-right: 4px; }
 .job .actions { margin-top: 8px; display: flex; gap: 8px; }
 .job .actions button { font-size: 0.78rem; padding: 4px 10px; }
 
 /* CV side panel */
 #cvPanel {
   flex: 0 0 330px; position: sticky; top: 74px;
+  max-height: calc(100vh - 90px); overflow-y: auto;
   background: var(--card); border: 1px solid var(--border); border-radius: 12px;
   padding: 16px;
 }
@@ -111,36 +111,18 @@ header .spacer { flex: 1; }
   background: var(--bg); color: var(--text); font-size: 0.82rem;
 }
 #cvPanel .btnrow { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
-#cvSkills { margin-top: 10px; display: flex; gap: 5px; flex-wrap: wrap; }
-#cvSkills span {
-  font-size: 0.74rem; background: var(--green-soft); color: var(--green);
-  padding: 2px 9px; border-radius: 999px;
-}
+.match-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.match-chips .chip { font-size: 0.78rem; padding: 4px 10px; }
+.match-add { display: flex; gap: 6px; margin-bottom: 10px; }
+.match-add input { flex: 1; min-width: 0; padding: 7px 10px; font-size: 0.85rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); }
+.match-cv { margin-bottom: 10px; font-size: 0.85rem; }
+.match-cv textarea { margin-top: 8px; }
+.match-years { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 0.85rem; }
+.match-years select { flex: 1; padding: 7px 10px; font-size: 0.85rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); }
+.job .match-years-short { color: var(--amber); font-weight: 600; }
+#matchNote { margin-bottom: 10px; font-size: 0.82rem; font-weight: 600; }
+#matchNote:empty { display: none; }
 .privacy { margin-top: 12px; font-size: 0.72rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 8px; }
-
-/* modal */
-.modal-back {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 50;
-  display: none; align-items: center; justify-content: center; padding: 20px;
-}
-.modal-back.open { display: flex; }
-.modal {
-  background: var(--card); color: var(--text); border-radius: 14px;
-  max-width: 720px; width: 100%; max-height: 85vh; overflow-y: auto; padding: 20px;
-}
-.modal h2 { font-size: 1rem; margin-bottom: 12px; }
-.modal label { display: block; font-size: 0.82rem; margin: 10px 0 4px; color: var(--muted); }
-.modal input, .modal select {
-  width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px;
-  background: var(--bg); color: var(--text); font-size: 0.88rem;
-}
-.modal .out {
-  white-space: pre-wrap; font-size: 0.86rem; background: var(--bg);
-  border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin-top: 10px;
-}
-.modal .btnrow { display: flex; gap: 8px; margin-top: 14px; justify-content: flex-end; }
-.spin { display: inline-block; animation: spin 1s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
 
 /* tabs */
 .tabs { display: flex; gap: 4px; margin-bottom: 16px; border-bottom: 1px solid var(--border); }
@@ -196,7 +178,7 @@ footer a { color: var(--accent); }
 
 @media (max-width: 900px) {
   .layout { flex-direction: column-reverse; }
-  #cvPanel { position: static; flex: none; width: 100%; }
+  #cvPanel { position: static; flex: none; width: 100%; max-height: none; }
 }
 
 /* ---------------------------------------------------- 채용 트렌드 패널 -- */
@@ -342,6 +324,7 @@ summary { cursor: pointer; font-size: .9rem; font-weight: 600; padding: 8px 0; }
   .tab { padding: 10px 6px; font-size: .8rem; word-break: keep-all; }
   .trend { padding: 14px 12px; }
   .chip, .iconbtn, .seg button { min-height: 40px; }
+  .match-add input, #cvText, .match-years select { font-size: 16px; }
   #companyChips, #sectorChips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 7px; }
   #companyChips .chip, #sectorChips .chip { flex-shrink: 0; }
   .overview-filters select { max-width: 100%; }
