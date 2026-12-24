@@ -205,10 +205,316 @@
   "ninehire@fitpet.ninehire.site",
   "ninehire@classum.ninehire.site",
   "sk",
+  "hyundai",
   "samsung"
  ],
  "errors": [],
  "jobs": [
+  {
+   "id": "toss:7569841003",
+   "source": "toss",
+   "company": "토스인사이트",
+   "title": "Strategy Manager",
+   "team": "R&D",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=7569841003",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "toss:6404053003",
+   "source": "toss",
+   "company": "토스인사이트",
+   "title": "Research Fellow (Financial Innovation)",
+   "team": "R&D",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=6404053003",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "toss:7675099003",
+   "source": "toss",
+   "company": "토스인사이트",
+   "title": "Research Fellow (Digital Finance)",
+   "team": "R&D",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=7675099003",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "kakao:S-4712",
+   "source": "kakao",
+   "company": "카카오모빌리티",
+   "title": "[공동체] 카카오모빌리티 MLOps 엔지니어",
+   "team": "",
+   "location": "",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "2027-02-01",
+   "url": "https://careers.kakao.com/jobs/S-4712",
+   "tags": [],
+   "categories": [
+    "mlops"
+   ],
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "mlops",
+    "data-eng"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "k8s",
+    "gcp"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "mlops"
+   ],
+   "pref_skills": []
+  },
+  {
+   "id": "greeting@nextsecurities.career.greetinghr.com:248804",
+   "source": "greeting@nextsecurities.career.greetinghr.com",
+   "company": "넥스트증권",
+   "title": "Backend Engineer (Recommendation)",
+   "team": "",
+   "location": "서울 강남구 (넥스트증권 강남 오피스)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://nextsecurities.career.greetinghr.com/ko/o/248804",
+   "tags": [],
+   "categories": [
+    "recsys"
+   ],
+   "segment": "startup",
+   "sector": "finance",
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [
+    "agent",
+    "recsys",
+    "data-eng",
+    "data-analysis"
+   ],
+   "skills": [
+    "java",
+    "spark",
+    "kafka",
+    "airflow",
+    "aws"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "greeting@nextsecurities.career.greetinghr.com:249580",
+   "source": "greeting@nextsecurities.career.greetinghr.com",
+   "company": "넥스트증권",
+   "title": "AI/ML Ops Engineer",
+   "team": "",
+   "location": "서울 강남구 (넥스트증권 강남 오피스)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://nextsecurities.career.greetinghr.com/ko/o/249580",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "finance",
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "mlops",
+    "evaluation",
+    "efficient-inference"
+   ],
+   "skills": [
+    "python",
+    "go",
+    "k8s",
+    "aws",
+    "vllm",
+    "git"
+   ],
+   "pref_domains": [],
+   "pref_skills": []
+  },
+  {
+   "id": "sk:R262809",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
+   "team": "사무/행정지원/서비스 운영 지원",
+   "location": "서울",
+   "employment_type": "계약",
+   "career_type": "무관",
+   "deadline": "2026-12-30",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262809",
+   "tags": [],
+   "categories": [
+    "recsys"
+   ],
+   "first_seen": "2026-12-24",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [
+    "recsys"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "recsys"
+   ],
+   "pref_skills": []
+  },
   {
    "id": "greeting@career.gangnamunni.com:167209",
    "source": "greeting@career.gangnamunni.com",
@@ -20552,61 +20858,6 @@
    "pref_skills": []
   },
   {
-   "id": "greeting@neubility.career.greetinghr.com:201765",
-   "source": "greeting@neubility.career.greetinghr.com",
-   "company": "뉴빌리티",
-   "title": "[Physical AI] AI Research Engineer",
-   "team": "",
-   "location": "서울 성동구 (뉴빌리티 본사)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://neubility.career.greetinghr.com/ko/o/201765",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "rl",
-    "vision",
-    "robotics",
-    "mlops",
-    "world-model"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "git"
-   ],
-   "pref_domains": [
-    "vision",
-    "robotics",
-    "mlops",
-    "world-model"
-   ],
-   "pref_skills": []
-  },
-  {
    "id": "greeting@career.nota.ai:212482",
    "source": "greeting@career.nota.ai",
    "company": "노타",
@@ -23785,43 +24036,6 @@
    ]
   },
   {
-   "id": "toss:8232299003",
-   "source": "toss",
-   "company": "토스증권",
-   "title": "토스증권 Data Engineer  적극 채용 (~12/31)",
-   "team": "Data Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-31",
-   "url": "https://toss.im/career/job-detail?gh_jid=8232299003",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "first_seen": "2026-12-14",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": false
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": []
-  },
-  {
    "id": "sk:R262716",
    "source": "sk",
    "company": "SK에코플랜트",
@@ -26121,7 +26335,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-11-16",
    "degree_requirements": {
     "required": [],
@@ -26165,7 +26378,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-11-16",
    "degree_requirements": {
     "required": [],
@@ -27669,7 +27881,7 @@
    "title": "Commerce Fulfillment Planning Team Leader",
    "team": "Strategy",
    "location": "Seoul",
-   "employment_type": "정규직",
+   "employment_type": "전문위원",
    "career_type": "",
    "deadline": "상시",
    "url": "https://toss.im/career/job-detail?gh_jid=8011144003",
@@ -28538,7 +28750,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [],
@@ -28588,7 +28799,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [],
@@ -28630,7 +28840,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [],
@@ -28672,7 +28881,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [
@@ -28727,7 +28935,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [],
@@ -28769,7 +28976,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [],
@@ -28813,7 +29019,6 @@
     "ml",
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [
@@ -28870,7 +29075,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [
@@ -28929,7 +29133,6 @@
     "ml",
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [
@@ -28986,7 +29189,6 @@
    "categories": [
     "robotics"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-09-01",
    "degree_requirements": {
     "required": [],
@@ -29653,7 +29855,7 @@
    "location": "양재본사",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2026-12-31",
+   "deadline": "2026-12-27",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=27",
    "tags": [
     "집중 상시 채용"
@@ -29661,7 +29863,6 @@
    "categories": [
     "research"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-07-05",
    "degree_requirements": {
     "required": [],
@@ -29708,7 +29909,6 @@
    "categories": [
     "data-eng"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-07-05",
    "degree_requirements": {
     "required": [],
@@ -29758,7 +29958,6 @@
    "categories": [
     "data-eng"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-07-05",
    "degree_requirements": {
     "required": [],
@@ -29817,7 +30016,6 @@
    "categories": [
     "ml"
    ],
-   "stale_since": "2026-12-23",
    "first_seen": "2026-07-05",
    "degree_requirements": {
     "required": [
