@@ -249,7 +249,7 @@ function render() {
         ${j.team ? `<span>${esc(j.team)}</span>` : ""}
         ${j.location ? `<span>📍 ${esc(j.location)}</span>` : ""}
         ${j.employment_type ? `<span>${esc(j.employment_type)}</span>` : ""}
-        <span>마감 ${esc(j.deadline)}</span>
+        <span>${j.deadline === "채용시 마감" ? "채용 시 마감" : `마감 ${esc(j.deadline)}`}</span>
         <span>등록확인 ${esc(j.first_seen)}</span>
       </div>
       ${m && m.hits.length ? `<div class="mk">${m.hits.map(h => `<span>${esc(h)}</span>`).join("")}</div>` : ""}

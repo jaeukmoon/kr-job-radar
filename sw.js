@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "kr-job-radar-public-v4";
+const CACHE = "kr-job-radar-public-v5";
 const ROOT = new URL("./", self.location.href);
 const ASSETS = ["./", "index.html", "style.css", "app.js", "degree_filters.js", "military_filter.js", "insights.js", "install.js", "dashboard_passkey.js",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
