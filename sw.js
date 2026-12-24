@@ -1,7 +1,7 @@
 "use strict";
-const CACHE = "kr-job-radar-public-v5";
+const CACHE = "kr-job-radar-public-v6";
 const ROOT = new URL("./", self.location.href);
-const ASSETS = ["./", "index.html", "style.css", "app.js", "degree_filters.js", "military_filter.js", "insights.js", "install.js", "dashboard_passkey.js",
+const ASSETS = ["./", "index.html", "style.css", "app.js", "degree_filters.js", "military_filter.js", "job_filter.js", "alerts.js", "updates.js", "insights.js", "install.js", "dashboard_passkey.js",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "icons/icon-maskable.png", "icons/apple-touch-icon.png", "data/jobs.js"];
 const URLS = new Set(ASSETS.map(path => new URL(path, ROOT).href));

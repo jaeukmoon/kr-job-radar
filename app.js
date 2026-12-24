@@ -33,8 +33,6 @@ async function init() {
 }
 
 /* ------------------------------------------------- 대기업 / 스타트업 -- */
-const SECTORS = { robotics: "로보틱스·자율주행", llm: "LLM·AI 소프트웨어", infra: "AI 반도체·인프라",
-  finance: "퀀트·핀테크", bio: "바이오", health: "헬스케어", platform: "플랫폼·서비스" };
 const OWNERSHIP = { listed: "상장", subsidiary: "대기업 계열", foreign: "해외 기업" };
 const CHIP_LIMIT = 24;   // the startup tab has 130+ companies; the rest open on request
 let allChips = false;
@@ -60,7 +58,7 @@ function renderSectors() {
     document.getElementById("militaryHelp").hidden = !startup;
   if (!startup) return;
   const pool = segmentJobs();
-  box.innerHTML = [["all", "전체 분야"], ...Object.entries(SECTORS)].map(([id, name]) => {
+  box.innerHTML = [["all", "전체 분야"], ...Object.entries(JobFilter.SECTORS)].map(([id, name]) => {
     const n = id === "all" ? pool.length : pool.filter(j => j.sector === id).length;
     return `<button class="chip${state.sector === id ? " active" : ""}" data-s="${id}">${esc(name)} <span class="n">${n}</span></button>`;
   }).join("");
@@ -121,10 +119,6 @@ function trendField(kind) {
 }
 function trendCount(list, field) {
   return JobInsights.rows(list, field).map(row => [row.id, row.count]);
-}
-function matchesTrend(j, f) {
-  return !!(state.trendScope === "pref" ? j.detail_quality?.preferred : j.detail_quality?.full)
-    && JobInsights.matches(j, f, state.trendScope);
 }
 
 function renderTrend() {
@@ -189,25 +183,18 @@ function renderTrend() {
 // company + newOnly + search — the pool the trend panel is computed over
 // (deliberately excludes trendFilter so clicking a bar doesn't collapse the chart).
 function baseJobs() {
-  const kw = state.search.toLowerCase();
-  return segmentJobs().filter(j =>
-    (state.sector === "all" || j.sector === state.sector) &&
-    MilitaryFilter.matches(j, state.military) &&
-    (state.company === "all" || j.company === state.company) &&
+  return jobs.filter(j =>
+    JobFilter.matches(j, state, DATA.taxonomy) &&
     (state.period === "all" || JobInsights.recent(j, Number(state.period))) &&
     (state.deadline === "all" || daysTo(j.deadline) === null || daysTo(j.deadline) >= 0) &&
-    DegreeFilters.matches(j, state.degree, state.degreeSection) &&
     (!state.savedOnly || savedJobs.has(j.id)) &&
-    (!state.newOnly || j.first_seen === DATA.generated) &&
-    (!kw || [j.title, j.company, j.location, j.team, ...(j.tags || []),
-      ...(j.domains || []).map(id => taxName("domains", id)),
-      ...(j.skills || []).map(id => taxName("skills", id))].join(" ").toLowerCase().includes(kw))
+    (!state.newOnly || j.first_seen === DATA.generated)
   );
 }
 
 function visibleJobs() {
   let list = baseJobs();
-  if (state.trendFilter) list = list.filter(j => matchesTrend(j, state.trendFilter));
+  if (state.trendFilter) list = list.filter(j => JobFilter.matchesTrend(j, state.trendFilter, state.trendScope));
   if (state.sort === "deadline") {
     list = [...list].sort((a, b) =>
       (a.deadline === "상시" ? "9999" : a.deadline).localeCompare(b.deadline === "상시" ? "9999" : b.deadline));
@@ -588,9 +575,11 @@ function switchView(view, segment) {
     t.classList.toggle("active", t.dataset.view === view && t.dataset.segment === segment));
   document.getElementById("jobsView").hidden = view !== "jobs";
   document.getElementById("issuesView").hidden = view !== "issues";
+  document.getElementById("updatesView").hidden = view !== "updates";
   const gv = document.getElementById("globalView");
   if (gv) gv.hidden = view !== "global";
   if (view === "issues" && !issuesLoaded) loadIssues();
+  if (view === "updates") openUpdates();
   if (view === "global" && window.__globalInit) window.__globalInit();
 }
 

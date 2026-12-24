@@ -149,6 +149,7 @@ header .spacer { flex: 1; }
   font-size: 0.92rem; padding: 8px 15px; border-bottom: 2px solid transparent; margin-bottom: -1px;
 }
 .tab:hover { color: var(--text); }
+.tab .badge { font-size: 0.65rem; padding: 1px 6px; border-radius: 6px; font-weight: 700; }
 .tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
 
 /* issues tab */
@@ -184,6 +185,7 @@ header .spacer { flex: 1; }
 .badge.st-closed { background: var(--accent-soft); color: var(--accent); }
 .issue-date, .issue-cmt { color: var(--muted); font-size: 0.76rem; }
 .issue h3 { font-size: 0.95rem; margin: 4px 0 3px; }
+#updateList .iconbtn { margin-top: 8px; }
 .issue h3 a { text-decoration: none; }
 .issue h3 a:hover { text-decoration: underline; }
 .issue .meta { color: var(--muted); font-size: 0.78rem; }
@@ -323,6 +325,9 @@ summary { cursor: pointer; font-size: .9rem; font-weight: 600; padding: 8px 0; }
 .install-dialog p { margin: 10px 0; }
 .install-dialog ol { padding-left: 22px; font-size: .9rem; }
 .install-dialog li { margin: 7px 0; }
+.install-dialog ul { padding-left: 20px; }
+.alert-field { display: block; margin: 12px 0; font-size: .9rem; }
+.alert-field input { width: 100%; margin-top: 4px; padding: 9px; font-size: 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--text); }
 @media (max-width: 900px) {
   #jobList { width: 100%; grid-template-columns: minmax(0, 1fr); }
   .layout { flex-direction: column; }
@@ -334,7 +339,7 @@ summary { cursor: pointer; font-size: .9rem; font-weight: 600; padding: 8px 0; }
   #search { order: 6; width: 100%; font-size: 16px; }
   .wrap { padding: 12px 10px 36px; max-width: 100%; }
   .tabs { gap: 0; }
-  .tab { padding: 10px 8px; font-size: .82rem; }
+  .tab { padding: 10px 6px; font-size: .8rem; word-break: keep-all; }
   .trend { padding: 14px 12px; }
   .chip, .iconbtn, .seg button { min-height: 40px; }
   #companyChips, #sectorChips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 7px; }
