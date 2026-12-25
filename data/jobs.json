@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "sources_ok": [
   "naver",
   "kakao",
@@ -211,6 +211,356 @@
  "errors": [],
  "jobs": [
   {
+   "id": "woowahan:26693",
+   "source": "woowahan",
+   "company": "우아한형제들",
+   "title": "데이터엔지니어링(데이터서비스 AI)",
+   "team": "",
+   "location": "서울",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://career.woowahan.com/recruitment/26693/detail",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-25",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-25"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "multimodal",
+    "mlops",
+    "data-eng",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "spark",
+    "kafka",
+    "airflow",
+    "flink",
+    "k8s",
+    "aws",
+    "rag",
+    "fastapi",
+    "git",
+    "nosql",
+    "monitoring"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "mlops",
+    "data-eng",
+    "retrieval"
+   ],
+   "pref_skills": [
+    "python",
+    "spark",
+    "kafka",
+    "airflow",
+    "flink",
+    "k8s",
+    "aws",
+    "rag",
+    "fastapi",
+    "git",
+    "nosql",
+    "monitoring"
+   ],
+   "min_years": 5
+  },
+  {
+   "id": "greeting@career.lbox.kr:249676",
+   "source": "greeting@career.lbox.kr",
+   "company": "엘박스",
+   "title": "Data Engineer",
+   "team": "Data",
+   "location": "서울 강남구 ((주)엘박스)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://career.lbox.kr/ko/o/249676",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "first_seen": "2026-12-25",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-25"
+   },
+   "domains": [
+    "llm",
+    "data-eng",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "spark",
+    "aws",
+    "git",
+    "warehouse",
+    "nosql"
+   ],
+   "pref_domains": [
+    "llm",
+    "data-eng"
+   ],
+   "pref_skills": [
+    "python",
+    "sql",
+    "spark",
+    "aws",
+    "git",
+    "warehouse",
+    "nosql"
+   ],
+   "min_years": 3
+  },
+  {
+   "id": "greeting@rideflux.career.greetinghr.com:249675",
+   "source": "greeting@rideflux.career.greetinghr.com",
+   "company": "라이드플럭스",
+   "title": "[서울] 자율주행 제어 Application Engineer 모집 (신입~경력 5년)",
+   "team": "연구개발",
+   "location": "서울 영등포구 (서울 (라이드플럭스 서울 당산 오피스))",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://rideflux.career.greetinghr.com/ko/o/249675",
+   "tags": [],
+   "categories": [
+    "robotics"
+   ],
+   "segment": "startup",
+   "sector": "robotics",
+   "first_seen": "2026-12-25",
+   "degree_requirements": {
+    "required": [
+     {
+      "degree": "masters",
+      "text": "신입 또는 경력 5년 이하이신 분 (석·박사 과정 기간은 경력에 포함)"
+     },
+     {
+      "degree": "phd",
+      "text": "신입 또는 경력 5년 이하이신 분 (석·박사 과정 기간은 경력에 포함)"
+     }
+    ],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-25"
+   },
+   "domains": [
+    "robotics"
+   ],
+   "skills": [
+    "cpp",
+    "ros"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "cpp",
+    "ros"
+   ],
+   "min_years": 0
+  },
+  {
+   "id": "naver:30005880",
+   "source": "naver",
+   "company": "NAVER CLOUD",
+   "title": "[NAVER CLOUD] LINE WORKS AI Infrastructure Operations Engineer (경력)",
+   "team": "Tech · Data Center Engineering",
+   "location": "",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-27",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005880",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-25",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-25"
+   },
+   "domains": [
+    "recsys",
+    "data-eng",
+    "data-analysis",
+    "embedded"
+   ],
+   "skills": [
+    "python",
+    "k8s",
+    "linux",
+    "monitoring"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "k8s"
+   ],
+   "min_years": 0
+  },
+  {
+   "id": "naver:30005823",
+   "source": "naver",
+   "company": "NAVER CLOUD",
+   "title": "[NAVER CLOUD] AI Factory 전문 인재 채용 (경력)",
+   "team": "Tech · 공통",
+   "location": "",
+   "employment_type": "정규",
+   "career_type": "경력",
+   "deadline": "2027-01-13",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005823",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-25",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-25"
+   },
+   "domains": [
+    "recsys",
+    "data-eng",
+    "data-analysis",
+    "embedded"
+   ],
+   "skills": [
+    "python",
+    "java",
+    "javascript",
+    "go"
+   ],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": 0
+  },
+  {
+   "id": "naver:30005886",
+   "source": "naver",
+   "company": "NAVER",
+   "title": "[NAVER] HCI Research Scientist (인턴)",
+   "team": "Tech · 공통",
+   "location": "",
+   "employment_type": "인턴",
+   "career_type": "신입",
+   "deadline": "2027-01-12",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005886",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "first_seen": "2026-12-25",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [
+     {
+      "degree": "masters",
+      "text": "HCI 유관 분야(컴퓨터공학, 정보과학, 디자인, 심리·인지과학 등) 석·박사 과정에 재학 중이거나 졸업한 분을 찾습니다."
+     },
+     {
+      "degree": "phd",
+      "text": "HCI 유관 분야(컴퓨터공학, 정보과학, 디자인, 심리·인지과학 등) 석·박사 과정에 재학 중이거나 졸업한 분을 찾습니다."
+     }
+    ],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-25"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "recsys",
+    "multimodal",
+    "data-eng",
+    "data-analysis",
+    "embedded"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": 0
+  },
+  {
    "id": "toss:7569841003",
    "source": "toss",
    "company": "토스인사이트",
@@ -240,7 +590,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -278,7 +628,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -316,7 +666,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -2354,7 +2704,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -5958,7 +6308,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -5999,7 +6349,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -7266,7 +7616,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -7307,7 +7657,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -7349,7 +7699,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -7440,7 +7790,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [
     "product"
@@ -13836,7 +14186,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -13876,7 +14226,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -13916,7 +14266,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -13956,7 +14306,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -13996,7 +14346,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -14037,7 +14387,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -14077,7 +14427,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [
     "product"
@@ -14119,7 +14469,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -14159,7 +14509,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -23985,7 +24335,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -25154,7 +25504,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -26698,7 +27048,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -27102,7 +27452,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-24"
+    "fetched_at": "2026-12-25"
    },
    "domains": [],
    "skills": [],
@@ -28268,64 +28618,6 @@
     "spring",
     "monitoring"
    ],
-   "min_years": 5
-  },
-  {
-   "id": "woowahan:26374",
-   "source": "woowahan",
-   "company": "우아한형제들",
-   "title": "데이터엔지니어링(데이터서비스 AI)",
-   "team": "",
-   "location": "서울",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://career.woowahan.com/recruitment/26374/detail",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-06",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "multimodal",
-    "mlops",
-    "data-eng",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "spark",
-    "kafka",
-    "airflow",
-    "flink",
-    "k8s",
-    "aws",
-    "rag",
-    "fastapi",
-    "git",
-    "nosql",
-    "monitoring"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
    "min_years": 5
   },
   {
@@ -29793,51 +30085,6 @@
    ],
    "pref_skills": [],
    "min_years": 0
-  },
-  {
-   "id": "toss:7995370003",
-   "source": "toss",
-   "company": "토스",
-   "title": "DataOps Manager",
-   "team": "Data Analysis",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://toss.im/career/job-detail?gh_jid=7995370003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-09-24",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-eng",
-    "data-analysis"
-   ],
-   "skills": [
-    "sql",
-    "tableau",
-    "statistics"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
   },
   {
    "id": "toss:7996773003",
