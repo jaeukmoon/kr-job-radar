@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "sources_ok": [
   "naver",
   "kakao",
@@ -167,7 +167,6 @@
   "greeting@supercent.career.greetinghr.com",
   "greeting@career.catchtable.co.kr",
   "greeting@soomgo.career.greetinghr.com",
-  "ninehire@team.alwayz.co",
   "greeting@career.torder.com",
   "greeting@buzzvil.career.greetinghr.com",
   "greeting@igaworks.career.greetinghr.com",
@@ -180,7 +179,6 @@
   "ninehire@jobs.class101.net",
   "ninehire@recruit.ab180.co",
   "ninehire@cookapps.ninehire.site",
-  "greeting@careers.yanolja.co",
   "greeting@careers.nol-universe.com",
   "greeting@tripbtoz.career.greetinghr.com",
   "greeting@team.career.greetinghr.com",
@@ -208,7 +206,10 @@
   "hyundai",
   "samsung"
  ],
- "errors": [],
+ "errors": [
+  "ninehire@team.alwayz.co: INSUFFICIENT-DATA: hiring page carries no posting data",
+  "greeting@careers.yanolja.co: HTTP Error 404: Not Found"
+ ],
  "jobs": [
   {
    "id": "woowahan:26693",
@@ -590,7 +591,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -628,7 +629,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -666,7 +667,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -2704,7 +2705,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -6308,7 +6309,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -6349,7 +6350,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -7616,7 +7617,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -7657,7 +7658,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -7699,7 +7700,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -7790,7 +7791,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [
     "product"
@@ -14186,7 +14187,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14226,7 +14227,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14266,7 +14267,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14306,7 +14307,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14346,7 +14347,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14387,7 +14388,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14427,7 +14428,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [
     "product"
@@ -14469,7 +14470,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -14509,7 +14510,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -19696,7 +19697,8 @@
    "pref_skills": [
     "statistics"
    ],
-   "min_years": 0
+   "min_years": 0,
+   "stale_since": "2026-12-26"
   },
   {
    "id": "ninehire@team.alwayz.co:h1igwBcp",
@@ -19739,7 +19741,8 @@
    "skills": [],
    "pref_domains": [],
    "pref_skills": [],
-   "min_years": null
+   "min_years": null,
+   "stale_since": "2026-12-26"
   },
   {
    "id": "greeting@lambda256.career.greetinghr.com:239604",
@@ -24335,7 +24338,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -25504,7 +25507,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -27048,7 +27051,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -27452,7 +27455,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
    },
    "domains": [],
    "skills": [],
@@ -28621,63 +28624,6 @@
    "min_years": 5
   },
   {
-   "id": "sk:R262417",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입",
-   "team": "Tech R&D/Backend 개발,Frontend 개발",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-25",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262417",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-06",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "java",
-    "sql",
-    "k8s",
-    "aws",
-    "rag",
-    "git"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "k8s",
-    "aws",
-    "rag"
-   ],
-   "min_years": null
-  },
-  {
    "id": "coupang:8357697",
    "source": "coupang",
    "company": "Coupang",
@@ -28843,62 +28789,6 @@
     "distributed"
    ],
    "min_years": 0
-  },
-  {
-   "id": "sk:R262415",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입",
-   "team": "Tech R&D/Data Engineering",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-25",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262415",
-   "tags": [],
-   "categories": [
-    "ml",
-    "data-eng"
-   ],
-   "first_seen": "2026-11-04",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "data-eng",
-    "retrieval"
-   ],
-   "skills": [
-    "k8s",
-    "rag"
-   ],
-   "pref_domains": [
-    "llm",
-    "mlops",
-    "data-eng",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "k8s",
-    "rag"
-   ],
-   "min_years": null
   },
   {
    "id": "coupang:8273424",
