@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "sources_ok": [
   "naver",
   "kakao",
@@ -591,7 +591,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -629,7 +629,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -667,7 +667,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -2705,7 +2705,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -4167,105 +4167,6 @@
    "min_years": 10
   },
   {
-   "id": "krafton:8934573002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "2027 크래프톤 AI FELLOWSHIP PROGRAM 모집",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8934573002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "인턴십 기간 기준 석사 재학생 이상 지원 불가"
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [],
-   "skills": [
-    "aws"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
-   "id": "krafton:8934574002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "2027 KRAFTON AI FELLOWSHIP PROGRAM ",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8934574002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "Applicants who will be enrolled in a graduate program (Master’s level or higher) during the internship period are not eligible to apply."
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "vision"
-   ],
-   "skills": [
-    "go",
-    "aws"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "greeting@crowdworks.career.greetinghr.com:243289",
    "source": "greeting@crowdworks.career.greetinghr.com",
    "company": "크라우드웍스",
@@ -5705,58 +5606,6 @@
    "min_years": 3
   },
   {
-   "id": "ninehire@enhanscareer.ninehire.site:ytiKXvry",
-   "source": "ninehire@enhanscareer.ninehire.site",
-   "company": "인핸스",
-   "title": "[면접비 50만 원] Forward Deployed Engineer (Backend・Data Engineer)",
-   "team": "Solutions",
-   "location": "서울 서초구 (인핸스 본사)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://enhanscareer.ninehire.site/job_posting/ytiKXvry",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "segment": "startup",
-   "sector": "llm",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-eng"
-   ],
-   "skills": [
-    "sql",
-    "k8s"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent"
-   ],
-   "pref_skills": [
-    "k8s"
-   ],
-   "min_years": 3
-  },
-  {
    "id": "ninehire@enhanscareer.ninehire.site:msh35qSQ",
    "source": "ninehire@enhanscareer.ninehire.site",
    "company": "인핸스",
@@ -5871,6 +5720,58 @@
     "langchain"
    ],
    "min_years": 5
+  },
+  {
+   "id": "ninehire@enhanscareer.ninehire.site:ytiKXvry",
+   "source": "ninehire@enhanscareer.ninehire.site",
+   "company": "인핸스",
+   "title": "Forward Deployed Engineer (Backend・Data Engineer)",
+   "team": "Solutions",
+   "location": "서울 서초구 (인핸스 본사)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://enhanscareer.ninehire.site/job_posting/ytiKXvry",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "first_seen": "2026-12-23",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-24"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "data-eng"
+   ],
+   "skills": [
+    "sql",
+    "k8s"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent"
+   ],
+   "pref_skills": [
+    "k8s"
+   ],
+   "min_years": 3
   },
   {
    "id": "ninehire@enhanscareer.ninehire.site:HiSWOgXe",
@@ -6309,7 +6210,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -6350,7 +6251,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -7617,7 +7518,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -7658,7 +7559,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -7700,7 +7601,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -7791,7 +7692,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [
     "product"
@@ -13738,267 +13639,6 @@
    "min_years": null
   },
   {
-   "id": "greeting@career.bithumbcorp.com:202567",
-   "source": "greeting@career.bithumbcorp.com",
-   "company": "빗썸",
-   "title": "[경력] 비즈니스 데이터 분석 실장",
-   "team": "Business/Sales",
-   "location": "서울 강남구 (빗썸금융타워)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://career.bithumbcorp.com/ko/o/202567",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [
-    "data-analysis"
-   ],
-   "pref_skills": [],
-   "min_years": 2
-  },
-  {
-   "id": "greeting@career.bithumbcorp.com:233386",
-   "source": "greeting@career.bithumbcorp.com",
-   "company": "빗썸",
-   "title": "[경력] 비즈니스 데이터 분석",
-   "team": "Business/Sales",
-   "location": "서울 강남구 (빗썸금융타워)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://career.bithumbcorp.com/ko/o/233386",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "data-analysis",
-    "finance"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "aws",
-    "gcp"
-   ],
-   "pref_domains": [
-    "finance"
-   ],
-   "pref_skills": [
-    "aws",
-    "gcp"
-   ],
-   "min_years": 5
-  },
-  {
-   "id": "greeting@career.bithumbcorp.com:238074",
-   "source": "greeting@career.bithumbcorp.com",
-   "company": "빗썸",
-   "title": "[경력] 그로스 데이터 분석",
-   "team": "Marketing",
-   "location": "서울 강남구 (빗썸금융타워)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://career.bithumbcorp.com/ko/o/238074",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "data-analysis",
-    "finance"
-   ],
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "pref_domains": [
-    "llm",
-    "data-analysis",
-    "finance"
-   ],
-   "pref_skills": [
-    "python",
-    "sql"
-   ],
-   "min_years": 5
-  },
-  {
-   "id": "greeting@career.bithumbcorp.com:219291",
-   "source": "greeting@career.bithumbcorp.com",
-   "company": "빗썸",
-   "title": "[경력] Data Engineer",
-   "team": "Tech",
-   "location": "서울 강남구 (빗썸금융타워)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://career.bithumbcorp.com/ko/o/219291",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "data-eng",
-    "finance"
-   ],
-   "skills": [
-    "spark",
-    "kafka",
-    "flink",
-    "gcp",
-    "warehouse"
-   ],
-   "pref_domains": [
-    "data-eng",
-    "finance"
-   ],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
-   "id": "greeting@career.bithumbcorp.com:249222",
-   "source": "greeting@career.bithumbcorp.com",
-   "company": "빗썸",
-   "title": "[경력] AI 보안점검 엔지니어",
-   "team": "Security",
-   "location": "서울 강남구 (빗썸금융타워)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://career.bithumbcorp.com/ko/o/249222",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval",
-    "finance"
-   ],
-   "skills": [
-    "python",
-    "k8s",
-    "aws",
-    "rag"
-   ],
-   "pref_domains": [
-    "finance"
-   ],
-   "pref_skills": [
-    "k8s",
-    "aws"
-   ],
-   "min_years": 3
-  },
-  {
    "id": "greeting@vunohire.career.greetinghr.com:247656",
    "source": "greeting@vunohire.career.greetinghr.com",
    "company": "뷰노",
@@ -14187,7 +13827,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14227,7 +13867,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14267,7 +13907,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14307,7 +13947,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14347,7 +13987,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14388,7 +14028,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14428,7 +14068,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [
     "product"
@@ -14470,7 +14110,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -14510,7 +14150,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -24338,7 +23978,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -25507,7 +25147,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -27051,7 +26691,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
@@ -27455,7 +27095,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
    },
    "domains": [],
    "skills": [],
