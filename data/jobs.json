@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "sources_ok": [
   "naver",
   "kakao",
@@ -211,6 +211,338 @@
   "greeting@careers.yanolja.co: HTTP Error 404: Not Found"
  ],
  "jobs": [
+  {
+   "id": "toss:7575603003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "ML Engineer",
+   "team": "ML",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=7575603003",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "toss:4154060003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "Data Analyst",
+   "team": "Data Analysis",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=4154060003",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "toss:6304668003",
+   "source": "toss",
+   "company": "토스인컴",
+   "title": "Data Engineer",
+   "team": "Data Engineering",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://toss.im/career/job-detail?gh_jid=6304668003",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "greeting@career.bithumbcorp.com:249222",
+   "source": "greeting@career.bithumbcorp.com",
+   "company": "빗썸",
+   "title": "[경력] AI 보안점검 엔지니어",
+   "team": "Security",
+   "location": "서울 강남구 (빗썸금융타워)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://career.bithumbcorp.com/ko/o/249222",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "finance",
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "retrieval",
+    "finance"
+   ],
+   "skills": [
+    "python",
+    "k8s",
+    "aws",
+    "rag"
+   ],
+   "pref_domains": [
+    "finance"
+   ],
+   "pref_skills": [
+    "k8s",
+    "aws"
+   ],
+   "min_years": 3
+  },
+  {
+   "id": "greeting@makinarocks.career.greetinghr.com:249751",
+   "source": "greeting@makinarocks.career.greetinghr.com",
+   "company": "마키나락스",
+   "title": "[Research] AI Research Engineer (VLM Training)",
+   "team": "Tech",
+   "location": "서울 서초구 (마키나락스)",
+   "employment_type": "정규직",
+   "career_type": "경력무관",
+   "deadline": "상시",
+   "url": "https://makinarocks.career.greetinghr.com/ko/o/249751",
+   "tags": [],
+   "categories": [
+    "ml",
+    "research"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "ownership": "listed",
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [
+     {
+      "degree": "phd",
+      "text": "AI/CV/VLM 등 유관분야 박사 학위 또는 그에 준하는 연구/개발 경력을 보유하신 분"
+     }
+    ],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "rl",
+    "vision",
+    "multimodal",
+    "mlops",
+    "posttraining",
+    "efficient-inference"
+   ],
+   "skills": [
+    "distributed"
+   ],
+   "pref_domains": [
+    "agent",
+    "rl",
+    "vision",
+    "multimodal",
+    "mlops",
+    "posttraining",
+    "efficient-inference"
+   ],
+   "pref_skills": [
+    "distributed"
+   ],
+   "min_years": null
+  },
+  {
+   "id": "greeting@gowid.career.greetinghr.com:165121",
+   "source": "greeting@gowid.career.greetinghr.com",
+   "company": "고위드",
+   "title": "Data Scientist (데이터 사이언티스트)",
+   "team": "Data",
+   "location": "서울 강남구 (고위드)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://gowid.career.greetinghr.com/ko/o/165121",
+   "tags": [],
+   "categories": [
+    "research"
+   ],
+   "segment": "startup",
+   "sector": "finance",
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [
+    "timeseries",
+    "data-eng",
+    "data-analysis",
+    "finance"
+   ],
+   "skills": [
+    "sql"
+   ],
+   "pref_domains": [
+    "data-eng"
+   ],
+   "pref_skills": [],
+   "min_years": 3
+  },
+  {
+   "id": "coupang:8352094",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Staff Security Engineer(AI-Driven Vulnerability Discovery & Remediation)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8352094",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-28",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-28"
+   },
+   "domains": [
+    "llm",
+    "agent"
+   ],
+   "skills": [
+    "python",
+    "go",
+    "aws",
+    "langchain"
+   ],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": 5
+  },
   {
    "id": "woowahan:26693",
    "source": "woowahan",
@@ -591,7 +923,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -629,7 +961,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -667,7 +999,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -729,114 +1061,6 @@
    ],
    "pref_skills": [],
    "min_years": 3
-  },
-  {
-   "id": "greeting@nextsecurities.career.greetinghr.com:248804",
-   "source": "greeting@nextsecurities.career.greetinghr.com",
-   "company": "넥스트증권",
-   "title": "Backend Engineer (Recommendation)",
-   "team": "",
-   "location": "서울 강남구 (넥스트증권 강남 오피스)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://nextsecurities.career.greetinghr.com/ko/o/248804",
-   "tags": [],
-   "categories": [
-    "recsys"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-24",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "agent",
-    "recsys",
-    "data-eng",
-    "data-analysis",
-    "finance"
-   ],
-   "skills": [
-    "java",
-    "spark",
-    "kafka",
-    "airflow",
-    "aws",
-    "kotlin",
-    "monitoring"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 5
-  },
-  {
-   "id": "greeting@nextsecurities.career.greetinghr.com:249580",
-   "source": "greeting@nextsecurities.career.greetinghr.com",
-   "company": "넥스트증권",
-   "title": "AI/ML Ops Engineer",
-   "team": "",
-   "location": "서울 강남구 (넥스트증권 강남 오피스)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://nextsecurities.career.greetinghr.com/ko/o/249580",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-24",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "evaluation",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "k8s",
-    "aws",
-    "vllm",
-    "git",
-    "terraform"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 10
   },
   {
    "id": "sk:R262809",
@@ -2582,50 +2806,6 @@
    "min_years": null
   },
   {
-   "id": "greeting@career.torder.com:172118",
-   "source": "greeting@career.torder.com",
-   "company": "티오더",
-   "title": "[t'order Inc.] 티오더 PM(Product Manager) -티오더 대표가 직접 소개하는 티오더AI Agent 서비스",
-   "team": "개발",
-   "location": "서울 영등포구 (t'order Inc.)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://career.torder.com/ko/o/172118",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "agent",
-    "data-analysis",
-    "product"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 4
-  },
-  {
    "id": "greeting@career.torder.com:247990",
    "source": "greeting@career.torder.com",
    "company": "티오더",
@@ -2705,7 +2885,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -6210,7 +6390,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -6251,7 +6431,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -7518,7 +7698,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -7559,7 +7739,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -7601,7 +7781,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -7692,7 +7872,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [
     "product"
@@ -13827,7 +14007,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -13867,7 +14047,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -13907,7 +14087,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -13947,7 +14127,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -13987,7 +14167,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -14028,7 +14208,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -14068,7 +14248,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [
     "product"
@@ -14110,7 +14290,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -14150,7 +14330,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -21037,7 +21217,7 @@
    "id": "daangn:7498021003",
    "source": "daangn",
    "company": "당근",
-   "title": "Software Engineer, Machine Learning - ML 인프라",
+   "title": "Software Engineer, Machine Learning - AI 인프라",
    "team": "",
    "location": "SEOUL",
    "employment_type": "",
@@ -21081,53 +21261,6 @@
    ],
    "pref_skills": [],
    "min_years": 3
-  },
-  {
-   "id": "daangn:8228207003",
-   "source": "daangn",
-   "company": "당근",
-   "title": "Software Engineer, Machine Learning (인턴) - ML 인프라",
-   "team": "",
-   "location": "SEOUL",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://careers.daangn.com/jobs/role/8228207003/",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "ml"
-   ],
-   "skills": [
-    "python"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 0
   },
   {
    "id": "daangn:8235601003",
@@ -22677,121 +22810,6 @@
    "min_years": 3
   },
   {
-   "id": "greeting@nextsecurities.career.greetinghr.com:238292",
-   "source": "greeting@nextsecurities.career.greetinghr.com",
-   "company": "넥스트증권",
-   "title": "Data Engineer (Data Platform)",
-   "team": "",
-   "location": "서울 강남구 (넥스트증권 강남 오피스)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://nextsecurities.career.greetinghr.com/ko/o/238292",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "segment": "startup",
-   "sector": "finance",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "agent",
-    "data-eng"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "spark",
-    "kafka",
-    "airflow",
-    "k8s",
-    "aws",
-    "kotlin",
-    "terraform"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 5
-  },
-  {
-   "id": "ninehire@neosapience.ninehire.site:333UFwYE",
-   "source": "ninehire@neosapience.ninehire.site",
-   "company": "네오사피엔스(타입캐스트)",
-   "title": "Speech AI Researcher (음성합성/대화연구)",
-   "team": "AI 연구직 · AI 음성 연구",
-   "location": "서울 강남구 (네오사피엔스 서울본사)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://neosapience.ninehire.site/job_posting/333UFwYE",
-   "tags": [],
-   "categories": [
-    "ml",
-    "speech"
-   ],
-   "segment": "startup",
-   "sector": "llm",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "phd",
-      "text": "네오사피엔스(Neosapience)는 KAIST에서 박사 학위를 마치고, LG전자와 퀄컴(Qualcomm)에서 오디오 머신러닝을 연구한 김태수 대표가 동료들과 함께 2017년에 창업한 스타트업입니다. 딥 러닝(deep learning) 기반의 감정 표현 및 운율 조절, 다중 언어가 가능한 최고 수준의 음성 합성 원천 기술을 보유하고 있습니다."
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "speech",
-    "multimodal",
-    "data-eng",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "pytorch",
-    "distributed"
-   ],
-   "pref_domains": [
-    "llm",
-    "speech",
-    "multimodal",
-    "ml"
-   ],
-   "pref_skills": [],
-   "min_years": 3
-  },
-  {
    "id": "ninehire@neosapience.ninehire.site:bqGH7m4H",
    "source": "ninehire@neosapience.ninehire.site",
    "company": "네오사피엔스(타입캐스트)",
@@ -23949,44 +23967,6 @@
    "min_years": 3
   },
   {
-   "id": "toss:6118752003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "ML Engineer",
-   "team": "ML",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=6118752003",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-12-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": false
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": "2026-12-27"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "woowahan:26680",
    "source": "woowahan",
    "company": "우아한형제들",
@@ -24074,86 +24054,6 @@
    "pref_domains": [],
    "pref_skills": [],
    "min_years": 5
-  },
-  {
-   "id": "sk:R262765",
-   "source": "sk",
-   "company": "SK텔레콤",
-   "title": "통계 및 사무지원 담당자",
-   "team": "사무/행정지원/기타(사무/행정지원)",
-   "location": "광주",
-   "employment_type": "계약",
-   "career_type": "신입",
-   "deadline": "2026-12-27",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262765",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-12-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-22"
-   },
-   "domains": [],
-   "skills": [
-    "statistics"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "statistics"
-   ],
-   "min_years": null
-  },
-  {
-   "id": "sk:R262767",
-   "source": "sk",
-   "company": "SK텔레콤",
-   "title": "정산 및 통계업무 지원 담당자",
-   "team": "사무/행정지원/기타(사무/행정지원)",
-   "location": "서울",
-   "employment_type": "계약",
-   "career_type": "신입",
-   "deadline": "2026-12-27",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262767",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-12-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-22"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
   },
   {
    "id": "sk:R262781",
@@ -24252,69 +24152,6 @@
    ],
    "pref_skills": [],
    "min_years": 4
-  },
-  {
-   "id": "sk:R262756",
-   "source": "sk",
-   "company": "SK온",
-   "title": "SK온 AI Tech 담당자 채용 ",
-   "team": "DT",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "신입",
-   "deadline": "2026-12-27",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262756",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-12-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [
-     {
-      "degree": "masters",
-      "text": "인공지능, 전산, 산업공학, 기계공학 등 관련 분야 석·박사 학위를 보유하신 분"
-     },
-     {
-      "degree": "phd",
-      "text": "인공지능, 전산, 산업공학, 기계공학 등 관련 분야 석·박사 학위를 보유하신 분"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-22"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "rl",
-    "vision",
-    "timeseries",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "pytorch"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "rl",
-    "vision",
-    "timeseries"
-   ],
-   "pref_skills": [],
-   "min_years": null
   },
   {
    "id": "sk:R262788",
@@ -24802,53 +24639,6 @@
    "min_years": null
   },
   {
-   "id": "sk:R262750",
-   "source": "sk",
-   "company": "SK텔레콤",
-   "title": "AI 에이전트 평가 및 사용성 개선 리서치 담당자",
-   "team": "기술/현장지원/IT 개발/운영 지원",
-   "location": "서울",
-   "employment_type": "계약",
-   "career_type": "무관",
-   "deadline": "2026-12-27",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262750",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research"
-   ],
-   "first_seen": "2026-12-18",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-18"
-   },
-   "domains": [
-    "agent",
-    "nlp",
-    "evaluation"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "agent",
-    "nlp",
-    "evaluation"
-   ],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "sk:R262749",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -25147,7 +24937,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -26131,62 +25921,6 @@
    "min_years": null
   },
   {
-   "id": "sk:R262673",
-   "source": "sk",
-   "company": "SK인텔릭스",
-   "title": "[SK인텔릭스] Data Scientist(데이터 분석/AI 모델링) 경력 인재 채용",
-   "team": "Tech R&D/Data Science",
-   "location": "서울",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-27",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262673",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research",
-    "data-analysis"
-   ],
-   "first_seen": "2026-12-08",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-08"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-analysis",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "rag",
-    "statistics"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "rag"
-   ],
-   "min_years": 5
-  },
-  {
    "id": "coupang:8455787",
    "source": "coupang",
    "company": "Coupang",
@@ -26402,46 +26136,6 @@
    "min_years": 5
   },
   {
-   "id": "naver:30005787",
-   "source": "naver",
-   "company": "NAVER WEBTOON",
-   "title": "[네이버웹툰] 웹툰 제작 오퍼레이터 (퀄리티업·컬러링) (계약직)",
-   "team": "Tech · AI/ML",
-   "location": "",
-   "employment_type": "계약",
-   "career_type": "무관",
-   "deadline": "2026-12-27",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005787",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-12-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-05"
-   },
-   "domains": [
-    "llm"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "lgairesearch:4693138005",
    "source": "lgairesearch",
    "company": "LG AI Research",
@@ -26564,53 +26258,6 @@
    "min_years": 10
   },
   {
-   "id": "toss:7998884003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Data Analyst",
-   "team": "Data Analysis",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=7998884003",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-12-01",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-01"
-   },
-   "domains": [
-    "llm",
-    "data-eng",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "tableau",
-    "statistics"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 7
-  },
-  {
    "id": "toss:8219288003",
    "source": "toss",
    "company": "토스",
@@ -26691,7 +26338,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -26750,50 +26397,6 @@
    "min_years": 5
   },
   {
-   "id": "toss:7611090003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Product Manager (LLM)",
-   "team": "Product Operations",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=7611090003",
-   "tags": [],
-   "categories": [
-    "llm"
-   ],
-   "first_seen": "2026-11-30",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-30"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-analysis",
-    "ml",
-    "product"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "coupang:8418785",
    "source": "coupang",
    "company": "Coupang",
@@ -26849,54 +26452,6 @@
     "rag"
    ],
    "min_years": 8
-  },
-  {
-   "id": "toss:8217490003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "AI Manager",
-   "team": "ML",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=8217490003",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-27",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-27"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "vision",
-    "mlops",
-    "data-analysis",
-    "ml",
-    "finance"
-   ],
-   "skills": [
-    "sql"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
   },
   {
    "id": "sk:R262593",
@@ -27095,7 +26650,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-27"
+    "fetched_at": "2026-12-28"
    },
    "domains": [],
    "skills": [],
@@ -27563,51 +27118,6 @@
    "pref_skills": [
     "statistics"
    ],
-   "min_years": null
-  },
-  {
-   "id": "toss:8210340003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Kafka Engineer",
-   "team": "Data Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=8210340003",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "first_seen": "2026-11-20",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-20"
-   },
-   "domains": [
-    "data-eng"
-   ],
-   "skills": [
-    "kafka",
-    "flink",
-    "spring",
-    "linux"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
    "min_years": null
   },
   {
@@ -28485,50 +27995,6 @@
     "aws"
    ],
    "min_years": 8
-  },
-  {
-   "id": "toss:6675539003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Data Product Manager (AI)",
-   "team": "Data Managing",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=6675539003",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-02",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-analysis",
-    "ml",
-    "product"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
   },
   {
    "id": "coupang:8330368",
@@ -31200,60 +30666,6 @@
    "min_years": 0
   },
   {
-   "id": "toss:4695176003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Data Engineer",
-   "team": "Data Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=4695176003",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "first_seen": "2026-07-21",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-eng"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "scala",
-    "sql",
-    "spark",
-    "hadoop",
-    "airflow",
-    "k8s",
-    "aws",
-    "gcp",
-    "tableau"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "kakao:S-4730",
    "source": "kakao",
    "company": "카카오모빌리티",
@@ -31361,55 +30773,6 @@
     "pytorch"
    ],
    "min_years": null
-  },
-  {
-   "id": "hyundai:2026-N2-27",
-   "source": "hyundai",
-   "company": "현대자동차",
-   "title": "신사업 기회 발굴 및 전략 리서치",
-   "team": "사업/기획 · 경영전략",
-   "location": "양재본사",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=27",
-   "tags": [
-    "집중 상시 채용"
-   ],
-   "categories": [
-    "research"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [
-     {
-      "degree": "masters",
-      "text": "· 산업 정책, 기업 경영, 경제학, 경영학, 산업공학, 기술경영 등의 분야에서 석사 이상의 학위를 보유하신 분"
-     }
-    ],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "robotics"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "robotics"
-   ],
-   "pref_skills": [],
-   "min_years": 10
   },
   {
    "id": "hyundai:2026-N2-99",
@@ -31583,97 +30946,6 @@
     "npu",
     "compiler"
    ],
-   "min_years": null
-  },
-  {
-   "id": "toss:6600650003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "ML Backend Engineer",
-   "team": "ML",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=6600650003",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "k8s",
-    "kotlin"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
-   "id": "toss:6434513003",
-   "source": "toss",
-   "company": "토스뱅크",
-   "title": "Finance Data System Developer",
-   "team": "Data Engineering",
-   "location": "Seoul",
-   "employment_type": "정규직",
-   "career_type": "",
-   "deadline": "2026-12-27",
-   "url": "https://toss.im/career/job-detail?gh_jid=6434513003",
-   "tags": [],
-   "categories": [
-    "data-eng"
-   ],
-   "first_seen": "2026-07-05",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-eng"
-   ],
-   "skills": [
-    "python",
-    "java",
-    "sql",
-    "hadoop"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
    "min_years": null
   },
   {
