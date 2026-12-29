@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "sources_ok": [
   "naver",
   "kakao",
@@ -212,6 +212,378 @@
  ],
  "jobs": [
   {
+   "id": "ninehire@plaif.ninehire.site:UBbWSjlj",
+   "source": "ninehire@plaif.ninehire.site",
+   "company": "플라잎",
+   "title": "Computer Vision Research Engineer (전문연구요원 가능)",
+   "team": "Physical AI",
+   "location": "경기 성남시 분당구 (플라잎)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "채용시 마감",
+   "url": "https://plaif.ninehire.site/job_posting/UBbWSjlj",
+   "tags": [],
+   "categories": [
+    "ml",
+    "research",
+    "vision"
+   ],
+   "segment": "startup",
+   "sector": "robotics",
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [
+     {
+      "degree": "masters",
+      "text": "컴퓨터 비전, 인공지능, 로보틱스 등 관련 분야의 석사 학위 이상 또는 이에 준하는 전문성을 보유하신 분"
+     },
+     {
+      "degree": "masters",
+      "text": "인공지능, 컴퓨터 비전, 로보틱스 등 관련 분야의 석사 학위 또는 이에 준하는 전문성을 보유하신 분"
+     }
+    ],
+    "available": true
+   },
+   "military": {
+    "status": "open",
+    "kinds": [],
+    "text": "Computer Vision Research Engineer (전문연구요원 가능)"
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [
+    "vision",
+    "robotics",
+    "mlops",
+    "data-analysis",
+    "efficient-inference",
+    "ml"
+   ],
+   "skills": [
+    "python",
+    "pytorch",
+    "robot-sim"
+   ],
+   "pref_domains": [
+    "vision",
+    "robotics",
+    "mlops",
+    "efficient-inference",
+    "ml"
+   ],
+   "pref_skills": [
+    "robot-sim"
+   ],
+   "min_years": 3
+  },
+  {
+   "id": "toss:8232299003",
+   "source": "toss",
+   "company": "토스증권",
+   "title": "토스증권 Data Engineer  적극 채용 (~12/31)",
+   "team": "Data Engineering",
+   "location": "Seoul",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "2026-12-31",
+   "url": "https://toss.im/career/job-detail?gh_jid=8232299003",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": false
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": false,
+    "preferred": false,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "ninehire@robotisrecruiter.ninehire.site:MFpMQnF5",
+   "source": "ninehire@robotisrecruiter.ninehire.site",
+   "company": "로보티즈",
+   "title": "휴머노이드 로봇 데이터 인프라 엔지니어 모집",
+   "team": "연구직",
+   "location": "서울 강서구 (로보티즈 본사)",
+   "employment_type": "정규직",
+   "career_type": "경력무관",
+   "deadline": "채용시 마감",
+   "url": "https://robotisrecruiter.ninehire.site/job_posting/MFpMQnF5",
+   "tags": [],
+   "categories": [
+    "robotics"
+   ],
+   "segment": "startup",
+   "sector": "robotics",
+   "ownership": "listed",
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "open",
+    "kinds": [],
+    "text": "휴머노이드 로봇 데이터 인프라 엔지니어 (신입 / 경력 / 전문연구요원)"
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [
+    "robotics",
+    "world-model",
+    "ml"
+   ],
+   "skills": [
+    "python",
+    "cpp",
+    "sql",
+    "aws",
+    "gcp",
+    "ros"
+   ],
+   "pref_domains": [
+    "robotics",
+    "world-model",
+    "ml"
+   ],
+   "pref_skills": [
+    "aws",
+    "gcp",
+    "ros"
+   ],
+   "min_years": 0
+  },
+  {
+   "id": "ninehire@neosapience.ninehire.site:7Se4oqTS",
+   "source": "ninehire@neosapience.ninehire.site",
+   "company": "네오사피엔스(타입캐스트)",
+   "title": "AI Agent(LLM) Engineer",
+   "team": "AI 연구직 · Agent 개발",
+   "location": "서울 강남구 (네오사피엔스 서울본사)",
+   "employment_type": "정규직",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://neosapience.ninehire.site/job_posting/7Se4oqTS",
+   "tags": [],
+   "categories": [
+    "ml",
+    "llm"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "ownership": "listed",
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "speech",
+    "posttraining",
+    "retrieval",
+    "evaluation"
+   ],
+   "skills": [
+    "rag"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "speech",
+    "posttraining"
+   ],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "naver:30005888",
+   "source": "naver",
+   "company": "NAVER LABS",
+   "title": "[네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+   "team": "Tech · 공통",
+   "location": "",
+   "employment_type": "인턴",
+   "career_type": "신입",
+   "deadline": "2027-01-17",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005888",
+   "tags": [],
+   "categories": [
+    "robotics"
+   ],
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [
+     {
+      "degree": "masters",
+      "text": "· 기계 ·전자 관련 학부 6학기 수료 이상 (휴학생 및 졸업생, 석사과정 지원가능)"
+     }
+    ],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [
+    "recsys",
+    "robotics",
+    "data-eng",
+    "data-analysis",
+    "embedded"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": 0
+  },
+  {
+   "id": "coupang:8257933",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8257933",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [
+    "llm",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql"
+   ],
+   "pref_domains": [
+    "llm",
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "python",
+    "sql"
+   ],
+   "min_years": 0
+  },
+  {
+   "id": "coupang:8518372",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "Tier1 Security Analyst (계약직 - 선임 분석가)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8518372",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-29",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-29"
+   },
+   "domains": [],
+   "skills": [
+    "python",
+    "k8s",
+    "aws",
+    "gcp",
+    "azure",
+    "linux"
+   ],
+   "pref_domains": [],
+   "pref_skills": [
+    "python",
+    "k8s",
+    "linux"
+   ],
+   "min_years": 3
+  },
+  {
    "id": "toss:7575603003",
    "source": "toss",
    "company": "토스증권",
@@ -241,7 +613,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -279,7 +651,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -317,7 +689,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -923,7 +1295,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -961,7 +1333,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -999,7 +1371,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -2885,7 +3257,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -3186,1165 +3558,6 @@
     "aws"
    ],
    "min_years": 7
-  },
-  {
-   "id": "krafton:8819357002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Transformation Dept.] Sr. Data Analytics Specialist (7년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8819357002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "data-analysis"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-eng",
-    "data-analysis",
-    "retrieval"
-   ],
-   "skills": [
-    "sql",
-    "aws",
-    "rag",
-    "warehouse"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "data-analysis",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "aws",
-    "rag",
-    "warehouse"
-   ],
-   "min_years": 7
-  },
-  {
-   "id": "krafton:8514459002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Transformation Dept.] Sr. AI Transformation Specialist (7년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8514459002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "aws",
-    "rag"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "aws",
-    "rag"
-   ],
-   "min_years": 7
-  },
-  {
-   "id": "krafton:8581491002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Transformation Dept.] Sr. AI DevOps Engineer (7년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8581491002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "agent"
-   ],
-   "skills": [
-    "k8s",
-    "aws",
-    "terraform",
-    "monitoring"
-   ],
-   "pref_domains": [
-    "agent"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 7
-  },
-  {
-   "id": "krafton:8503653002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Transformation Dept.] Sr. AI Data Pipeline Specialist (7년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8503653002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "data-eng"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-eng",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "spark",
-    "airflow",
-    "aws",
-    "gcp",
-    "rag",
-    "warehouse"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "sql",
-    "aws",
-    "rag",
-    "warehouse"
-   ],
-   "min_years": 7
-  },
-  {
-   "id": "krafton:8908220002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Transformation Dept.] AX Product builder (PO Lead) (10년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8908220002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "product"
-   ],
-   "skills": [
-    "aws"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 10
-  },
-  {
-   "id": "krafton:8862959002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Transformation Dept.] AX Platform Engineer (7년 이상)",
-   "team": "",
-   "location": "Seoul; Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8862959002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "skills": [
-    "k8s",
-    "aws",
-    "rag",
-    "compiler"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "k8s",
-    "aws",
-    "rag",
-    "compiler"
-   ],
-   "min_years": 7
-  },
-  {
-   "id": "krafton:8401231002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8401231002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research",
-    "llm"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     },
-     {
-      "degree": "phd",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "vision",
-    "speech",
-    "multimodal",
-    "data-eng",
-    "data-analysis",
-    "ml"
-   ],
-   "skills": [
-    "aws",
-    "distributed"
-   ],
-   "pref_domains": [
-    "llm",
-    "vision"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 0
-  },
-  {
-   "id": "krafton:8434572002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Research Scientist - Foundation Models (2년 이상 / 계약직)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8434572002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research",
-    "llm"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     },
-     {
-      "degree": "phd",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "vision",
-    "speech",
-    "multimodal",
-    "data-eng",
-    "data-analysis",
-    "ml"
-   ],
-   "skills": [
-    "aws",
-    "distributed"
-   ],
-   "pref_domains": [
-    "llm",
-    "vision"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 2
-  },
-  {
-   "id": "krafton:8360146002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Research Engineer - Foundation Models (2년 이상 / 계약직)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8360146002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research",
-    "llm"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "rl",
-    "vision",
-    "speech",
-    "multimodal",
-    "data-eng",
-    "pretraining",
-    "posttraining",
-    "world-model"
-   ],
-   "skills": [
-    "aws",
-    "distributed"
-   ],
-   "pref_domains": [
-    "llm",
-    "vision",
-    "pretraining",
-    "posttraining"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 2
-  },
-  {
-   "id": "krafton:8339620002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Postdoctoral Researcher - LLMs (계약직)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8339620002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "llm"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "phd",
-      "text": "AI Research 팀의 연구는 대규모 언어모델(LLM)의 작동 원리를 깊이 이해하는 데서 출발합니다. 이를 바탕으로 게임 제작 효율화와 새로운 플레이 경험을 가능하게 하는 핵심 기술을 만들어 갑니다. 박사후 연구원이 LLM 연구에 깊이 집중할 수 있는 환경을 갖추고 있습니다."
-     },
-     {
-      "degree": "phd",
-      "text": "AI, 컴퓨터공학, 통계학, 전기전자공학 또는 관련 분야 박사 학위 보유 또는 입사 전 취득 예정"
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "rl",
-    "vision",
-    "multimodal",
-    "world-model",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "pytorch",
-    "tensorflow",
-    "aws",
-    "statistics"
-   ],
-   "pref_domains": [
-    "llm",
-    "vision"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": null
-  },
-  {
-   "id": "krafton:8682261002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] ML Infrastructure Engineer (5년 이하)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8682261002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "ml"
-   ],
-   "skills": [
-    "k8s",
-    "aws",
-    "gcp",
-    "azure",
-    "linux",
-    "monitoring"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "k8s",
-    "aws",
-    "monitoring"
-   ],
-   "min_years": null
-  },
-  {
-   "id": "krafton:8632414002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8632414002",
-   "tags": [],
-   "categories": [
-    "ml",
-    "llm"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     },
-     {
-      "degree": "phd",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "evaluation",
-    "ml"
-   ],
-   "skills": [
-    "aws"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "evaluation"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 0
-  },
-  {
-   "id": "krafton:8798984002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] Data Project Manager (경력무관 / 인턴)",
-   "team": "",
-   "location": "Seoul; Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8798984002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "multimodal",
-    "data-analysis",
-    "ml",
-    "product"
-   ],
-   "skills": [
-    "aws"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 0
-  },
-  {
-   "id": "krafton:8883198002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] AI Infra Engineer Lead (8년 이상)",
-   "team": "",
-   "location": "Seoul; Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8883198002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm"
-   ],
-   "skills": [
-    "k8s",
-    "aws"
-   ],
-   "pref_domains": [
-    "llm"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 8
-  },
-  {
-   "id": "krafton:8636227002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Research Div.] '26, '27년 전문연구요원 신규편입 (경력무관)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8636227002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     },
-     {
-      "degree": "phd",
-      "text": "딥러닝 관련 분야 전공 석/박사 졸업 이상 혹은 이에 준하는 연구 경력"
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "open",
-    "kinds": [
-     "new"
-    ],
-    "text": "[AI Research Div.] '26, '27년 전문연구요원 신규편입 (경력무관)"
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "rl",
-    "vision",
-    "speech",
-    "timeseries",
-    "multimodal",
-    "data-eng",
-    "data-analysis",
-    "retrieval",
-    "world-model",
-    "efficient-inference",
-    "ml"
-   ],
-   "skills": [
-    "aws",
-    "distributed",
-    "rag"
-   ],
-   "pref_domains": [
-    "llm",
-    "vision"
-   ],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 0
-  },
-  {
-   "id": "krafton:8465450002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Frontier Div.] Product Owner (7년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8465450002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "data-analysis",
-    "product"
-   ],
-   "skills": [
-    "aws"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 7
-  },
-  {
-   "id": "krafton:8931514002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Frontier Div.] Head of AI Product Dev Chapter Dept. (10년 이상)",
-   "team": "",
-   "location": "Seoul; Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8931514002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "multimodal",
-    "retrieval"
-   ],
-   "skills": [
-    "aws",
-    "rag"
-   ],
-   "pref_domains": [
-    "agent",
-    "multimodal",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "aws",
-    "rag"
-   ],
-   "min_years": 10
-  },
-  {
-   "id": "krafton:8815857002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Frontier Div.] AI Native Full Stack Engineer (5년 이상)",
-   "team": "",
-   "location": "Seoul; Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8815857002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "data-eng",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "javascript",
-    "go",
-    "sql",
-    "k8s",
-    "aws",
-    "gcp",
-    "azure",
-    "vllm",
-    "git",
-    "kotlin"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "javascript",
-    "k8s",
-    "aws",
-    "gcp",
-    "azure",
-    "vllm"
-   ],
-   "min_years": 5
-  },
-  {
-   "id": "krafton:8524447002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[AI Frontier Div.] AI Native Full Stack Engineer (10년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8524447002",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "data-eng",
-    "retrieval",
-    "efficient-inference"
-   ],
-   "skills": [
-    "python",
-    "javascript",
-    "go",
-    "sql",
-    "k8s",
-    "aws",
-    "gcp",
-    "azure",
-    "vllm",
-    "rag",
-    "kotlin",
-    "monitoring"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "mlops",
-    "efficient-inference"
-   ],
-   "pref_skills": [
-    "javascript",
-    "k8s",
-    "aws",
-    "gcp",
-    "azure",
-    "vllm"
-   ],
-   "min_years": 10
   },
   {
    "id": "greeting@crowdworks.career.greetinghr.com:243289",
@@ -6390,7 +5603,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -6431,7 +5644,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -7698,7 +6911,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -7739,7 +6952,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -7781,7 +6994,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -7872,7 +7085,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [
     "product"
@@ -10952,134 +10165,6 @@
    "min_years": 3
   },
   {
-   "id": "greeting@cmesairobotics.career.greetinghr.com:210248",
-   "source": "greeting@cmesairobotics.career.greetinghr.com",
-   "company": "씨메스로보틱스",
-   "title": "로보틱스 SW 엔지니어",
-   "team": "",
-   "location": "서울 강남구 (씨메스로보틱스 주식회사)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "2026-12-31",
-   "url": "https://cmesairobotics.career.greetinghr.com/ko/o/210248",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "경력: 관련 분야 2년 이상 경력의 학사 또는 석사(졸업 예정 포함) 이상"
-     }
-    ],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "vision",
-    "robotics",
-    "ml",
-    "embedded"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "git",
-    "linux"
-   ],
-   "pref_domains": [
-    "vision",
-    "robotics",
-    "ml",
-    "embedded"
-   ],
-   "pref_skills": [
-    "linux"
-   ],
-   "min_years": 2
-  },
-  {
-   "id": "greeting@cmesairobotics.career.greetinghr.com:233287",
-   "source": "greeting@cmesairobotics.career.greetinghr.com",
-   "company": "씨메스로보틱스",
-   "title": "Physical AI 플랫폼 개발",
-   "team": "",
-   "location": "서울 강남구 (씨메스로보틱스 주식회사)",
-   "employment_type": "정규직",
-   "career_type": "경력무관",
-   "deadline": "2026-12-31",
-   "url": "https://cmesairobotics.career.greetinghr.com/ko/o/233287",
-   "tags": [],
-   "categories": [
-    "ml",
-    "mlops"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "학력: 관련 전공 석사 이상"
-     }
-    ],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "robotics",
-    "multimodal",
-    "data-eng",
-    "world-model",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "pytorch",
-    "linux",
-    "ros",
-    "robot-sim"
-   ],
-   "pref_domains": [
-    "robotics",
-    "world-model"
-   ],
-   "pref_skills": [
-    "robot-sim"
-   ],
-   "min_years": null
-  },
-  {
    "id": "greeting@cmesairobotics.career.greetinghr.com:215882",
    "source": "greeting@cmesairobotics.career.greetinghr.com",
    "company": "씨메스로보틱스",
@@ -11140,120 +10225,6 @@
    ],
    "pref_skills": [
     "robot-sim"
-   ],
-   "min_years": null
-  },
-  {
-   "id": "greeting@cmesairobotics.career.greetinghr.com:238657",
-   "source": "greeting@cmesairobotics.career.greetinghr.com",
-   "company": "씨메스로보틱스",
-   "title": "Physical AI SW Field Engineer(계약직)",
-   "team": "",
-   "location": "서울 강남구 (씨메스로보틱스 주식회사)",
-   "employment_type": "계약직",
-   "career_type": "경력무관",
-   "deadline": "2026-12-31",
-   "url": "https://cmesairobotics.career.greetinghr.com/ko/o/238657",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "vision",
-    "robotics",
-    "mlops"
-   ],
-   "skills": [
-    "python",
-    "linux",
-    "ros"
-   ],
-   "pref_domains": [
-    "robotics"
-   ],
-   "pref_skills": [
-    "python",
-    "ros"
-   ],
-   "min_years": null
-  },
-  {
-   "id": "greeting@cmesairobotics.career.greetinghr.com:211419",
-   "source": "greeting@cmesairobotics.career.greetinghr.com",
-   "company": "씨메스로보틱스",
-   "title": "3D Vision & Robot Guidance Engineer",
-   "team": "",
-   "location": "서울 강남구 (씨메스로보틱스 주식회사)",
-   "employment_type": "정규직",
-   "career_type": "경력무관",
-   "deadline": "2026-12-31",
-   "url": "https://cmesairobotics.career.greetinghr.com/ko/o/211419",
-   "tags": [],
-   "categories": [
-    "vision"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "vision",
-    "robotics",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "cuda",
-    "git",
-    "ros",
-    "lidar"
-   ],
-   "pref_domains": [
-    "vision",
-    "robotics"
-   ],
-   "pref_skills": [
-    "cuda",
-    "git",
-    "ros",
-    "lidar"
    ],
    "min_years": null
   },
@@ -14007,7 +12978,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14047,7 +13018,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14087,7 +13058,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14127,7 +13098,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14167,7 +13138,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14208,7 +13179,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14248,7 +13219,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [
     "product"
@@ -14290,7 +13261,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -14330,7 +13301,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -20468,63 +19439,6 @@
    "min_years": null
   },
   {
-   "id": "ninehire@didenrobotics.ninehire.site:AsYs1puO",
-   "source": "ninehire@didenrobotics.ninehire.site",
-   "company": "디든로보틱스",
-   "title": "Sensor Calibration Engineer(시니어)",
-   "team": "Perception",
-   "location": "서울 성동구 (본사(뚝섬))",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://didenrobotics.ninehire.site/job_posting/AsYs1puO",
-   "tags": [],
-   "categories": [
-    "vision"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [
-     {
-      "degree": "masters",
-      "text": "관련 분야 경력 4년 이상 또는 관련 분야 석사 이상 학위 보유"
-     }
-    ],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "robotics",
-    "data-eng"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "lidar"
-   ],
-   "pref_domains": [
-    "robotics",
-    "data-eng"
-   ],
-   "pref_skills": [
-    "lidar"
-   ],
-   "min_years": 4
-  },
-  {
    "id": "ninehire@didenrobotics.ninehire.site:SaS7PCjp",
    "source": "ninehire@didenrobotics.ninehire.site",
    "company": "디든로보틱스",
@@ -24937,7 +23851,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
@@ -26309,44 +25223,6 @@
    "min_years": null
   },
   {
-   "id": "kt:274051",
-   "source": "kt",
-   "company": "kt nasmedia",
-   "title": "[kt nasmedia] 2026년 12월 kt nasmedia 채용 (채용 시 마감)",
-   "team": "마케팅-미디어플래너 · 마케팅-옥외광고 영업 · 마케팅-옥외 매체 관리 및 운영 · 마케팅-매체관리 · 마케팅-OTT 캠페인  운영 및 관리 · 플랫폼-DSP 플랫폼 운영 · 플랫폼-모바일광고플랫폼 세일즈 · 경영기획-IR/공시 · 데이터분석-데이터 분석 및 컨설팅 · 경영기획-경영기획",
-   "location": "",
-   "employment_type": "일반채용",
-   "career_type": "신입/경력",
-   "deadline": "2026-12-31",
-   "url": "https://kt.recruiter.co.kr/career/jobs/136134",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-12-01",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": false
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": false,
-    "preferred": false,
-    "fetched_at": "2026-12-28"
-   },
-   "domains": [],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
    "id": "sk:R262606",
    "source": "sk",
    "company": "SK온",
@@ -26650,7 +25526,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-28"
+    "fetched_at": "2026-12-29"
    },
    "domains": [],
    "skills": [],
