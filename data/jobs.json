@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "sources_ok": [
   "naver",
   "kakao",
@@ -212,6 +212,375 @@
  ],
  "jobs": [
   {
+   "id": "greeting@flitto.career.greetinghr.com:249915",
+   "source": "greeting@flitto.career.greetinghr.com",
+   "company": "플리토",
+   "title": "[플리토] 한국어 멀티턴 음성 녹음 작업자 모집",
+   "team": "",
+   "location": "재택근무",
+   "employment_type": "프리랜서",
+   "career_type": "경력무관",
+   "deadline": "상시",
+   "url": "https://flitto.career.greetinghr.com/ko/o/249915",
+   "tags": [],
+   "categories": [
+    "speech"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "ownership": "listed",
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [
+    "speech"
+   ],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "greeting@interxlab.career.greetinghr.com:249775",
+   "source": "greeting@interxlab.career.greetinghr.com",
+   "company": "인터엑스",
+   "title": "제조 데이터 플랫폼 백엔드 개발자",
+   "team": "SW Development",
+   "location": "서울 금천구 (서울 오피스)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://interxlab.career.greetinghr.com/ko/o/249775",
+   "tags": [],
+   "categories": [
+    "data-eng"
+   ],
+   "segment": "startup",
+   "sector": "infra",
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [
+    "agent",
+    "nlp",
+    "speech",
+    "data-eng"
+   ],
+   "skills": [
+    "java",
+    "sql",
+    "k8s",
+    "spring",
+    "git",
+    "kotlin",
+    "nosql"
+   ],
+   "pref_domains": [
+    "agent",
+    "nlp",
+    "speech"
+   ],
+   "pref_skills": [
+    "k8s"
+   ],
+   "min_years": 5
+  },
+  {
+   "id": "greeting@interxlab.career.greetinghr.com:238769",
+   "source": "greeting@interxlab.career.greetinghr.com",
+   "company": "인터엑스",
+   "title": "[창원] AI Agent Engineer",
+   "team": "SW Development",
+   "location": "경남 창원시 마산회원구 (창원 오피스)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://interxlab.career.greetinghr.com/ko/o/238769",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "infra",
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "nlp",
+    "speech",
+    "data-eng",
+    "retrieval"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "kafka",
+    "k8s",
+    "aws",
+    "gcp",
+    "azure",
+    "langchain",
+    "rag",
+    "git",
+    "nosql"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "nlp",
+    "speech",
+    "retrieval"
+   ],
+   "pref_skills": [
+    "sql",
+    "kafka",
+    "aws",
+    "gcp",
+    "azure",
+    "rag",
+    "nosql"
+   ],
+   "min_years": null
+  },
+  {
+   "id": "woowahan:26712",
+   "source": "woowahan",
+   "company": "우아한형제들",
+   "title": "사업기획(로봇배달 사업계획·손익관리)",
+   "team": "",
+   "location": "서울",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://career.woowahan.com/recruitment/26712/detail",
+   "tags": [],
+   "categories": [
+    "robotics"
+   ],
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [
+    "robotics",
+    "data-analysis",
+    "product"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "robotics"
+   ],
+   "pref_skills": [],
+   "min_years": 5
+  },
+  {
+   "id": "ninehire@05as9ssr.ninehire.site:EVuANKCj",
+   "source": "ninehire@05as9ssr.ninehire.site",
+   "company": "모빌테크",
+   "title": "[모빌테크] 자율주행 센서 드라이버(운전) 채용",
+   "team": "드라이버 · 센서 드라이버",
+   "location": "",
+   "employment_type": "계약직",
+   "career_type": "경력무관",
+   "deadline": "상시",
+   "url": "https://05as9ssr.ninehire.site/job_posting/EVuANKCj",
+   "tags": [],
+   "categories": [
+    "robotics"
+   ],
+   "segment": "startup",
+   "sector": "robotics",
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": 0
+  },
+  {
+   "id": "ninehire@neosapience.ninehire.site:k1EJcSv5",
+   "source": "ninehire@neosapience.ninehire.site",
+   "company": "네오사피엔스(타입캐스트)",
+   "title": "Product Manager (B2B AI Agent)",
+   "team": "product · PM",
+   "location": "서울 강남구 (네오사피엔스 서울본사)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://neosapience.ninehire.site/job_posting/k1EJcSv5",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "ownership": "listed",
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [
+     {
+      "degree": "phd",
+      "text": "네오사피엔스(Neosapience)는 KAIST에서 박사 학위를 마치고, LG전자와 퀄컴(Qualcomm)에서 오디오 머신러닝을 연구한 김태수 대표가 동료들과 함께 2017년에 창업한 스타트업입니다. 딥 러닝(deep learning) 기반의 감정 표현 및 운율 조절, 다중 언어가 가능한 최고 수준의 음성 합성 원천 기술을 보유하고 있습니다."
+     }
+    ],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "speech",
+    "ml",
+    "product"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "llm"
+   ],
+   "pref_skills": [],
+   "min_years": 3
+  },
+  {
+   "id": "coupang:8521727",
+   "source": "coupang",
+   "company": "Coupang",
+   "title": "[쿠팡] 비즈니스 분석가(Business Analyst_Retail)",
+   "team": "",
+   "location": "Seoul, South Korea",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8521727",
+   "tags": [],
+   "categories": [
+    "data-analysis"
+   ],
+   "first_seen": "2026-12-30",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-30"
+   },
+   "domains": [
+    "agent",
+    "data-analysis"
+   ],
+   "skills": [
+    "python",
+    "sql",
+    "hadoop",
+    "airflow",
+    "tableau",
+    "powerbi",
+    "warehouse"
+   ],
+   "pref_domains": [
+    "agent",
+    "data-analysis"
+   ],
+   "pref_skills": [
+    "python",
+    "sql",
+    "airflow"
+   ],
+   "min_years": 5
+  },
+  {
    "id": "ninehire@plaif.ninehire.site:UBbWSjlj",
    "source": "ninehire@plaif.ninehire.site",
    "company": "플라잎",
@@ -311,7 +680,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -613,7 +982,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -651,7 +1020,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -689,7 +1058,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -1295,7 +1664,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -1333,7 +1702,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -1371,7 +1740,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -3257,7 +3626,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -3498,66 +3867,6 @@
    ],
    "pref_skills": [],
    "min_years": 3
-  },
-  {
-   "id": "krafton:8581502002",
-   "source": "krafton",
-   "company": "크래프톤",
-   "title": "[Publishing Platform Div.] Game Security Data Scientist (7년 이상)",
-   "team": "",
-   "location": "Seoul",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/krafton/jobs/8581502002",
-   "tags": [],
-   "categories": [
-    "research"
-   ],
-   "segment": "startup",
-   "sector": "platform",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "timeseries",
-    "data-eng",
-    "data-analysis",
-    "evaluation",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "spark",
-    "hadoop",
-    "aws",
-    "statistics"
-   ],
-   "pref_domains": [
-    "data-eng"
-   ],
-   "pref_skills": [
-    "spark",
-    "hadoop",
-    "aws"
-   ],
-   "min_years": 7
   },
   {
    "id": "greeting@crowdworks.career.greetinghr.com:243289",
@@ -5227,61 +5536,6 @@
    "min_years": null
   },
   {
-   "id": "greeting@interxlab.career.greetinghr.com:231045",
-   "source": "greeting@interxlab.career.greetinghr.com",
-   "company": "인터엑스",
-   "title": "AI Infra · System Engineer",
-   "team": "AX Operation",
-   "location": "서울 금천구 (서울 오피스)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://interxlab.career.greetinghr.com/ko/o/231045",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "infra",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm"
-   ],
-   "skills": [
-    "k8s",
-    "aws",
-    "gcp",
-    "linux",
-    "terraform"
-   ],
-   "pref_domains": [
-    "llm"
-   ],
-   "pref_skills": [
-    "aws",
-    "gcp",
-    "linux",
-    "terraform"
-   ],
-   "min_years": 3
-  },
-  {
    "id": "greeting@interxlab.career.greetinghr.com:231122",
    "source": "greeting@interxlab.career.greetinghr.com",
    "company": "인터엑스",
@@ -5603,7 +5857,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -5644,7 +5898,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -6911,7 +7165,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -6952,7 +7206,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -6994,7 +7248,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -7085,7 +7339,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [
     "product"
@@ -12978,7 +13232,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13018,7 +13272,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13058,7 +13312,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13098,7 +13352,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13138,7 +13392,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13179,7 +13433,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13219,7 +13473,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [
     "product"
@@ -13261,7 +13515,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -13301,7 +13555,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -19343,7 +19597,7 @@
    "location": "서울 성동구 (본사(뚝섬))",
    "employment_type": "정규직",
    "career_type": "경력",
-   "deadline": "채용시 마감",
+   "deadline": "상시",
    "url": "https://didenrobotics.ninehire.site/job_posting/P5eyN0st",
    "tags": [],
    "categories": [
@@ -20010,7 +20264,7 @@
    "location": "서울 강남구 (데이블 본사)",
    "employment_type": "정규직",
    "career_type": "신입",
-   "deadline": "상시",
+   "deadline": "2026-12-31",
    "url": "https://dable.career.greetinghr.com/ko/o/183650",
    "tags": [],
    "categories": [
@@ -22929,47 +23183,6 @@
    "min_years": 5
   },
   {
-   "id": "woowahan:26681",
-   "source": "woowahan",
-   "company": "우아한형제들",
-   "title": "사업기획(로봇사업 전략)",
-   "team": "",
-   "location": "서울",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://career.woowahan.com/recruitment/26681/detail",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ],
-   "first_seen": "2026-12-22",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": false,
-    "fetched_at": "2026-12-22"
-   },
-   "domains": [
-    "robotics",
-    "product"
-   ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 5
-  },
-  {
    "id": "sk:R262781",
    "source": "sk",
    "company": "SK주식회사(AX)",
@@ -23599,7 +23812,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2027-01-31",
+   "deadline": "2027-01-29",
    "url": "https://careers.lg.com/apply/detail?id=1002532",
    "tags": [],
    "categories": [
@@ -23851,7 +24064,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -23908,7 +24121,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-15",
    "url": "https://careers.lg.com/apply/detail?id=1002512",
    "tags": [],
    "categories": [
@@ -25526,7 +25739,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
    },
    "domains": [],
    "skills": [],
@@ -26216,47 +26429,6 @@
    "min_years": 8
   },
   {
-   "id": "sk:R262526",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "반도체 Cloud/AI Platform 개발/운영 전문가 영입",
-   "team": "IT/Platform/Solution",
-   "location": "경기/인천",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-29",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262526",
-   "tags": [],
-   "categories": [
-    "ml",
-    "mlops"
-   ],
-   "first_seen": "2026-11-17",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-17"
-   },
-   "domains": [],
-   "skills": [
-    "k8s"
-   ],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": 4
-  },
-  {
    "id": "hyundai:2026-N2-401",
    "source": "hyundai",
    "company": "현대자동차",
@@ -26337,44 +26509,6 @@
    "domains": [
     "robotics"
    ],
-   "skills": [],
-   "pref_domains": [],
-   "pref_skills": [],
-   "min_years": null
-  },
-  {
-   "id": "sk:R262523",
-   "source": "sk",
-   "company": "SK주식회사(AX)",
-   "title": "AI 데이터센터 전력설비 구축 분야 전문가 영입",
-   "team": "건설/플랜트/Utility기술(전기, 제어)",
-   "location": "경기/인천,전라,울산",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-29",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262523",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-11-16",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [],
    "skills": [],
    "pref_domains": [],
    "pref_skills": [],
@@ -27175,54 +27309,6 @@
     "aws"
    ],
    "min_years": 15
-  },
-  {
-   "id": "coupang:8275940",
-   "source": "coupang",
-   "company": "Coupang",
-   "title": "[쿠팡] Senior Program Manager (카탈로그 품질 및 데이터 분석)",
-   "team": "",
-   "location": "Seoul, South Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8275940",
-   "tags": [],
-   "categories": [
-    "data-analysis"
-   ],
-   "first_seen": "2026-10-14",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-11-16"
-   },
-   "domains": [
-    "data-analysis",
-    "ml",
-    "product"
-   ],
-   "skills": [
-    "sql",
-    "statistics"
-   ],
-   "pref_domains": [
-    "data-analysis",
-    "ml"
-   ],
-   "pref_skills": [],
-   "min_years": 8
   },
   {
    "id": "lg:1002288",
@@ -30479,7 +30565,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-03-31",
    "url": "https://careers.lg.com/apply/detail?id=1001506",
    "tags": [],
    "categories": [
