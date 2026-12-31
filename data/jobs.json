@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "sources_ok": [
   "naver",
   "kakao",
@@ -211,6 +211,365 @@
   "greeting@careers.yanolja.co: HTTP Error 404: Not Found"
  ],
  "jobs": [
+  {
+   "id": "greeting@interxlab.career.greetinghr.com:230971",
+   "source": "greeting@interxlab.career.greetinghr.com",
+   "company": "인터엑스",
+   "title": "AI Solution Engineer",
+   "team": "AX Operation",
+   "location": "서울 금천구 (서울 오피스)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://interxlab.career.greetinghr.com/ko/o/230971",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "infra",
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [
+    "llm",
+    "agent",
+    "nlp",
+    "speech"
+   ],
+   "skills": [
+    "python",
+    "javascript",
+    "sql",
+    "k8s",
+    "fastapi",
+    "linux",
+    "csharp"
+   ],
+   "pref_domains": [
+    "llm",
+    "agent",
+    "nlp",
+    "speech"
+   ],
+   "pref_skills": [
+    "python",
+    "javascript",
+    "fastapi",
+    "csharp"
+   ],
+   "min_years": 4
+  },
+  {
+   "id": "seoulrobotics:5522078008",
+   "source": "seoulrobotics",
+   "company": "서울로보틱스",
+   "title": "Systems Engineer – Robotics Platform",
+   "team": "",
+   "location": "Seoul",
+   "employment_type": "",
+   "career_type": "",
+   "deadline": "상시",
+   "url": "https://job-boards.greenhouse.io/seoulrobotics/jobs/5522078008",
+   "tags": [],
+   "categories": [
+    "robotics"
+   ],
+   "segment": "startup",
+   "sector": "robotics",
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": false,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [
+    "recsys",
+    "robotics",
+    "embedded"
+   ],
+   "skills": [
+    "python",
+    "cpp",
+    "linux"
+   ],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "greeting@mayi.career.greetinghr.com:250257",
+   "source": "greeting@mayi.career.greetinghr.com",
+   "company": "메이아이",
+   "title": "ML 솔루션 엔지니어 (채용 전환형 인턴)",
+   "team": "ML Solutions Engineer",
+   "location": "서울 강남구 (주식회사 메이아이)",
+   "employment_type": "인턴",
+   "career_type": "경력무관",
+   "deadline": "상시",
+   "url": "https://mayi.career.greetinghr.com/ko/o/250257",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "infra",
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [
+    "vision",
+    "efficient-inference",
+    "ml"
+   ],
+   "skills": [
+    "python",
+    "pytorch",
+    "k8s",
+    "vllm",
+    "git",
+    "onnx"
+   ],
+   "pref_domains": [
+    "vision"
+   ],
+   "pref_skills": [
+    "git"
+   ],
+   "min_years": 0
+  },
+  {
+   "id": "greeting@career.nota.ai:250267",
+   "source": "greeting@career.nota.ai",
+   "company": "노타",
+   "title": "[Tech Ops] AI Infrastructure Engineer",
+   "team": "R&D",
+   "location": "서울 강남구 (Nota)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://career.nota.ai/ko/o/250267",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "llm",
+   "ownership": "listed",
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "open",
+    "kinds": [],
+    "text": "R&D 모든 포지션에서 전문연구요원, 산업기능요원으로 근무가 가능합니다. (단, 산업기능요원 현역 신규 편입의 경우 불가능)"
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [
+    "llm",
+    "vision",
+    "efficient-inference",
+    "embedded"
+   ],
+   "skills": [
+    "python",
+    "k8s",
+    "cuda",
+    "distributed",
+    "git",
+    "linux"
+   ],
+   "pref_domains": [
+    "llm",
+    "vision",
+    "efficient-inference"
+   ],
+   "pref_skills": [
+    "k8s",
+    "cuda",
+    "distributed",
+    "git"
+   ],
+   "min_years": null
+  },
+  {
+   "id": "greeting@gowid.career.greetinghr.com:250301",
+   "source": "greeting@gowid.career.greetinghr.com",
+   "company": "고위드",
+   "title": "Product Engineer (AI 제품 빌더)",
+   "team": "Tech & Product",
+   "location": "서울 강남구 (고위드)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://gowid.career.greetinghr.com/ko/o/250301",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "segment": "startup",
+   "sector": "finance",
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [
+    "llm"
+   ],
+   "skills": [],
+   "pref_domains": [
+    "llm"
+   ],
+   "pref_skills": [],
+   "min_years": null
+  },
+  {
+   "id": "greeting@gowid.career.greetinghr.com:250302",
+   "source": "greeting@gowid.career.greetinghr.com",
+   "company": "고위드",
+   "title": "CFO Advisor & AI Builder (기업 리서치 시니어)",
+   "team": "Product",
+   "location": "서울 강남구 (고위드)",
+   "employment_type": "정규직",
+   "career_type": "경력",
+   "deadline": "상시",
+   "url": "https://gowid.career.greetinghr.com/ko/o/250302",
+   "tags": [],
+   "categories": [
+    "ml",
+    "research"
+   ],
+   "segment": "startup",
+   "sector": "finance",
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [
+    "finance"
+   ],
+   "skills": [
+    "sql"
+   ],
+   "pref_domains": [
+    "finance"
+   ],
+   "pref_skills": [
+    "sql"
+   ],
+   "min_years": 5
+  },
+  {
+   "id": "sk:R262838",
+   "source": "sk",
+   "company": "SK텔레콤",
+   "title": "Voice AI Application 테스트 및 품질 관리 담당자",
+   "team": "기술/현장지원/DB 구축/관리",
+   "location": "서울",
+   "employment_type": "계약",
+   "career_type": "무관",
+   "deadline": "2027-01-05",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262838",
+   "tags": [],
+   "categories": [
+    "ml"
+   ],
+   "first_seen": "2026-12-31",
+   "degree_requirements": {
+    "required": [],
+    "preferred": [],
+    "unclassified": [],
+    "available": true
+   },
+   "military": {
+    "status": "",
+    "kinds": [],
+    "text": ""
+   },
+   "detail_quality": {
+    "full": true,
+    "preferred": true,
+    "fetched_at": "2026-12-31"
+   },
+   "domains": [],
+   "skills": [],
+   "pref_domains": [],
+   "pref_skills": [],
+   "min_years": null
+  },
   {
    "id": "greeting@flitto.career.greetinghr.com:249915",
    "source": "greeting@flitto.career.greetinghr.com",
@@ -680,7 +1039,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -982,7 +1341,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -1020,7 +1379,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -1058,7 +1417,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -1664,7 +2023,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -1702,7 +2061,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -1740,7 +2099,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -1802,48 +2161,6 @@
    ],
    "pref_skills": [],
    "min_years": 3
-  },
-  {
-   "id": "sk:R262809",
-   "source": "sk",
-   "company": "SK텔레콤",
-   "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
-   "team": "사무/행정지원/서비스 운영 지원",
-   "location": "서울",
-   "employment_type": "계약",
-   "career_type": "무관",
-   "deadline": "2026-12-30",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262809",
-   "tags": [],
-   "categories": [
-    "recsys"
-   ],
-   "first_seen": "2026-12-24",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "recsys"
-   ],
-   "skills": [],
-   "pref_domains": [
-    "recsys"
-   ],
-   "pref_skills": [],
-   "min_years": null
   },
   {
    "id": "greeting@career.gangnamunni.com:167209",
@@ -3626,7 +3943,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -4842,55 +5159,6 @@
    "min_years": 3
   },
   {
-   "id": "greeting@www.jnp.team:198694",
-   "source": "greeting@www.jnp.team",
-   "company": "제이앤피메디",
-   "title": "AI Driven Product Engineer",
-   "team": "제품 개발(Software Product Development)",
-   "location": "인천 연수구 (송도)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://www.jnp.team/ko/o/198694",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "health",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-24"
-   },
-   "domains": [
-    "llm",
-    "medical"
-   ],
-   "skills": [
-    "javascript",
-    "aws"
-   ],
-   "pref_domains": [
-    "llm",
-    "medical"
-   ],
-   "pref_skills": [],
-   "min_years": 5
-  },
-  {
    "id": "ninehire@genon.ninehire.site:L5t8HAI5",
    "source": "ninehire@genon.ninehire.site",
    "company": "제논",
@@ -5005,61 +5273,6 @@
     "nosql"
    ],
    "min_years": 0
-  },
-  {
-   "id": "ninehire@genon.ninehire.site:BbPs5QVh",
-   "source": "ninehire@genon.ninehire.site",
-   "company": "제논",
-   "title": "Cloud Engineer (AI & Cloud Infrastructure)",
-   "team": "IT개발·데이터 · 백엔드 엔지니어",
-   "location": "서울 강남구 (디앤오강남빌딩)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "채용시 마감",
-   "url": "https://genon.ninehire.site/job_posting/BbPs5QVh",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "llm",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "data-analysis"
-   ],
-   "skills": [
-    "python",
-    "go",
-    "k8s",
-    "aws",
-    "azure",
-    "linux",
-    "terraform"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "k8s",
-    "terraform"
-   ],
-   "min_years": null
   },
   {
    "id": "ninehire@genon.ninehire.site:qYRf7zPp",
@@ -5536,66 +5749,6 @@
    "min_years": null
   },
   {
-   "id": "greeting@interxlab.career.greetinghr.com:231122",
-   "source": "greeting@interxlab.career.greetinghr.com",
-   "company": "인터엑스",
-   "title": "AI Data · Application Engineer",
-   "team": "AX Operation",
-   "location": "서울 금천구 (서울 오피스)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://interxlab.career.greetinghr.com/ko/o/231122",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "segment": "startup",
-   "sector": "infra",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "mlops",
-    "data-analysis",
-    "ml"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "aws",
-    "tableau",
-    "monitoring"
-   ],
-   "pref_domains": [
-    "llm",
-    "mlops",
-    "data-analysis"
-   ],
-   "pref_skills": [
-    "sql",
-    "aws",
-    "tableau",
-    "monitoring"
-   ],
-   "min_years": 3
-  },
-  {
    "id": "greeting@ineeji.career.greetinghr.com:134944",
    "source": "greeting@ineeji.career.greetinghr.com",
    "company": "인이지",
@@ -5857,7 +6010,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -5898,7 +6051,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -7165,7 +7318,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -7206,7 +7359,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -7248,7 +7401,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -7339,7 +7492,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [
     "product"
@@ -12605,63 +12758,6 @@
    "min_years": 3
   },
   {
-   "id": "seoulrobotics:5510988008",
-   "source": "seoulrobotics",
-   "company": "서울로보틱스",
-   "title": "Senior Software Engineer - Robotics & Factory Automation",
-   "team": "",
-   "location": "Seoul, Korea",
-   "employment_type": "",
-   "career_type": "",
-   "deadline": "상시",
-   "url": "https://job-boards.greenhouse.io/seoulrobotics/jobs/5510988008",
-   "tags": [],
-   "categories": [
-    "robotics"
-   ],
-   "segment": "startup",
-   "sector": "robotics",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "recsys",
-    "robotics"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "java",
-    "go",
-    "sql",
-    "k8s",
-    "linux",
-    "csharp"
-   ],
-   "pref_domains": [
-    "robotics"
-   ],
-   "pref_skills": [
-    "k8s",
-    "linux"
-   ],
-   "min_years": 5
-  },
-  {
    "id": "greeting@sionicai.career.greetinghr.com:214964",
    "source": "greeting@sionicai.career.greetinghr.com",
    "company": "사이오닉에이아이",
@@ -13232,7 +13328,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13272,7 +13368,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13312,7 +13408,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13352,7 +13448,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13392,7 +13488,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13433,7 +13529,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13473,7 +13569,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [
     "product"
@@ -13515,7 +13611,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -13555,7 +13651,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -22220,105 +22316,6 @@
    "min_years": 0
   },
   {
-   "id": "greeting@s2w.career.greetinghr.com:243723",
-   "source": "greeting@s2w.career.greetinghr.com",
-   "company": "S2W",
-   "title": "AI Research Engineer",
-   "team": "AI",
-   "location": "경기 성남시 분당구 (S2W)",
-   "employment_type": "정규직",
-   "career_type": "경력",
-   "deadline": "상시",
-   "url": "https://s2w.career.greetinghr.com/ko/o/243723",
-   "tags": [],
-   "categories": [
-    "ml",
-    "research"
-   ],
-   "segment": "startup",
-   "sector": "llm",
-   "ownership": "listed",
-   "first_seen": "2026-12-23",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [
-     {
-      "degree": "masters",
-      "text": "팀은 주니어부터 다양한 프로젝트를 이끌어 온 시니어까지 폭넓게 구성되어 있으며, 컴퓨터과학 분야 석·박사 학위 보유자도 함께합니다. 데이터베이스, 데이터 파이프라인, 소프트웨어 설계, 운영체제, 컨테이너, 프론트엔드, DevOps 등 각자 깊이 있는 역량을 갖추고 서로의 강점을 더해 문제를 풉니다."
-     },
-     {
-      "degree": "phd",
-      "text": "팀은 주니어부터 다양한 프로젝트를 이끌어 온 시니어까지 폭넓게 구성되어 있으며, 컴퓨터과학 분야 석·박사 학위 보유자도 함께합니다. 데이터베이스, 데이터 파이프라인, 소프트웨어 설계, 운영체제, 컨테이너, 프론트엔드, DevOps 등 각자 깊이 있는 역량을 갖추고 서로의 강점을 더해 문제를 풉니다."
-     }
-    ],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-23"
-   },
-   "domains": [
-    "llm",
-    "agent",
-    "vision",
-    "multimodal",
-    "mlops",
-    "data-eng",
-    "data-analysis",
-    "posttraining",
-    "retrieval"
-   ],
-   "skills": [
-    "python",
-    "sql",
-    "pytorch",
-    "spark",
-    "airflow",
-    "k8s",
-    "langchain",
-    "rag",
-    "huggingface",
-    "fastapi",
-    "git",
-    "linux",
-    "opencv",
-    "nosql"
-   ],
-   "pref_domains": [
-    "llm",
-    "agent",
-    "vision",
-    "multimodal",
-    "mlops",
-    "data-analysis",
-    "posttraining",
-    "retrieval"
-   ],
-   "pref_skills": [
-    "python",
-    "sql",
-    "pytorch",
-    "spark",
-    "airflow",
-    "k8s",
-    "langchain",
-    "rag",
-    "huggingface",
-    "fastapi",
-    "git",
-    "opencv",
-    "nosql"
-   ],
-   "min_years": null
-  },
-  {
    "id": "greeting@s2w.career.greetinghr.com:223795",
    "source": "greeting@s2w.career.greetinghr.com",
    "company": "S2W",
@@ -23931,61 +23928,6 @@
    "min_years": 4
   },
   {
-   "id": "lg:1002520",
-   "source": "lg",
-   "company": "로보스타",
-   "title": "[로보스타] 로봇 AI · SW 개발자",
-   "team": "",
-   "location": "",
-   "employment_type": "",
-   "career_type": "경력",
-   "deadline": "2026-12-30",
-   "url": "https://careers.lg.com/apply/detail?id=1002520",
-   "tags": [],
-   "categories": [
-    "ml",
-    "robotics"
-   ],
-   "first_seen": "2026-12-17",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-17"
-   },
-   "domains": [
-    "vision",
-    "robotics",
-    "multimodal",
-    "world-model"
-   ],
-   "skills": [
-    "python",
-    "cpp",
-    "pytorch"
-   ],
-   "pref_domains": [
-    "vision",
-    "robotics",
-    "multimodal",
-    "world-model"
-   ],
-   "pref_skills": [
-    "pytorch"
-   ],
-   "min_years": null
-  },
-  {
    "id": "coupang:8461778",
    "source": "coupang",
    "company": "Coupang",
@@ -24064,7 +24006,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -24708,55 +24650,6 @@
     "airflow"
    ],
    "min_years": 14
-  },
-  {
-   "id": "naver:30005786",
-   "source": "naver",
-   "company": "NAVER CLOUD",
-   "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력)",
-   "team": "Service & Business · Product Development",
-   "location": "",
-   "employment_type": "정규",
-   "career_type": "경력",
-   "deadline": "2026-12-30",
-   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005786",
-   "tags": [],
-   "categories": [
-    "ml"
-   ],
-   "first_seen": "2026-12-10",
-   "degree_requirements": {
-    "required": [],
-    "preferred": [],
-    "unclassified": [],
-    "available": true
-   },
-   "military": {
-    "status": "",
-    "kinds": [],
-    "text": ""
-   },
-   "detail_quality": {
-    "full": true,
-    "preferred": true,
-    "fetched_at": "2026-12-10"
-   },
-   "domains": [
-    "recsys",
-    "data-eng",
-    "data-analysis",
-    "embedded",
-    "product"
-   ],
-   "skills": [
-    "linux",
-    "terraform"
-   ],
-   "pref_domains": [],
-   "pref_skills": [
-    "aws"
-   ],
-   "min_years": 0
   },
   {
    "id": "sk:R262660",
@@ -25739,7 +25632,7 @@
    "detail_quality": {
     "full": false,
     "preferred": false,
-    "fetched_at": "2026-12-30"
+    "fetched_at": "2026-12-31"
    },
    "domains": [],
    "skills": [],
@@ -27319,7 +27212,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-03-31",
    "url": "https://careers.lg.com/apply/detail?id=1002288",
    "tags": [],
    "categories": [
@@ -28366,7 +28259,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-03-31",
    "url": "https://careers.lg.com/apply/detail?id=1002199",
    "tags": [],
    "categories": [
@@ -28635,7 +28528,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2027-12-31",
+   "deadline": "2026-12-30",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=323",
    "tags": [],
    "categories": [
@@ -28772,7 +28665,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2027-12-31",
+   "deadline": "2026-12-30",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=326",
    "tags": [],
    "categories": [
@@ -28975,7 +28868,7 @@
    "location": "의왕",
    "employment_type": "",
    "career_type": "",
-   "deadline": "2027-12-31",
+   "deadline": "2026-12-30",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=327",
    "tags": [],
    "categories": [
@@ -29301,7 +29194,7 @@
    "location": "",
    "employment_type": "",
    "career_type": "경력",
-   "deadline": "2026-12-31",
+   "deadline": "2027-03-31",
    "url": "https://careers.lg.com/apply/detail?id=1002072",
    "tags": [],
    "categories": [
